@@ -419,7 +419,9 @@ async function importT14Password() {
 }
 
 const hidden = ref(props.user.hidden)
-const deleteConfirm = ref('')
+const deleteUsername = ref('')
+const deleteCode = ref('')
+const canDelete = computed(() => deleteUsername.value === props.user.username && deleteCode.value === props.accessCode)
 const privacyError = ref(false)
 
 // The access code goes in a header here so it stays out of URLs.
@@ -449,6 +451,7 @@ async function exportData() {
 }
 
 async function deleteAccount() {
+  if (!canDelete.value) return
   if (!(await accountRequest('', 'DELETE'))) return
   localStorage.removeItem(STORAGE_KEY)
   window.location.assign(`${import.meta.env.BASE_URL}login`)
@@ -1133,8 +1136,30 @@ fetch(`${API_BASE_URL}/songs`)
             <button type="button" class="btn self-start" @click="exportData">{{ $t('user.exportData') }}</button>
             <p class="muted text-xs">{{ $t('user.deleteHint') }}</p>
             <form class="flex flex-wrap gap-2" @submit.prevent="deleteAccount">
-              <input v-model="deleteConfirm" type="text" autocomplete="off" class="field min-w-0 flex-1" />
-              <button type="submit" class="btn" :disabled="deleteConfirm !== 'DELETE'">
+              <input
+                v-model="deleteUsername"
+                type="text"
+                autocomplete="off"
+                spellcheck="false"
+                :placeholder="$t('user.deleteUsername')"
+                :aria-label="$t('user.deleteUsername')"
+                class="field min-w-0 flex-1"
+                @paste.prevent
+                @drop.prevent
+              />
+              <input
+                v-model="deleteCode"
+                type="text"
+                inputmode="numeric"
+                autocomplete="off"
+                spellcheck="false"
+                :placeholder="$t('user.deleteCode')"
+                :aria-label="$t('user.deleteCode')"
+                class="field min-w-0 flex-1"
+                @paste.prevent
+                @drop.prevent
+              />
+              <button type="submit" class="btn" :disabled="!canDelete">
                 {{ $t('user.deleteAccount') }}
               </button>
             </form>

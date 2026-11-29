@@ -480,7 +480,10 @@ export default {
     hidePublic: 'Hide me from leaderboards, my public profile and replay credits',
     exportData: 'Download my data',
     deleteAccount: 'Delete account',
-    deleteHint: 'This permanently erases your account and all scores. Type DELETE to confirm.',
+    deleteHint:
+      'This permanently erases your account and all scores. Type your username and access code to confirm.',
+    deleteUsername: 'Username',
+    deleteCode: 'Access code',
     privacyError: 'Request failed. Please try again.',
     usernameSaveError: 'Could not save username. Please try again.',
     forceUnlock: 'Unlock everything',
