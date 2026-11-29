@@ -435,6 +435,8 @@ export default {
     tab_account: 'Account',
     donPoints: 'Don Points',
     donMedals: 'Don Medals',
+    timePlayed: 'Time Played',
+    timePlayedValue: '~{h}h {m}m',
     setUsername: 'Change username',
     newUsernamePlaceholder: 'New username',
     importCompleted: 'Pre-existing scores imported.',

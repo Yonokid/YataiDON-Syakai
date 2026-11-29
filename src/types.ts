@@ -50,6 +50,7 @@ export interface UserData {
   chara_paint: number | null
   don_points: number
   don_medals: number
+  play_time_seconds: number
   settings: Record<string, string>
   favorites: string[]
   recent: string[]

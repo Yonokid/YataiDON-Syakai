@@ -698,6 +698,12 @@ fetch(`${API_BASE_URL}/songs`)
           <dt class="muted text-sm">{{ $t('user.donMedals') }}</dt>
           <dd class="text-xl font-semibold">{{ user.don_medals.toLocaleString() }}</dd>
         </div>
+        <div>
+          <dt class="muted text-sm">{{ $t('user.timePlayed') }}</dt>
+          <dd class="text-xl font-semibold">
+            {{ $t('user.timePlayedValue', { h: Math.floor(user.play_time_seconds / 3600), m: Math.floor(user.play_time_seconds / 60) % 60 }) }}
+          </dd>
+        </div>
       </dl>
     </section>
 
