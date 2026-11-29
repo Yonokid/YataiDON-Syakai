@@ -5,6 +5,7 @@ import AdminPage from '../components/AdminPage.vue'
 import EnsoBattlePage from '../components/EnsoBattlePage.vue'
 import DanPage from '../components/DanPage.vue'
 import DiffChartPage from '../components/DiffChartPage.vue'
+import HirobaImportPage from '../components/HirobaImportPage.vue'
 import HomePage from '../components/HomePage.vue'
 import LeaderboardPage from '../components/LeaderboardPage.vue'
 import PrivacyPage from '../components/PrivacyPage.vue'
@@ -28,6 +29,7 @@ const router = createRouter({
     { path: '/scores', name: 'scores', component: ScoresPage },
     { path: '/dans', name: 'dans', component: DanPage },
     { path: '/user', name: 'user', component: UserPage },
+    { path: '/import/donderhiroba', name: 'import-donderhiroba', component: HirobaImportPage },
     { path: '/u/:id', name: 'public-user', component: PublicUserPage },
     { path: '/charts', name: 'charts', component: DiffChartPage },
     { path: '/leaderboard', name: 'leaderboard', component: LeaderboardPage },
