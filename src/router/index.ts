@@ -7,6 +7,7 @@ import DanPage from '../components/DanPage.vue'
 import DiffChartPage from '../components/DiffChartPage.vue'
 import HomePage from '../components/HomePage.vue'
 import LeaderboardPage from '../components/LeaderboardPage.vue'
+import PrivacyPage from '../components/PrivacyPage.vue'
 import PublicUserPage from '../components/PublicUserPage.vue'
 import ScoresPage from '../components/ScoresPage.vue'
 import SongLeaderboardPage from '../components/SongLeaderboardPage.vue'
@@ -22,6 +23,7 @@ const router = createRouter({
   routes: [
     { path: '/login', name: 'login', component: AccessCodeInput },
     { path: '/admin', name: 'admin', component: AdminPage },
+    { path: '/privacy', name: 'privacy', component: PrivacyPage },
     { path: '/', name: 'home', component: HomePage },
     { path: '/scores', name: 'scores', component: ScoresPage },
     { path: '/dans', name: 'dans', component: DanPage },
@@ -42,7 +44,7 @@ router.beforeEach(async (to) => {
   if (!(currentUser.value && accessCode.value)) await restoreSession()
 
   const authenticated = !!(currentUser.value && accessCode.value)
-  if (!authenticated && to.name !== 'login' && to.name !== 'admin') {
+  if (!authenticated && to.name !== 'login' && to.name !== 'admin' && to.name !== 'privacy') {
     return { name: 'login', query: { redirect: to.fullPath } }
   }
   if (authenticated && to.name === 'login') return { name: 'home' }

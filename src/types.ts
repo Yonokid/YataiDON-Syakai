@@ -37,6 +37,7 @@ export interface UserData {
   unlocked_titles: UnlockedTitle[]
   import_requested: boolean
   import_completed: boolean
+  hidden: boolean
   chara_color_1: string
   chara_color_2: string
   chara_color_3: string

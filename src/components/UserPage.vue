@@ -5,6 +5,7 @@ import { useI18n } from 'vue-i18n'
 
 import type { UserData } from '../types'
 import { useSongDisplay } from '../composables/useSongDisplay'
+import { STORAGE_KEY } from '../stores/auth'
 import Nameplate, { type NameplateColor } from './Nameplate.vue'
 import TabNav from './TabNav.vue'
 
@@ -415,6 +416,42 @@ async function importT14Password() {
   } finally {
     isImportingT14.value = false
   }
+}
+
+const hidden = ref(props.user.hidden)
+const deleteConfirm = ref('')
+const privacyError = ref(false)
+
+// The access code goes in a header here so it stays out of URLs.
+async function accountRequest(path: string, method = 'GET') {
+  privacyError.value = false
+  const response = await fetch(`${API_BASE_URL}/account${path}`, {
+    method,
+    headers: { 'X-Access-Code': props.accessCode },
+  }).catch(() => null)
+  if (response?.ok) return response
+  privacyError.value = true
+  return null
+}
+
+async function saveHidden() {
+  if (!(await accountRequest(`/hidden?hidden=${hidden.value}`, 'POST'))) hidden.value = !hidden.value
+}
+
+async function exportData() {
+  const response = await accountRequest('/export')
+  if (!response) return
+  const link = document.createElement('a')
+  link.href = URL.createObjectURL(await response.blob())
+  link.download = 'yataidon-data.json'
+  link.click()
+  URL.revokeObjectURL(link.href)
+}
+
+async function deleteAccount() {
+  if (!(await accountRequest('', 'DELETE'))) return
+  localStorage.removeItem(STORAGE_KEY)
+  window.location.assign(`${import.meta.env.BASE_URL}login`)
 }
 
 async function saveUsername() {
@@ -1086,6 +1123,22 @@ fetch(`${API_BASE_URL}/songs`)
             </form>
             <p v-if="t14ImportMessage" class="muted text-sm">{{ t14ImportMessage }}</p>
             <p v-if="t14ImportError" class="error-text text-sm">{{ t14ImportError }}</p>
+          </div>
+          <div class="card flex flex-col gap-2">
+            <span class="muted text-sm">{{ $t('user.privacy') }}</span>
+            <label class="flex cursor-pointer items-center gap-2 text-sm">
+              <input v-model="hidden" type="checkbox" @change="saveHidden" />
+              {{ $t('user.hidePublic') }}
+            </label>
+            <button type="button" class="btn self-start" @click="exportData">{{ $t('user.exportData') }}</button>
+            <p class="muted text-xs">{{ $t('user.deleteHint') }}</p>
+            <form class="flex flex-wrap gap-2" @submit.prevent="deleteAccount">
+              <input v-model="deleteConfirm" type="text" autocomplete="off" class="field min-w-0 flex-1" />
+              <button type="submit" class="btn" :disabled="deleteConfirm !== 'DELETE'">
+                {{ $t('user.deleteAccount') }}
+              </button>
+            </form>
+            <p v-if="privacyError" class="error-text text-sm">{{ $t('user.privacyError') }}</p>
           </div>
           <button type="button" class="btn self-start" @click="$emit('logout')">{{ $t('user.logout') }}</button>
         </div>

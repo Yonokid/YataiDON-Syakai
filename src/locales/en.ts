@@ -1,5 +1,6 @@
 export default {
   nav: {
+    privacy: 'Privacy',
     home: 'Home',
     scores: 'Scores',
     dans: 'Dan Courses',
@@ -475,6 +476,12 @@ export default {
     qrHint:
       "Scan with your phone's camera to log in instantly. This is sensitive!",
     logout: 'Log out',
+    privacy: 'Your data',
+    hidePublic: 'Hide me from leaderboards, my public profile and replay credits',
+    exportData: 'Download my data',
+    deleteAccount: 'Delete account',
+    deleteHint: 'This permanently erases your account and all scores. Type DELETE to confirm.',
+    privacyError: 'Request failed. Please try again.',
     usernameSaveError: 'Could not save username. Please try again.',
     forceUnlock: 'Unlock everything',
     forceUnlockHint:
