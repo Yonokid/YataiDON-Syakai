@@ -142,4 +142,8 @@ onBeforeUnmount(() => document.removeEventListener('click', closeExtras))
       />
     </router-view>
   </main>
+
+  <footer class="pb-4 text-center text-xs">
+    <router-link to="/privacy" class="row-link">{{ $t('nav.privacy') }}</router-link>
+  </footer>
 </template>
