@@ -1104,6 +1104,11 @@ fetch(`${API_BASE_URL}/songs`)
             <p v-if="importError" class="error-text text-sm">{{ importError }}</p>
           </div>
           <div class="card flex flex-col gap-2">
+            <span class="muted text-sm">{{ $t('user.hirobaImport') }}</span>
+            <p class="muted text-xs">{{ $t('user.hirobaImportHint') }}</p>
+            <router-link to="/import/donderhiroba" class="btn self-start">{{ $t('user.hirobaImportButton') }}</router-link>
+          </div>
+          <div class="card flex flex-col gap-2">
             <span class="muted text-sm">{{ $t('user.t14Import') }}</span>
             <p class="muted text-xs">{{ $t('user.t14ImportHint') }}</p>
             <form class="flex flex-wrap items-end gap-2" @submit.prevent="importT14Password">

@@ -105,7 +105,7 @@ onBeforeUnmount(() => document.removeEventListener('click', closeExtras))
         :is="Component"
         :key="String(currentUser?.force_unlock)"
         v-bind="
-          route.name === 'home' || route.name === 'scores' || route.name === 'user'
+          route.name === 'home' || route.name === 'scores' || route.name === 'user' || route.name === 'import-donderhiroba'
             ? { user: currentUser, accessCode }
             : route.name === 'charts'
               ? { scores: currentUser?.scores, accessCode }
