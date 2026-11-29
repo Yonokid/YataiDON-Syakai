@@ -73,6 +73,17 @@ the title. If each entry of `GET /songs` also has `notes` (the chart's note coun
 the page tells them apart and refuses a play that belongs to a different chart. The page already uses the field when it
 is there; nothing else is needed. Without it, such titles are left out and listed.
 
+The server needs no chart files to know the note count. A finished play judges every note, so the plays made in the
+game already show it:
+
+```sql
+SELECT hash, difficulty, MAX(good + ok + bad) FROM scores
+WHERE source IS NULL AND rank > 0 GROUP BY hash, difficulty
+```
+
+Skipped plays (rank 0) and imported rows are left out. A chart nobody has played has no value and is not checked. A
+branched chart's note count depends on the route, so some plays of it may be refused.
+
 Measured on one real account (1,305 played charts) against an ESE-based song list:
 
 | `GET /songs` | Course charts matched | Several charts, left out | Different note count, left out | Not on the server |
@@ -86,44 +97,8 @@ count that did not fit the chart, so a few of them would land on a chart that is
 Picking by "newest arcade version" (`data/versions.json`) was tried and dropped: for 16 to 21 % of the picks that could
 be checked, the chart's note count did not fit the play.
 
-## Reference
+## Example implementation
 
-Framework-free Python for the checks and the keep-best merge:
-
-```python
-MAX_ROWS = 20_000
-LIMITS = {"difficulty": 4, "crown": 3, "score": 9_999_999, "good": 100_000, "ok": 100_000, "bad": 100_000,
-          "drumroll": 100_000, "max_combo": 100_000}
-
-
-def rank_for_score(score):
-    """The game's rank: 1 white .. 7 rainbow."""
-    for limit, rank in ((1_000_000, 7), (950_000, 6), (900_000, 5), (800_000, 4), (700_000, 3), (600_000, 2)):
-        if score >= limit:
-            return rank
-    return 1
-
-
-def plan_import(rows, charts, best):
-    """rows: the decoded `scores` array.
-    charts: {(hash, difficulty): note count, or None if unknown} for the charts this server has.
-    best: {(hash, difficulty): (crown, score)}, the account's best.
-    Returns (rows to insert, number skipped as not better, number rejected)."""
-    if not isinstance(rows, list) or len(rows) > MAX_ROWS:
-        raise ValueError("bad scores")
-    chosen, rejected = {}, 0
-    for row in rows:
-        if not (isinstance(row, dict) and isinstance(row.get("hash"), str)
-                and all(type(row.get(k)) is int and 0 <= row[k] <= top for k, top in LIMITS.items())):
-            rejected += 1
-            continue
-        key = (row["hash"], row["difficulty"])
-        if key not in charts or (charts[key] is not None and row["good"] + row["ok"] + row["bad"] != charts[key]):
-            rejected += 1
-            continue
-        old = chosen.get(key)
-        if old is None or (row["crown"], row["score"]) > (old["crown"], old["score"]):
-            chosen[key] = {k: row[k] for k in ("hash", *LIMITS)} | {"rank": rank_for_score(row["score"])}
-    new = [row for key, row in chosen.items() if key not in best or (row["crown"], row["score"]) > best[key]]
-    return new, len(chosen) - len(new), rejected
-```
+[`donderhiroba_backend_example.py`](donderhiroba_backend_example.py): the checks and the keep-best merge as
+`plan_import()`, the whole endpoint as `import_scores()` on `sqlite3` (one transaction, an hourly limit, the `source`
+column) and a FastAPI route, commented out. The table and column names are made up.
