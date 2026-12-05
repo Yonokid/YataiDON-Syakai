@@ -163,7 +163,7 @@ const ensoBossHp = ref<Record<string, string>>({})
 const isSaving = ref(false)
 const saveError = ref('')
 
-type Tab = 'users' | 'review' | 'titles' | 'merge' | 'keys' | 'log' | 'online'
+type Tab = 'users' | 'review' | 'titles' | 'merge' | 'keys' | 'news' | 'log' | 'online'
 const activeTab = ref<Tab>('users')
 
 interface AdminLog {
@@ -219,6 +219,8 @@ const LOG_ENDPOINTS: Record<string, string> = {
   'POST /admin/change_access_code': 'Admin: access code changed',
   'POST /admin/api_keys': 'Admin: API key created',
   'GET /admin/api_keys': 'Admin: API keys',
+  'GET /admin/news': 'Admin: news ticker',
+  'POST /admin/news': 'Admin: news ticker updated',
   'DELETE /admin/api_keys/:id': 'Admin: API key deleted',
   'POST /admin/api_keys/:id/revoke': 'Admin: API key revoked',
   'POST /admin/api_keys/:id/tournament': 'Admin: key tournament mode',
@@ -572,6 +574,40 @@ const apiKeyLabel = ref('')
 const newApiKey = ref('')
 const apiKeyError = ref('')
 
+const newsMessage = ref('')
+const newsLoaded = ref(false)
+const newsSaved = ref(false)
+const newsError = ref('')
+
+async function fetchNews() {
+  newsLoaded.value = false
+  newsSaved.value = false
+  newsError.value = ''
+  try {
+    const response = await fetch(`${API_BASE_URL}/admin/news?admin_key=${encodeURIComponent(adminKey.value)}`)
+    if (!response.ok) throw new Error(`Unexpected status ${response.status}`)
+    newsMessage.value = (await response.json()).message
+    newsLoaded.value = true
+  } catch {
+    newsError.value = t('admin.newsLoadError')
+  }
+}
+
+async function saveNews() {
+  newsSaved.value = false
+  newsError.value = ''
+  try {
+    const response = await fetch(`${API_BASE_URL}/admin/news?admin_key=${encodeURIComponent(adminKey.value)}`, {
+      method: 'POST',
+      body: new URLSearchParams({ message: newsMessage.value }),
+    })
+    if (!response.ok) throw new Error(`Unexpected status ${response.status}`)
+    newsSaved.value = true
+  } catch {
+    newsError.value = t('admin.newsSaveError')
+  }
+}
+
 async function fetchApiKeys() {
   apiKeyError.value = ''
   try {
@@ -667,6 +703,7 @@ const adminTabs = computed(() => [
   { value: 'titles' as const, label: t('admin.tabTitles') },
   { value: 'merge' as const, label: t('admin.tabMerge') },
   { value: 'keys' as const, label: t('admin.tabApiKeys') },
+  { value: 'news' as const, label: t('admin.tabNews') },
   { value: 'log' as const, label: t('admin.tabLog') },
   { value: 'online' as const, label: t('admin.tabOnline') },
 ])
@@ -717,6 +754,7 @@ function switchTab(tab: Tab) {
   if (tab !== 'log') closeLogs()
   activeTab.value = tab
   if (tab === 'keys') fetchApiKeys()
+  if (tab === 'news') fetchNews()
   if (tab === 'review') fetchSuspiciousScores()
   if (tab === 'titles' && !titlesLoaded.value) fetchTitles()
   if (tab === 'online') fetchOnlineHistory()
@@ -1281,6 +1319,18 @@ function switchSuspiciousTab(tab: 'pending' | 'import_warning') {
             </tbody>
           </table>
         </div>
+      </template>
+
+      <template v-else-if="activeTab === 'news'">
+        <form class="card flex w-full max-w-xl flex-col gap-3" @submit.prevent="saveNews">
+          <label class="flex flex-col gap-1 text-sm">
+            {{ $t('admin.newsLabel') }}
+            <textarea v-model="newsMessage" class="field" rows="3" maxlength="200" :disabled="!newsLoaded" />
+          </label>
+          <p v-if="newsError" class="error-text text-sm">{{ newsError }}</p>
+          <p v-if="newsSaved" class="text-sm">{{ $t('admin.newsSaved') }}</p>
+          <button type="submit" class="btn btn-primary self-start" :disabled="!newsLoaded">{{ $t('admin.newsSave') }}</button>
+        </form>
       </template>
 
       <template v-else-if="activeTab === 'merge'">
