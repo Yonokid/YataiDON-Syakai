@@ -114,7 +114,7 @@ onMounted(async () => {
   try {
     const [, n] = await Promise.all([
       load(),
-      fetch(`${COSTUMES}/costume_names.json`).then((r) => r.json()),
+      fetch(`${COSTUMES}/costume_names.json`, { cache: 'no-cache' }).then((r) => r.json()),
     ])
     names.value = n
     status.value = 'loaded'
