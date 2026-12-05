@@ -239,7 +239,10 @@ async function savePuchi() {
 
 // Sheets are Models/paint/<id>.png, ids 1-57; names are optional (the JSON may be cached without them)
 const paintOptions = computed(() =>
-  Array.from({ length: 57 }, (_, i) => ({ id: i + 1, name: costumeNames.value?.paint?.[i + 1]?.name ?? null })),
+  (props.user.force_unlock
+    ? Array.from({ length: 57 }, (_, i) => i + 1)
+    : [...(props.user.owned_cosmetics.paint ?? [])].sort((a, b) => a - b)
+  ).map((id) => ({ id, name: costumeNames.value?.paint?.[id]?.name ?? null })),
 )
 function paintUrl(id: number) {
   return `${import.meta.env.BASE_URL}costumes/paint/${id}.png`
@@ -716,7 +719,7 @@ fetch(`${API_BASE_URL}/songs`)
           :cos="cosIndex"
           :colors="[charaColor1, charaColor2, charaColor3]"
           :puchi="puchiIndex"
-          :paint="user.force_unlock ? paintIndex : 0"
+          :paint="paintIndex"
         />
       </div>
 
@@ -941,7 +944,7 @@ fetch(`${API_BASE_URL}/songs`)
             <p v-if="puchiSaveError" class="error-text text-sm">{{ puchiSaveError }}</p>
           </div>
 
-          <div v-if="user.force_unlock" class="card flex w-full flex-col gap-2">
+          <div v-if="paintOptions.length" class="card flex w-full flex-col gap-2">
             <span class="muted text-sm">{{ $t('user.makeup') }}</span>
             <div class="grid max-h-72 w-full grid-cols-4 gap-2 overflow-y-auto rounded-control border border-neutral-300 p-2 sm:grid-cols-6 dark:border-neutral-700">
               <button

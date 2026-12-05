@@ -37,6 +37,7 @@ interface PublicUser {
   chara_body_index: number
   chara_cos_index: number
   chara_is_costume: boolean
+  chara_paint: number | null
   puchichara: number | null
   scores: UserData['scores']
 }
@@ -129,6 +130,7 @@ watch(() => route.params.id, (id) => load(id as string))
             :cos="user.chara_cos_index"
             :colors="[user.chara_color_1, user.chara_color_2, user.chara_color_3]"
             :puchi="user.puchichara ?? -1"
+            :paint="user.chara_paint ?? 0"
           />
         </div>
       </section>
