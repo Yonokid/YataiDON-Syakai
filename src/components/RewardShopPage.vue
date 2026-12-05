@@ -16,10 +16,11 @@ const COSTUMES = `${BASE}costumes`
 
 const TILE_X = [340, 460, 580, 700, 820, 940]
 const TILE_Y = [208, 338, 502]
-// Costume, head, body, puchichara -> tile and label frame; titles have no art and borrow frame 0.
-const FRAME: Record<number, number> = { 2: 0, 3: 1, 4: 2, 5: 3 }
-const ICON_DIR: Record<number, string> = { 2: 'costume_icon', 3: 'costume_head_icon', 4: 'costume_body_icon', 5: 'acce' }
-const NAME_KEY: Record<number, string> = { 2: 'costume', 3: 'head', 4: 'body', 5: 'puchichara' }
+// Costume, head, body, puchichara, makeup -> tile (and label) frame; titles have no art and borrow frame 0.
+// Makeup has no label art and shares the head tile.
+const FRAME: Record<number, number> = { 2: 0, 3: 1, 4: 2, 5: 3, 7: 1 }
+const ICON_DIR: Record<number, string> = { 2: 'costume_icon', 3: 'costume_head_icon', 4: 'costume_body_icon', 5: 'acce', 7: 'paint' }
+const NAME_KEY: Record<number, string> = { 2: 'costume', 3: 'head', 4: 'body', 5: 'puchichara', 7: 'paint' }
 
 const props = defineProps<{ accessCode: string }>()
 
@@ -151,10 +152,10 @@ onBeforeUnmount(() => {
             <img :src="`${ART}/tile/${tileFrame(g)}.png`" alt="" />
             <span v-if="g.type === 6" class="tag">{{ $t('rewardShop.titleTag') }}</span>
             <template v-else>
-              <span class="icon" :class="{ two: g.type === 5 }">
+              <span class="icon" :class="{ two: g.type === 5, paint: g.type === 7 }">
                 <img :src="`${COSTUMES}/${ICON_DIR[g.type]}/${g.id}.png`" alt="" />
               </span>
-              <img :src="`${ART}/label/${tileFrame(g)}.png`" alt="" class="label" />
+              <img v-if="g.type !== 7" :src="`${ART}/label/${tileFrame(g)}.png`" alt="" class="label" />
             </template>
             <img :src="`${ART}/coin.png`" alt="" class="cost-coin" />
             <span class="cost">{{ g.cost }}</span>
@@ -173,7 +174,7 @@ onBeforeUnmount(() => {
       @click.self="close"
     >
       <div class="pop-card card rounded-2xl flex w-full max-w-xs flex-col items-center gap-3 text-center" role="dialog" aria-modal="true">
-        <div class="preview" :class="{ two: selected.type === 5 }">
+        <div class="preview" :class="{ two: selected.type === 5, paint: selected.type === 7 }">
           <span v-if="selected.type === 6" class="text-lg font-bold">{{ $t('rewardShop.titleTag') }}</span>
           <img v-else :src="`${COSTUMES}/${ICON_DIR[selected.type]}/${selected.id}.png`" alt="" />
         </div>
@@ -248,8 +249,9 @@ onBeforeUnmount(() => {
   height: 100%;
   object-fit: contain;
 }
-/* acce sheets hold two frames stacked; show the first */
-.icon.two img {
+/* acce sheets hold two frames stacked, paint sheets twelve; show the first */
+.icon.two img,
+.icon.paint img {
   height: 200%;
   object-fit: cover;
   object-position: top;
@@ -316,10 +318,15 @@ onBeforeUnmount(() => {
   height: 100%;
   object-fit: contain;
 }
-.preview.two img {
+.preview.two img,
+.preview.paint img {
   height: 200%;
   object-fit: cover;
   object-position: top;
+}
+.icon.paint img,
+.preview.paint img {
+  height: 1200%;
 }
 .pop-enter-active,
 .pop-leave-active {

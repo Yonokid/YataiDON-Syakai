@@ -33,7 +33,7 @@ export interface UserData {
   force_unlock: boolean
   nameplate_bg: number | null
   player_board: number | null
-  owned_cosmetics: { costume: number[]; head: number[]; body: number[] }
+  owned_cosmetics: { costume: number[]; head: number[]; body: number[]; paint: number[] }
   unlocked_titles: UnlockedTitle[]
   import_requested: boolean
   import_completed: boolean

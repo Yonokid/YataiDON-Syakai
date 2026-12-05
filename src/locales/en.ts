@@ -409,6 +409,8 @@ export default {
       title: 'Comes with a title',
       reward_track: 'Don point reward track',
       shop: 'Reward shop',
+      gacha: 'Tournament gacha',
+      force_unlock: 'Unlock everything only',
       ai_battle: 'AI Battle',
       campaign: 'Campaign',
       unavailable: 'Not obtainable yet',

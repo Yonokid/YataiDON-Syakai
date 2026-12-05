@@ -3,7 +3,7 @@ import { computed, onMounted, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import SegControl from './SegControl.vue'
 
-type Kind = 'costume' | 'head' | 'body'
+type Kind = 'costume' | 'head' | 'body' | 'puchichara' | 'paint'
 
 interface Condition {
   kind: Kind
@@ -30,6 +30,8 @@ const KINDS: { kind: Kind; label: string }[] = [
   { kind: 'costume', label: 'cosmetics.kindCostume' },
   { kind: 'head', label: 'cosmetics.kindHead' },
   { kind: 'body', label: 'cosmetics.kindBody' },
+  { kind: 'puchichara', label: 'user.puchichara' },
+  { kind: 'paint', label: 'user.makeup' },
 ]
 
 const props = defineProps<{ accessCode: string }>()
@@ -86,17 +88,34 @@ onMounted(async () => {
         return r.json() as Promise<{ owned: Record<Kind, number[]>; conditions: Condition[] }>
       }),
       fetch(`${BASE}costumes/costume_names.json`).then(
-        (r) => r.json() as Promise<Record<Kind, Record<string, { icon: string; name: string | null }>>>,
+        (r) => r.json() as Promise<Record<Kind, Record<string, { icon?: string; name: string | null }>>>,
       ),
     ])
     const conditions = new Map(server.conditions.map((c) => [`${c.kind}:${c.id}`, c]))
+    // Most puchichara have no name, so list whatever the server knows of and number the rest.
+    const puchiIds = new Set([
+      ...server.owned.puchichara,
+      ...server.conditions.filter((c) => c.kind === 'puchichara').map((c) => c.id),
+    ])
+    const puchichara = Object.fromEntries(
+      [...puchiIds]
+        .sort((a, b) => a - b)
+        .map((id) => [id, names.puchichara[id] ?? { icon: `acce/${id}.png`, name: `#${id}` }]),
+    )
+    const paint = Object.fromEntries(
+      Array.from({ length: 57 }, (_, i) => i + 1).map((id) => [
+        id,
+        { icon: `paint/${id}.png`, name: names.paint?.[id]?.name ?? `#${id}` },
+      ]),
+    )
+    const listed = { ...names, puchichara, paint }
     cosmetics.value = KINDS.flatMap(({ kind }) =>
-      Object.entries(names[kind]).flatMap(([key, entry]) => {
+      Object.entries(listed[kind]).flatMap(([key, entry]) => {
         const id = Number(key)
         const condition = conditions.get(`${kind}:${id}`)
         const unlocked = server.owned[kind].includes(id)
-        // id 0 is "take it off"; anything with no condition and not owned is unused or hidden.
-        if (id === 0 || !entry.name || (!condition && !unlocked)) return []
+        // id 0 is "take it off" (a real puchichara, though); anything with no condition and not owned is unused or hidden.
+        if ((id === 0 && kind !== 'puchichara') || !entry.name || !entry.icon || (!condition && !unlocked)) return []
         return [
           {
             kind,
@@ -159,7 +178,7 @@ onMounted(async () => {
                 : 'opacity-60'
             "
           >
-            <img :src="`${BASE}costumes/${c.icon}`" alt="" loading="lazy" class="h-12 w-12 shrink-0" />
+            <img :src="`${BASE}costumes/${c.icon}`" alt="" loading="lazy" class="h-12 w-12 shrink-0 object-cover object-top" />
             <div class="min-w-0">
               <div class="flex flex-wrap items-center gap-2">
                 <span class="muted text-xs">{{ $t(KINDS.find((k) => k.kind === c.kind)!.label) }}</span>
