@@ -104,7 +104,7 @@ export default {
     apiKeyTournamentHint: 'Enable Tournament mode for this specific key',
     apiKeyCampaignError: 'Failed to change the campaign.',
     thNews: 'News ticker',
-    apiKeyNewsHint: 'Scrolled on the title and entry screens of the cabinet holding this key; empty turns it off',
+    apiKeyNewsHint: 'Scrolled on the title screen of the cabinet holding this key; empty turns it off',
     apiKeyNewsError: 'Failed to save the news ticker.',
     apiKeyCampaignHint: 'Run this campaign on the cabinet holding this key',
     campaign: {
