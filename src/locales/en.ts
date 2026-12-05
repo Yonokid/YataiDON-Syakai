@@ -114,6 +114,8 @@ export default {
       chao: 'Ciao',
       mario: 'Mario Kart Bonus',
       kinotake: 'Kinotake Battle',
+      touhou: 'Touhou Project Collab',
+      imas15: 'THE iDOLM@STER 15th Collab',
     },
     thKeyId: 'Key ID',
     thLabel: 'Label',
