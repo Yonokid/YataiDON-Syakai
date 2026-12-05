@@ -87,7 +87,7 @@ onMounted(async () => {
         if (!r.ok) throw new Error(`Unexpected status ${r.status}`)
         return r.json() as Promise<{ owned: Record<Kind, number[]>; conditions: Condition[] }>
       }),
-      fetch(`${BASE}costumes/costume_names.json`).then(
+      fetch(`${BASE}costumes/costume_names.json`, { cache: 'no-cache' }).then(
         (r) => r.json() as Promise<Record<Kind, Record<string, { icon?: string; name: string | null }>>>,
       ),
     ])

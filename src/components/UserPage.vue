@@ -146,7 +146,7 @@ async function saveCharaColors() {
 }
 
 const costumeNames = ref<CostumeNames | null>(null)
-fetch(`${import.meta.env.BASE_URL}costumes/costume_names.json`)
+fetch(`${import.meta.env.BASE_URL}costumes/costume_names.json`, { cache: 'no-cache' })
   .then((r) => r.json())
   .then((d) => (costumeNames.value = d))
 
