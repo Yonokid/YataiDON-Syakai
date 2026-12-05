@@ -163,7 +163,7 @@ const ensoBossHp = ref<Record<string, string>>({})
 const isSaving = ref(false)
 const saveError = ref('')
 
-type Tab = 'users' | 'review' | 'titles' | 'merge' | 'keys' | 'news' | 'log' | 'online'
+type Tab = 'users' | 'review' | 'titles' | 'merge' | 'keys' | 'log' | 'online'
 const activeTab = ref<Tab>('users')
 
 interface AdminLog {
@@ -219,12 +219,11 @@ const LOG_ENDPOINTS: Record<string, string> = {
   'POST /admin/change_access_code': 'Admin: access code changed',
   'POST /admin/api_keys': 'Admin: API key created',
   'GET /admin/api_keys': 'Admin: API keys',
-  'GET /admin/news': 'Admin: news ticker',
-  'POST /admin/news': 'Admin: news ticker updated',
   'DELETE /admin/api_keys/:id': 'Admin: API key deleted',
   'POST /admin/api_keys/:id/revoke': 'Admin: API key revoked',
   'POST /admin/api_keys/:id/tournament': 'Admin: key tournament mode',
   'POST /admin/api_keys/:id/campaign': 'Admin: key campaign',
+  'POST /admin/api_keys/:id/news': 'Admin: key news ticker',
   'GET /admin/logs': 'Admin: logs',
   'POST /admin/logs/clear': 'Admin: logs cleared',
   'GET /titles': 'Titles',
@@ -564,6 +563,7 @@ interface ApiKey {
   last_used: string | null
   tournament: boolean
   campaigns: string[]
+  news: string
 }
 
 // campaigns the backend knows (KNOWN_CAMPAIGNS in hiroba lib/security.py)
@@ -573,40 +573,6 @@ const apiKeys = ref<ApiKey[]>([])
 const apiKeyLabel = ref('')
 const newApiKey = ref('')
 const apiKeyError = ref('')
-
-const newsMessage = ref('')
-const newsLoaded = ref(false)
-const newsSaved = ref(false)
-const newsError = ref('')
-
-async function fetchNews() {
-  newsLoaded.value = false
-  newsSaved.value = false
-  newsError.value = ''
-  try {
-    const response = await fetch(`${API_BASE_URL}/admin/news?admin_key=${encodeURIComponent(adminKey.value)}`)
-    if (!response.ok) throw new Error(`Unexpected status ${response.status}`)
-    newsMessage.value = (await response.json()).message
-    newsLoaded.value = true
-  } catch {
-    newsError.value = t('admin.newsLoadError')
-  }
-}
-
-async function saveNews() {
-  newsSaved.value = false
-  newsError.value = ''
-  try {
-    const response = await fetch(`${API_BASE_URL}/admin/news?admin_key=${encodeURIComponent(adminKey.value)}`, {
-      method: 'POST',
-      body: new URLSearchParams({ message: newsMessage.value }),
-    })
-    if (!response.ok) throw new Error(`Unexpected status ${response.status}`)
-    newsSaved.value = true
-  } catch {
-    newsError.value = t('admin.newsSaveError')
-  }
-}
 
 async function fetchApiKeys() {
   apiKeyError.value = ''
@@ -677,6 +643,20 @@ async function setTournament(key: ApiKey, enabled: boolean) {
   }
 }
 
+async function setNews(key: ApiKey, message: string) {
+  apiKeyError.value = ''
+  try {
+    const response = await fetch(
+      `${API_BASE_URL}/admin/api_keys/${encodeURIComponent(key.key_id)}/news?admin_key=${encodeURIComponent(adminKey.value)}`,
+      { method: 'POST', body: new URLSearchParams({ message }) },
+    )
+    if (!response.ok) throw new Error(`Unexpected status ${response.status}`)
+    await fetchApiKeys()
+  } catch {
+    apiKeyError.value = t('admin.apiKeyNewsError')
+  }
+}
+
 async function setCampaign(key: ApiKey, campaign: string, enabled: boolean) {
   apiKeyError.value = ''
   try {
@@ -703,7 +683,6 @@ const adminTabs = computed(() => [
   { value: 'titles' as const, label: t('admin.tabTitles') },
   { value: 'merge' as const, label: t('admin.tabMerge') },
   { value: 'keys' as const, label: t('admin.tabApiKeys') },
-  { value: 'news' as const, label: t('admin.tabNews') },
   { value: 'log' as const, label: t('admin.tabLog') },
   { value: 'online' as const, label: t('admin.tabOnline') },
 ])
@@ -754,7 +733,6 @@ function switchTab(tab: Tab) {
   if (tab !== 'log') closeLogs()
   activeTab.value = tab
   if (tab === 'keys') fetchApiKeys()
-  if (tab === 'news') fetchNews()
   if (tab === 'review') fetchSuspiciousScores()
   if (tab === 'titles' && !titlesLoaded.value) fetchTitles()
   if (tab === 'online') fetchOnlineHistory()
@@ -1167,6 +1145,7 @@ function switchSuspiciousTab(tab: 'pending' | 'import_warning') {
                 >
                   {{ $t(`admin.campaign.${campaign}`) }}
                 </th>
+                <th class="th-cell" :title="$t('admin.apiKeyNewsHint')">{{ $t('admin.thNews') }}</th>
                 <th class="th-cell"></th>
               </tr>
             </thead>
@@ -1203,6 +1182,17 @@ function switchSuspiciousTab(tab: 'pending' | 'import_warning') {
                   />
                 </td>
                 <td class="td-cell">
+                  <input
+                    type="text"
+                    class="field w-64"
+                    maxlength="200"
+                    :value="key.news"
+                    :disabled="!!key.revoked_at"
+                    :aria-label="$t('admin.thNews')"
+                    @change="setNews(key, ($event.target as HTMLInputElement).value)"
+                  />
+                </td>
+                <td class="td-cell">
                   <button v-if="!key.revoked_at" type="button" class="btn btn-danger" @click="revokeApiKey(key)">
                     {{ $t('admin.apiKeyRevoke') }}
                   </button>
@@ -1212,7 +1202,7 @@ function switchSuspiciousTab(tab: 'pending' | 'import_warning') {
                 </td>
               </tr>
               <tr v-if="apiKeys.length === 0">
-                <td class="td-cell muted" :colspan="7 + CAMPAIGNS.length">{{ $t('admin.noApiKeys') }}</td>
+                <td class="td-cell muted" :colspan="8 + CAMPAIGNS.length">{{ $t('admin.noApiKeys') }}</td>
               </tr>
             </tbody>
           </table>
@@ -1319,18 +1309,6 @@ function switchSuspiciousTab(tab: 'pending' | 'import_warning') {
             </tbody>
           </table>
         </div>
-      </template>
-
-      <template v-else-if="activeTab === 'news'">
-        <form class="card flex w-full max-w-xl flex-col gap-3" @submit.prevent="saveNews">
-          <label class="flex flex-col gap-1 text-sm">
-            {{ $t('admin.newsLabel') }}
-            <textarea v-model="newsMessage" class="field" rows="3" maxlength="200" :disabled="!newsLoaded" />
-          </label>
-          <p v-if="newsError" class="error-text text-sm">{{ newsError }}</p>
-          <p v-if="newsSaved" class="text-sm">{{ $t('admin.newsSaved') }}</p>
-          <button type="submit" class="btn btn-primary self-start" :disabled="!newsLoaded">{{ $t('admin.newsSave') }}</button>
-        </form>
       </template>
 
       <template v-else-if="activeTab === 'merge'">
