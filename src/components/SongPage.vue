@@ -105,7 +105,7 @@ const variants = computed(() => {
 async function loadLeaderboard(hash: string) {
   entriesStatus.value = 'loading'
   try {
-    const response = await fetch(`${API_BASE_URL}/song_leaderboard?hash=${encodeURIComponent(hash)}`)
+    const response = await fetch(`${API_BASE_URL}/song_leaderboard?hash=${encodeURIComponent(hash)}${accessCode.value ? `&access_code=${encodeURIComponent(accessCode.value)}` : ''}`)
     if (!response.ok) throw new Error(`Unexpected status ${response.status}`)
     const data: { leaderboard: ScoreEntry[] } = await response.json()
     entries.value = data.leaderboard

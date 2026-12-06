@@ -673,7 +673,7 @@
             "difficulty": "ura",
             "order": 2,
             "index": 2,
-            "hash": "9f00f24a64219184b6bb943ab88112b8",
+            "hash": "e402e4dab992ced888b62cf42901b47b",
             "title": {
               "en": "Hoshikuzu Struck",
               "ja": "星屑ストラック",
@@ -719,7 +719,7 @@
             "difficulty": "ura",
             "order": 6,
             "index": 6,
-            "hash": "6c65657de4c374456fa3b65e68aaf745",
+            "hash": "b7dbd2a02516cb23c79dc632c37ea5b6",
             "title": {
               "en": "Taiko Drum Monster",
               "ja": "Taiko Drum Monster",
@@ -938,7 +938,7 @@
             "difficulty": "oni",
             "order": 25,
             "index": 24,
-            "hash": "2e00ec8a5e0e24e0ce4b15fdd48c80e0",
+            "hash": "74544b584b7d7d8f3cf71f141d744f13",
             "title": {
               "en": "Dead or Die",
               "ja": "デッド・オア・ダイ",
@@ -1031,7 +1031,7 @@
             "difficulty": "ura",
             "order": 33,
             "index": 30,
-            "hash": "f92132c8985dc98d2808c22c6a662026",
+            "hash": "5679fed90be94e36253cc3bb223ffee4",
             "title": {
               "ja": "パン vs ごはん！ 大決戦！【達人】",
               "en": "PAN vs GOHAN! DAIKESSEN! 【達人】",
@@ -1300,7 +1300,7 @@
             "difficulty": "oni",
             "order": 16,
             "index": 18,
-            "hash": "0a19e05f4452740ad56d901ba5c34924",
+            "hash": "0fe1081a2689eb36a500268132b43803",
             "title": {
               "en": "Dokadoka",
               "ja": "弩蚊怒夏",
@@ -1699,7 +1699,7 @@
             "difficulty": "oni",
             "order": 51,
             "index": 3,
-            "hash": "e496b388f1c24708bbd877ccedd26cba",
+            "hash": "efaea31e1287a6a30dc7c1f269801e1a",
             "title": {
               "ja": "パン vs ごはん！ 大決戦！【達人】",
               "en": "PAN vs GOHAN! DAIKESSEN! 【達人】",
@@ -1711,7 +1711,7 @@
             "difficulty": "oni",
             "order": 52,
             "index": 47,
-            "hash": "2b8f0682db4c8ad556bb91a8569142af",
+            "hash": "58029ff55ee8300636d88015666292df",
             "title": {
               "en": "Aru Fuwa",
               "ja": "或ル不和",
@@ -2592,7 +2592,7 @@
             "difficulty": "ura",
             "order": 60,
             "index": 57,
-            "hash": "1743ec50a17a4faf46ae02958bed90c0",
+            "hash": "a4251e2f415f4c6dcbd79987c674667d",
             "title": {
               "en": "Altale",
               "ja": "Altale"
@@ -2701,7 +2701,7 @@
             "difficulty": "oni",
             "order": 5,
             "index": 4,
-            "hash": "5c381ed6edcc0a53241e84bbd1fdea37",
+            "hash": "970ecbee9e0acf7ccdb22ffc12d649f0",
             "title": {
               "en": "Doom Noiz",
               "ja": "Doom Noiz",
@@ -2815,7 +2815,7 @@
             "difficulty": "oni",
             "order": 15,
             "index": 13,
-            "hash": "c72eb4fe82a0e8cbb299583ddfacf7c8",
+            "hash": "bf0e8c45af437282cd3c9a989acc8f01",
             "title": {
               "en": "Taiko Drum Monster",
               "ja": "Taiko Drum Monster",
@@ -3004,7 +3004,7 @@
             "difficulty": "oni",
             "order": 32,
             "index": 29,
-            "hash": "7e69b7efc65806871f453243e05f0cc2",
+            "hash": "f96150f5b271503d5abf1645ed018564",
             "title": {
               "en": "Ano Hi Deaeta Kiseki",
               "ja": "あの日出会えたキセキ",
@@ -3881,7 +3881,7 @@
             "difficulty": "oni",
             "order": 8,
             "index": 7,
-            "hash": "5aac129d279ff829a1590b9b7279d393",
+            "hash": "e87ce609a567a4620ef32db174ad9c9b",
             "title": {
               "en": "Hoshikuzu Struck",
               "ja": "星屑ストラック",
@@ -4098,7 +4098,7 @@
             "difficulty": "ura",
             "order": 27,
             "index": 26,
-            "hash": "f92132c8985dc98d2808c22c6a662026",
+            "hash": "5679fed90be94e36253cc3bb223ffee4",
             "title": {
               "ja": "パン vs ごはん！ 大決戦！【普通】",
               "en": "PAN vs GOHAN! DAIKESSEN! 【普通】",
@@ -4110,7 +4110,7 @@
             "difficulty": "oni",
             "order": 28,
             "index": 27,
-            "hash": "e496b388f1c24708bbd877ccedd26cba",
+            "hash": "efaea31e1287a6a30dc7c1f269801e1a",
             "title": {
               "ja": "パン vs ごはん！ 大決戦！【普通】",
               "en": "PAN vs GOHAN! DAIKESSEN! 【普通】",

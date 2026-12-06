@@ -19,6 +19,7 @@ const UPDATED = '2026-11-28'
       <li>Account: access code, player name, title, appearance, settings, favorites and unlocks.</li>
       <li>If you register with an IC card: an access code derived from the card's identifier (IDm).</li>
       <li>Play history: scores, dan and battle results, replays, and play times.</li>
+      <li>Who you follow on other players' profiles, which others see as follower counts and your name in their lists.</li>
       <li>If you link Discord: your Discord user ID.</li>
       <li>Technical data: IP address, game version and request details.</li>
     </ul>
