@@ -7,12 +7,13 @@ import { useRoute } from 'vue-router'
 import type { UserData } from '../types'
 import { useSongDisplay } from '../composables/useSongDisplay'
 import { STORAGE_KEY } from '../stores/auth'
+import FriendsPanel from './FriendsPanel.vue'
 import HirobaImport from './HirobaImport.vue'
 import Nameplate, { type NameplateColor } from './Nameplate.vue'
 import TabNav from './TabNav.vue'
 
 // Keeps three.js out of the main bundle
-const TABS = ['profile', 'character', 'play', 'account', 'hiroba'] as const
+const TABS = ['profile', 'character', 'play', 'friends', 'account', 'hiroba'] as const
 const queryTab = useRoute().query.tab
 const tab = ref<(typeof TABS)[number]>(TABS.find((v) => v === queryTab) ?? 'profile')
 const Chara3DViewer = defineAsyncComponent(() => import('./Chara3DViewer.vue'))
@@ -1069,6 +1070,10 @@ fetch(`${API_BASE_URL}/songs`)
             <p class="muted text-xs">{{ $t('user.favoritesHint') }}</p>
             <p v-if="favoritesSaveError" class="error-text text-sm">{{ favoritesSaveError }}</p>
           </div>
+        </div>
+
+        <div v-if="tab === 'friends'" class="flex flex-col gap-4">
+          <FriendsPanel :access-code="accessCode" :scope="user.settings?.leaderboard_scope ?? 'public'" />
         </div>
 
         <div v-show="tab === 'hiroba'" class="flex flex-col gap-4">

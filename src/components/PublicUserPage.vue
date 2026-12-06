@@ -39,6 +39,12 @@ interface PublicUser {
   chara_is_costume: boolean
   chara_paint: number | null
   puchichara: number | null
+  is_self?: boolean
+  following?: boolean
+  follows_you?: boolean
+  rival?: boolean
+  follower_count: number
+  following_count: number
   scores: UserData['scores']
 }
 
@@ -88,10 +94,25 @@ async function sendReplayToGame(scoreId: number) {
   }
 }
 
-async function load(id: string) {
-  status.value = 'loading'
+const followError = ref(false)
+
+async function toggleFollow() {
+  if (!user.value || !accessCode.value) return
+  followError.value = false
+  const response = await fetch(`${API_BASE_URL}/friends/follow?id=${user.value.id}`, {
+    method: user.value.following ? 'DELETE' : 'POST',
+    headers: { 'X-Access-Code': accessCode.value },
+  }).catch(() => null)
+  if (response?.ok) await load(String(user.value.id), false)
+  else followError.value = true
+}
+
+async function load(id: string, showLoading = true) {
+  if (showLoading) status.value = 'loading'
   try {
-    const response = await fetch(`${API_BASE_URL}/public_user?id=${encodeURIComponent(id)}`)
+    const response = await fetch(`${API_BASE_URL}/public_user?id=${encodeURIComponent(id)}`, {
+      headers: accessCode.value ? { 'X-Access-Code': accessCode.value } : {},
+    })
     if (response.status === 404) {
       status.value = 'not-found'
       return
@@ -133,6 +154,18 @@ watch(() => route.params.id, (id) => load(id as string))
             :paint="user.chara_paint ?? 0"
           />
         </div>
+      </section>
+
+      <section class="card flex flex-wrap items-center justify-between gap-2">
+        <span class="muted text-sm">
+          {{ $t('friends.counts', { followers: user.follower_count, following: user.following_count }) }}
+          <template v-if="user.rival"> · {{ $t('friends.rival') }}</template>
+          <template v-else-if="user.follows_you"> · {{ $t('friends.followsYou') }}</template>
+        </span>
+        <button v-if="accessCode && user.is_self === false" type="button" class="btn" @click="toggleFollow">
+          {{ user.following ? $t('friends.unfollow') : $t('friends.follow') }}
+        </button>
+        <span v-if="followError" class="error-text text-sm">{{ $t('common.serverError') }}</span>
       </section>
 
       <TabNav v-model="tab" :tabs="tabs" />

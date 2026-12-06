@@ -655,7 +655,7 @@
           {
             "difficulty": "ura",
             "order": 26,
-            "hash": "b62837547ddc54d26c0d5e8aeacdbfe1",
+            "hash": "abb213f49191701331479271e1345e63",
             "title": {
               "en": "Ame to Petra",
               "ja": "雨とペトラ",
@@ -1687,7 +1687,7 @@
           {
             "difficulty": "oni",
             "order": 69,
-            "hash": "c69f04ebb174d6b3655cec850cc0bf77",
+            "hash": "3907069a9915449f7c1af28c871fa3ce",
             "title": {
               "en": "Kurofune Raikou",
               "ja": "黒船来航",
@@ -1791,7 +1791,7 @@
           {
             "difficulty": "oni",
             "order": 1,
-            "hash": "fdecc0c7461478d038836ea60d3bb04d",
+            "hash": "3d9132ee727637809bc2d7f003f42e34",
             "title": {
               "en": "High Spec NEET",
               "ja": "ハイスペックニート",
@@ -1812,7 +1812,7 @@
           {
             "difficulty": "oni",
             "order": 3,
-            "hash": "c69f04ebb174d6b3655cec850cc0bf77",
+            "hash": "3907069a9915449f7c1af28c871fa3ce",
             "title": {
               "en": "Kurofune Raikou",
               "ja": "黒船来航",
@@ -1972,7 +1972,7 @@
           {
             "difficulty": "oni",
             "order": 18,
-            "hash": "4e433da2e2101de9077d645b15b7cd30",
+            "hash": "084e26c9a0b4641dd849e31a7c67b02a",
             "title": {
               "en": "Moshi-moshi Kamisama",
               "ja": "もしもし神様",
@@ -2379,7 +2379,7 @@
           {
             "difficulty": "ura",
             "order": 56,
-            "hash": "3fd1eeea35fd5179911e1eee0737a980",
+            "hash": "3fda3057866077db52d9e3149eb53de4",
             "title": {
               "en": "Dramaturgy",
               "ja": "ドラマツルギー",
@@ -3225,7 +3225,7 @@
           {
             "difficulty": "oni",
             "order": 59,
-            "hash": "c69f04ebb174d6b3655cec850cc0bf77",
+            "hash": "3907069a9915449f7c1af28c871fa3ce",
             "title": {
               "en": "Kurofune Raikou",
               "ja": "黒船来航",
@@ -3888,7 +3888,7 @@
           {
             "difficulty": "oni",
             "order": 45,
-            "hash": "325979641d1bafcfc3e1e9f857e6d063",
+            "hash": "a7ed8066ccf2284f72574becfa724b54",
             "title": {
               "en": "Altale",
               "ja": "Altale"
