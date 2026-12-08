@@ -213,9 +213,9 @@ function puchiUrl(id: number) {
   return `${import.meta.env.BASE_URL}costumes/acce/${id}.png`
 }
 
-// Sheets are Models/acce/<id>.png, ids 0-212
+// Sheets are Models/acce/<id>.png, ids 0-210
 const ownedPuchis = computed(() =>
-  props.user.force_unlock ? Array.from({ length: 213 }, (_, id) => id) : (props.user.owned_puchichara ?? []),
+  props.user.force_unlock ? Array.from({ length: 211 }, (_, id) => id).filter((id) => id !== 135) : (props.user.owned_puchichara ?? []),
 )
 const puchiIndex = ref(props.user.puchichara ?? -1)
 const isSavingPuchi = ref(false)
