@@ -119,6 +119,7 @@ watch(rememberMe, (remember) => {
         <a href="https://guide.tjadataba.se/yataidon/" target="_blank" rel="noopener" class="btn">
           {{ $t('accessCode.setupGuide') }}
         </a>
+        <a href="/play/" class="btn">{{ $t('accessCode.tryDemo') }}</a>
       </div>
     </section>
 

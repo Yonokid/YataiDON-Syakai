@@ -88,6 +88,7 @@ export default {
     uploadConfig: 'Upload config.toml',
     configInvalid: 'No access_code_1 found in file',
     tagline: 'A TJA player and Taiko simulator',
+    tryDemo: 'Try it in your browser',
     heading: 'Log in',
     hint: 'Enter the 20-character access code from YataiDON.',
     or: 'or',
