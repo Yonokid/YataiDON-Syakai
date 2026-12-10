@@ -171,12 +171,13 @@ function sumBestPerSong<T extends { title: Record<string, string>; subtitle: Rec
   return total
 }
 
-const donderPower = computed(() =>
-  sumBestPerSong(
-    props.user.scores.filter((s) => inSelection(s.hash, s.difficulty)),
+const donderPower = computed(() => {
+  const selected = new Set(possibleCharts.value.map((s) => s.hash))
+  return sumBestPerSong(
+    props.user.scores.filter((s) => selected.has(s.hash)),
     (s) => s.donder_power,
-  ),
-)
+  )
+})
 const donderPowerMax = computed(() => sumBestPerSong(possibleCharts.value, (s) => s.donder_power_max))
 const donderPowerPercent = computed(() =>
   donderPowerMax.value === 0 ? 0 : (donderPower.value / donderPowerMax.value) * 100,
