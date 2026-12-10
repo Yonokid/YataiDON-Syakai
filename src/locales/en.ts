@@ -361,6 +361,7 @@ export default {
     noResults: 'No matching scores.',
     bestSongsTitle: 'Best 50 Songs',
     statsTitle: 'Crown Statistics',
+    donderPower: 'Donder Power',
     totalsTitle: 'Note Totals',
     good: 'Good',
     ok: 'OK',
