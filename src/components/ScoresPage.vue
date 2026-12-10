@@ -113,10 +113,17 @@ onMounted(async () => {
   }
 })
 
-const versionOptions = computed(() => Object.keys(versionHashes).sort())
+const versionGroups = computed(() => {
+  const groups = new Map<string, string[]>()
+  for (const key of Object.keys(versionHashes).sort()) {
+    const category = key.split('/')[0]!
+    groups.set(category, [...(groups.get(category) ?? []), key])
+  }
+  return [...groups]
+})
 
 function versionLabel(key: string) {
-  return key.replace('/', ' - ')
+  return key.split('/').slice(1).join('/').replace(/^\d+\s+/, '')
 }
 
 const difficultyOptions = computed(() =>
@@ -309,7 +316,9 @@ const genreSections = computed(() => {
       <div class="flex flex-wrap gap-2">
         <select v-model="selectedVersion" class="field">
           <option value="all">{{ $t('scores.allVersions') }}</option>
-          <option v-for="key in versionOptions" :key="key" :value="key">{{ versionLabel(key) }}</option>
+          <optgroup v-for="[category, keys] in versionGroups" :key="category" :label="category">
+            <option v-for="key in keys" :key="key" :value="key">{{ versionLabel(key) }}</option>
+          </optgroup>
         </select>
         <select v-model="selectedDifficulty" class="field">
           <option value="all">{{ $t('scores.allDifficulties') }}</option>
