@@ -21,6 +21,8 @@ const tabs = computed(() => [
   { value: 'all' as const, label: t('publicUser.allScores') },
 ])
 
+const recentScores = computed(() => [...(user.value?.scores ?? [])].sort((a, b) => b.score_id - a.score_id))
+
 const Chara3DViewer = defineAsyncComponent(() => import('./Chara3DViewer.vue'))
 
 interface PublicUser {
@@ -188,7 +190,7 @@ watch(() => route.params.id, (id) => load(id as string))
             </tr>
           </thead>
           <tbody>
-            <tr v-for="entry in user.scores.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE)" :key="`${entry.hash}-${entry.difficulty}`">
+            <tr v-for="entry in recentScores.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE)" :key="`${entry.hash}-${entry.difficulty}`">
               <td class="td-cell">
                 <router-link :to="`/songs/${entry.hash}`" class="row-link">{{ songTitle(entry.title) }}</router-link>
               </td>

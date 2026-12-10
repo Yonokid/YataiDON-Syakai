@@ -56,8 +56,9 @@ watch(search, () => (page.value = 1))
 
 const filteredScores = computed(() => {
   const q = search.value.trim().toLowerCase()
-  if (!q) return props.user.scores
-  return props.user.scores.filter((entry) => songTitle(entry.title).toLowerCase().includes(q))
+  const recent = [...props.user.scores].sort((a, b) => b.score_id - a.score_id)
+  if (!q) return recent
+  return recent.filter((entry) => songTitle(entry.title).toLowerCase().includes(q))
 })
 
 const pagedScores = computed(() => filteredScores.value.slice((page.value - 1) * PAGE_SIZE, page.value * PAGE_SIZE))
