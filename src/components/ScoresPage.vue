@@ -217,12 +217,13 @@ const genreSections = computed(() => {
       crown: crownByKey.value.get(`${s.hash}-${s.difficulty}`) ?? 0,
       hash: s.hash,
     }))
-    const crowns = new Set(badges.map((b) => b.crown))
+    const lowest = Math.min(...badges.map((b) => b.crown))
+    const allCrowned = lowest > 0
     const row: GenreRow = {
       key: songKey(sorted[0]!),
       title: sorted[0]!.title,
       hash: sorted[sorted.length - 1]!.hash,
-      rowCrown: crowns.size === 1 ? badges[0]!.crown : null,
+      rowCrown: allCrowned || badges.every((b) => b.crown === lowest) ? lowest : null,
       badges,
     }
     const genre = sorted[0]!.genre
