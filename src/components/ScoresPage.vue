@@ -19,6 +19,7 @@ interface CatalogSong {
   difficulty: number
   level: number
   genre: string
+  donder_power_max: number
 }
 
 const tab = ref<'all' | 'best' | 'stats'>('all')
@@ -144,13 +145,42 @@ const crownByKey = computed(() => {
   return map
 })
 
-const possibleCharts = computed(() => {
-  const hashSet =
-    selectedVersion.value === 'all'
-      ? null
-      : new Set((versionHashes as Record<string, string[]>)[selectedVersion.value] ?? [])
-  return catalog.value.filter((s) => (hashSet === null || hashSet.has(s.hash)) && difficultyMatches(s.difficulty))
-})
+const selectedHashes = computed(() =>
+  selectedVersion.value === 'all'
+    ? null
+    : new Set((versionHashes as Record<string, string[]>)[selectedVersion.value] ?? []),
+)
+
+function inSelection(hash: string, difficulty: number) {
+  return (selectedHashes.value === null || selectedHashes.value.has(hash)) && difficultyMatches(difficulty)
+}
+
+const possibleCharts = computed(() => catalog.value.filter((s) => inSelection(s.hash, s.difficulty)))
+
+function sumBestPerSong<T extends { title: Record<string, string>; subtitle: Record<string, string> }>(
+  items: T[],
+  value: (item: T) => number,
+) {
+  const best = new Map<string, number>()
+  for (const item of items) {
+    const key = songKey(item)
+    best.set(key, Math.max(best.get(key) ?? 0, value(item)))
+  }
+  let total = 0
+  for (const v of best.values()) total += v
+  return total
+}
+
+const donderPower = computed(() =>
+  sumBestPerSong(
+    props.user.scores.filter((s) => inSelection(s.hash, s.difficulty)),
+    (s) => s.donder_power,
+  ),
+)
+const donderPowerMax = computed(() => sumBestPerSong(possibleCharts.value, (s) => s.donder_power_max))
+const donderPowerPercent = computed(() =>
+  donderPowerMax.value === 0 ? 0 : (donderPower.value / donderPowerMax.value) * 100,
+)
 
 const crownStats = computed(() =>
   CROWN_TIERS.map(({ tier, labelKey }) => {
@@ -181,7 +211,7 @@ function crownClass(crown: number) {
 // Same song, different difficulties, share the same TITLE/SUBTITLE (populate_songs.py parses
 // them once per file, outside the per-difficulty loop) -- there's no other field tying charts
 // of one song together, so that pair is the grouping key.
-function songKey(s: CatalogSong) {
+function songKey(s: Pick<CatalogSong, 'title' | 'subtitle'>) {
   return `${JSON.stringify(s.title)}|${JSON.stringify(s.subtitle)}`
 }
 
@@ -336,6 +366,11 @@ const genreSections = computed(() => {
         :fc="crownStats[1]!.obtained"
         :dfc="crownStats[2]!.obtained"
       />
+      <p v-if="catalogStatus === 'loaded'" class="text-sm tabular-nums">
+        <span class="muted">{{ $t('scores.donderPower') }}</span>
+        <span class="ml-2 text-lg font-bold">{{ donderPower.toFixed(2) }}</span>
+        <span class="muted"> / {{ donderPowerMax.toFixed(2) }} ({{ donderPowerPercent.toFixed(2) }}%)</span>
+      </p>
 
       <p v-if="selectedVersion === 'all'" class="muted">{{ $t('scores.selectVersionForBreakdown') }}</p>
       <template v-else>

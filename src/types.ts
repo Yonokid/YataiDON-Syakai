@@ -54,5 +54,5 @@ export interface UserData {
   settings: Record<string, string>
   favorites: string[]
   recent: string[]
-  scores: (Score & { rating: number })[]
+  scores: (Score & { rating: number; donder_power: number })[]
 }
