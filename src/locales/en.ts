@@ -41,6 +41,7 @@ export default {
     battle: 'Enso Battle',
     extras: 'Extras',
     songLanguage: 'Song name language',
+    uiLanguage: 'Site language',
   },
   common: {
     previous: 'Previous',

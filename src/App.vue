@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { onBeforeUnmount, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
+import { UI_LANGUAGES, uiLanguage } from './i18n'
 import { useNavUnderline } from './composables/useNavUnderline'
 import { SONG_LANGUAGES, songLanguage } from './composables/useSongDisplay'
 import { accessCode, currentUser, login, logout } from './stores/auth'
@@ -13,7 +14,7 @@ function handleLogout() {
 
 const route = useRoute()
 const nav = ref<HTMLElement | null>(null)
-const underline = useNavUnderline(nav, () => route.path)
+const underline = useNavUnderline(nav, () => route.path + uiLanguage.value)
 
 const activeCls = 'nav-active !text-neutral-900 dark:!text-neutral-100'
 const links = [
@@ -103,7 +104,7 @@ onBeforeUnmount(() => document.removeEventListener('click', closeExtras))
     <router-view v-slot="{ Component, route }">
       <component
         :is="Component"
-        :key="String(currentUser?.force_unlock)"
+        :key="`${currentUser?.force_unlock}-${uiLanguage}`"
         v-bind="
           route.name === 'home' || route.name === 'scores' || route.name === 'user'
             ? { user: currentUser, accessCode }
@@ -143,7 +144,10 @@ onBeforeUnmount(() => document.removeEventListener('click', closeExtras))
     </router-view>
   </main>
 
-  <footer class="pb-4 text-center text-xs">
+  <footer class="flex items-center justify-center gap-3 pb-4 text-xs">
     <router-link to="/privacy" class="row-link">{{ $t('nav.privacy') }}</router-link>
+    <select v-model="uiLanguage" class="field text-xs" :aria-label="$t('nav.uiLanguage')" :title="$t('nav.uiLanguage')">
+      <option v-for="lang in UI_LANGUAGES" :key="lang.code" :value="lang.code">{{ lang.label }}</option>
+    </select>
   </footer>
 </template>
