@@ -101,6 +101,8 @@ const catalog = ref<CatalogSong[]>([])
 const catalogStatus = ref<'loading' | 'loaded' | 'error'>('loading')
 const selectedVersion = ref('all')
 const selectedDifficulty = ref('all')
+const SORT_OPTIONS = ['genre', 'levelAsc', 'levelDesc', 'powerAsc', 'powerDesc'] as const
+const selectedSort = ref<(typeof SORT_OPTIONS)[number]>('genre')
 
 onMounted(async () => {
   try {
@@ -222,11 +224,16 @@ interface GenreRow {
   hash: string
   rowCrown: number | null
   badges: { difficulty: number; crown: number; hash: string }[]
+  genre: string
+  level: number
+  powerPercent: number
 }
 
-// Per-song crown breakdown, grouped by genre -- only meaningful for one version at a time
+const powerByKey = computed(() => new Map(props.user.scores.map((s) => [`${s.hash}-${s.difficulty}`, s.donder_power])))
+
+// Per-song crown breakdown -- only meaningful for one version at a time
 // (the catalog has thousands of songs; "all versions" would produce an unusable wall).
-const genreSections = computed(() => {
+const songRows = computed(() => {
   if (selectedVersion.value === 'all') return []
   const hashSet = new Set((versionHashes as Record<string, string[]>)[selectedVersion.value] ?? [])
   const inVersion = catalog.value.filter((s) => hashSet.has(s.hash))
@@ -238,7 +245,7 @@ const genreSections = computed(() => {
     bySong.get(key)!.push(s)
   }
 
-  const byGenre = new Map<string, GenreRow[]>()
+  const rows: GenreRow[] = []
   for (const group of bySong.values()) {
     const charts = group.filter((s) => difficultyMatches(s.difficulty))
     if (charts.length === 0) continue
@@ -250,24 +257,37 @@ const genreSections = computed(() => {
     }))
     const lowest = Math.min(...badges.map((b) => b.crown))
     const allCrowned = lowest > 0
-    const row: GenreRow = {
+    const power = Math.max(...sorted.map((s) => powerByKey.value.get(`${s.hash}-${s.difficulty}`) ?? 0))
+    const powerMax = Math.max(...sorted.map((s) => s.donder_power_max))
+    rows.push({
       key: songKey(sorted[0]!),
       title: sorted[0]!.title,
       hash: sorted[sorted.length - 1]!.hash,
       rowCrown: allCrowned || badges.every((b) => b.crown === lowest) ? lowest : null,
       badges,
-    }
-    const genre = sorted[0]!.genre
-    if (!byGenre.has(genre)) byGenre.set(genre, [])
-    byGenre.get(genre)!.push(row)
+      genre: sorted[0]!.genre,
+      level: Math.max(...sorted.map((s) => s.level)),
+      powerPercent: powerMax === 0 ? 0 : (power / powerMax) * 100,
+    })
   }
+  return rows
+})
 
-  return [...byGenre.entries()]
-    .sort((a, b) => a[0].localeCompare(b[0]))
-    .map(([genre, rows]) => ({
-      genre,
-      rows: rows.sort((a, b) => songTitle(a.title).localeCompare(songTitle(b.title))),
-    }))
+const sections = computed(() => {
+  const sort = selectedSort.value
+  const direction = sort.endsWith('Desc') ? -1 : 1
+  const value = (row: GenreRow) => (sort.startsWith('level') ? row.level : sort.startsWith('power') ? row.powerPercent : 0)
+  const rows = [...songRows.value].sort(
+    (a, b) => direction * (value(a) - value(b)) || songTitle(a.title).localeCompare(songTitle(b.title)),
+  )
+  if (sort !== 'genre') return rows.length ? [{ genre: '', rows }] : []
+
+  const byGenre = new Map<string, GenreRow[]>()
+  for (const row of rows) {
+    if (!byGenre.has(row.genre)) byGenre.set(row.genre, [])
+    byGenre.get(row.genre)!.push(row)
+  }
+  return [...byGenre.entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([genre, rows]) => ({ genre, rows }))
 })
 </script>
 
@@ -357,6 +377,9 @@ const genreSections = computed(() => {
           <option v-for="d in difficultyOptions" :key="d" :value="d">{{ difficultyLabel(d) }}</option>
           <option value="oni_ura">{{ $t('scores.oniUra') }}</option>
         </select>
+        <select v-if="selectedVersion !== 'all'" v-model="selectedSort" class="field">
+          <option v-for="option in SORT_OPTIONS" :key="option" :value="option">{{ $t(`scores.sort.${option}`) }}</option>
+        </select>
       </div>
       <p v-if="catalogStatus === 'loading'">{{ $t('common.loading') }}</p>
       <p v-else-if="catalogStatus === 'error'" class="error-text">{{ $t('common.serverError') }}</p>
@@ -375,13 +398,15 @@ const genreSections = computed(() => {
 
       <p v-if="selectedVersion === 'all'" class="muted">{{ $t('scores.selectVersionForBreakdown') }}</p>
       <template v-else>
-        <div v-for="section in genreSections" :key="section.genre" class="flex flex-col gap-2">
-          <h3 class="font-bold">{{ section.genre }}</h3>
+        <div v-for="section in sections" :key="section.genre" class="flex flex-col gap-2">
+          <h3 v-if="section.genre" class="font-bold">{{ section.genre }}</h3>
           <table class="w-full border-collapse text-sm">
             <thead>
               <tr>
                 <th class="th-cell">{{ $t('common.song') }}</th>
                 <th class="th-cell">{{ $t('common.difficulty') }}</th>
+                <th class="th-cell">{{ $t('common.level') }}</th>
+                <th class="th-cell">{{ $t('scores.donderPower') }}</th>
               </tr>
             </thead>
             <tbody>
@@ -410,6 +435,8 @@ const genreSections = computed(() => {
                     </button>
                   </span>
                 </td>
+                <td class="td-cell tabular-nums">{{ row.level }}</td>
+                <td class="td-cell tabular-nums">{{ row.powerPercent.toFixed(2) }}%</td>
               </tr>
             </tbody>
           </table>

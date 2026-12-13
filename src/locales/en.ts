@@ -375,6 +375,13 @@ export default {
     tierDonderful: 'Donderful Combo',
     obtainedOfPossible: 'Progress',
     selectVersionForBreakdown: 'Select a specific version above to see a per-song crown breakdown.',
+    sort: {
+      genre: 'Sort: Genre',
+      levelAsc: 'Sort: Level (Low to High)',
+      levelDesc: 'Sort: Level (High to Low)',
+      powerAsc: 'Sort: Donder Power % (Low to High)',
+      powerDesc: 'Sort: Donder Power % (High to Low)',
+    },
   },
   songLeaderboard: {
     title: 'Songs',
