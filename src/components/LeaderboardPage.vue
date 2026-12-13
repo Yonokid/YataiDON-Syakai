@@ -1,11 +1,13 @@
 <script setup lang="ts">
 import { onMounted, ref } from 'vue'
 import CrownIcon from './CrownIcon.vue'
+import PlaystyleIcon from './PlaystyleIcon.vue'
 import RatingFormula from './RatingFormula.vue'
 
 interface LeaderboardEntry {
   id: number
   username: string
+  playstyle: string | null
   rating: number
   crown_clear: number
   crown_full_combo: number
@@ -54,7 +56,12 @@ onMounted(async () => {
       <tbody>
         <tr v-for="(entry, index) in entries" :key="entry.id">
           <td class="td-cell">{{ index + 1 }}</td>
-          <td class="td-cell max-w-48 truncate"><router-link :to="`/u/${entry.id}`" class="row-link">{{ entry.username }}</router-link></td>
+          <td class="td-cell">
+            <span class="flex max-w-48 items-center gap-1.5">
+              <router-link :to="`/u/${entry.id}`" class="row-link truncate">{{ entry.username }}</router-link>
+              <PlaystyleIcon :playstyle="entry.playstyle" />
+            </span>
+          </td>
           <td class="td-cell">{{ entry.rating.toFixed(2) }}</td>
           <td class="td-cell">{{ entry.crown_clear }}</td>
           <td class="td-cell">{{ entry.crown_full_combo }}</td>

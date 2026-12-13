@@ -10,6 +10,7 @@ import { STORAGE_KEY } from '../stores/auth'
 import FriendsPanel from './FriendsPanel.vue'
 import HirobaImport from './HirobaImport.vue'
 import Nameplate, { type NameplateColor } from './Nameplate.vue'
+import SegControl from './SegControl.vue'
 import TabNav from './TabNav.vue'
 
 // Keeps three.js out of the main bundle
@@ -345,6 +346,26 @@ async function savePlayerBoard(board: number) {
     playerBoardError.value = t('user.playerBoardError')
   } finally {
     isSavingPlayerBoard.value = false
+  }
+}
+
+const PLAYSTYLES = ['', 'drum', 'keyboard', 'controller', 'touch', 'other']
+const isSavingPlaystyle = ref(false)
+const playstyleError = ref('')
+
+async function savePlaystyle(playstyle: string) {
+  if (isSavingPlaystyle.value) return
+  isSavingPlaystyle.value = true
+  playstyleError.value = ''
+  try {
+    await postSettings([['playstyle', playstyle]])
+    const fresh = await fetch(`${API_BASE_URL}/user?access_code=${encodeURIComponent(props.accessCode)}`)
+    if (!fresh.ok) throw new Error(`Unexpected status ${fresh.status}`)
+    emit('force-unlock-updated', await fresh.json())
+  } catch {
+    playstyleError.value = t('user.playstyleError')
+  } finally {
+    isSavingPlaystyle.value = false
   }
 }
 
@@ -788,6 +809,15 @@ fetch(`${API_BASE_URL}/songs`)
               </button>
             </form>
             <p v-if="titleSaveError" class="error-text text-sm">{{ titleSaveError }}</p>
+          </div>
+          <div class="card flex flex-col items-start gap-2">
+            <span class="text-sm">{{ $t('user.playstyle') }}:</span>
+            <SegControl
+              :model-value="user.settings.playstyle ?? ''"
+              :options="PLAYSTYLES.map((v) => ({ value: v, label: $t('user.playstyle_' + (v || 'none')) }))"
+              @update:model-value="savePlaystyle"
+            />
+            <p v-if="playstyleError" class="error-text text-sm">{{ playstyleError }}</p>
           </div>
           <div class="card flex flex-col gap-1">
             <label class="flex cursor-pointer items-center gap-2 text-sm">

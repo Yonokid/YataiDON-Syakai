@@ -8,6 +8,7 @@ import { accessCode } from '../stores/auth'
 import ChartView from './ChartView.vue'
 import CrownIcon from './CrownIcon.vue'
 import DifficultyBadge from './DifficultyBadge.vue'
+import PlaystyleIcon from './PlaystyleIcon.vue'
 import TabNav from './TabNav.vue'
 
 interface Song {
@@ -23,6 +24,7 @@ interface ScoreEntry {
   score_id: number
   has_replay: boolean
   username: string
+  playstyle: string | null
   score: number
   crown: number
   rank: number
@@ -203,7 +205,12 @@ watch(
       <tbody>
         <tr v-for="(entry, index) in entries" :key="entry.id">
           <td class="td-cell">{{ index + 1 }}</td>
-          <td class="td-cell"><router-link :to="`/u/${entry.id}`" class="row-link">{{ entry.username }}</router-link></td>
+          <td class="td-cell">
+            <span class="flex items-center gap-1.5">
+              <router-link :to="`/u/${entry.id}`" class="row-link">{{ entry.username }}</router-link>
+              <PlaystyleIcon :playstyle="entry.playstyle" />
+            </span>
+          </td>
           <td class="td-cell">{{ entry.score.toLocaleString() }}</td>
           <td class="td-cell"><CrownIcon :crown="entry.crown" /></td>
           <td class="td-cell">{{ entry.max_combo }}</td>

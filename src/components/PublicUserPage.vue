@@ -12,6 +12,7 @@ import TabNav from './TabNav.vue'
 import CrownIcon from './CrownIcon.vue'
 import DifficultyBadge from './DifficultyBadge.vue'
 import Pager from './Pager.vue'
+import PlaystyleIcon from './PlaystyleIcon.vue'
 
 const PAGE_SIZE = 10
 const page = ref(1)
@@ -32,6 +33,7 @@ interface PublicUser {
   nameplate_color: NameplateColor
   dan: number | null
   gold: boolean
+  playstyle: string | null
   chara_color_1: string
   chara_color_2: string
   chara_color_3: string
@@ -156,6 +158,14 @@ watch(() => route.params.id, (id) => load(id as string))
             :paint="user.chara_paint ?? 0"
           />
         </div>
+      </section>
+
+      <section v-if="user.playstyle" class="card flex items-center justify-between gap-2 text-sm">
+        <span class="muted">{{ $t('user.playstyle') }}</span>
+        <span class="flex items-center gap-2">
+          <PlaystyleIcon :playstyle="user.playstyle" />
+          {{ $t('user.playstyle_' + user.playstyle) }}
+        </span>
       </section>
 
       <section class="card flex flex-wrap items-center justify-between gap-2">
