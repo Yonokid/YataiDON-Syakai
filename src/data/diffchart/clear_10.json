@@ -272,7 +272,7 @@
             "songNo": "1481",
             "difficulty": "oni",
             "order": 3,
-            "hash": null,
+            "hash": "2602a530ed0c84c815790a00278934c7",
             "title": {
               "ja": "ダーク・エクス・マキナ！",
               "ko": "DARK EX MACHINA!"
@@ -296,7 +296,7 @@
             "difficulty": "ura",
             "order": 5,
             "index": 3,
-            "hash": "7e4cc555c4114a0c8e8993c737839f8b",
+            "hash": "6e1380166190f165be71c097e23e967f",
             "title": {
               "en": "Shippuudotou",
               "ja": "疾風怒濤",
@@ -324,7 +324,7 @@
             "index": 5,
             "hash": "38c0a352e5799688915e66f27314e578",
             "title": {
-              "ja": "Emma【達人】"
+              "ja": "Emma【普通】"
             }
           },
           {
@@ -1132,10 +1132,10 @@
             "index": 30,
             "hash": "5679fed90be94e36253cc3bb223ffee4",
             "title": {
-              "ja": "パン vs ごはん！ 大決戦！【達人】",
-              "en": "PAN vs GOHAN! DAIKESSEN! 【達人】",
-              "ko": "PAN vs GOHAN! DAIKESSEN! 【達人】",
-              "zh": "PAN vs GOHAN! DAIKESSEN! 【達人】"
+              "ja": "パン vs ごはん！ 大決戦！【普通】",
+              "en": "PAN vs GOHAN! DAIKESSEN! 【普通】",
+              "ko": "PAN vs GOHAN! DAIKESSEN! 【普通】",
+              "zh": "PAN vs GOHAN! DAIKESSEN! 【普通】"
             }
           },
           {
@@ -1858,10 +1858,10 @@
             "index": 3,
             "hash": "efaea31e1287a6a30dc7c1f269801e1a",
             "title": {
-              "ja": "パン vs ごはん！ 大決戦！【達人】",
-              "en": "PAN vs GOHAN! DAIKESSEN! 【達人】",
-              "ko": "PAN vs GOHAN! DAIKESSEN! 【達人】",
-              "zh": "PAN vs GOHAN! DAIKESSEN! 【達人】"
+              "ja": "パン vs ごはん！ 大決戦！【普通】",
+              "en": "PAN vs GOHAN! DAIKESSEN! 【普通】",
+              "ko": "PAN vs GOHAN! DAIKESSEN! 【普通】",
+              "zh": "PAN vs GOHAN! DAIKESSEN! 【普通】"
             }
           },
           {
@@ -2001,7 +2001,7 @@
             "songNo": "1497",
             "difficulty": "oni",
             "order": 63,
-            "hash": null,
+            "hash": "5a60caaef48ab8f56696d53e98d6f03b",
             "title": {
               "ja": "ln(guis・tics)"
             }
@@ -2467,7 +2467,7 @@
             "difficulty": "oni",
             "order": 31,
             "index": 29,
-            "hash": "58fc06ef4b3082f36b64fb0ca457e766",
+            "hash": "0b090226c483d6d611b28edbc09e9243",
             "title": {
               "en": "Shippuudotou",
               "ja": "疾風怒濤",
@@ -2546,7 +2546,7 @@
             "index": 35,
             "hash": "38c0a352e5799688915e66f27314e578",
             "title": {
-              "ja": "Emma【玄人】"
+              "ja": "Emma【普通】"
             }
           },
           {
@@ -3279,7 +3279,7 @@
             "index": 28,
             "hash": "7d2248d1565dc60a453193fd9d6f1b16",
             "title": {
-              "ja": "BATTLE NO.1【達人】"
+              "ja": "BATTLE NO.1【普通】"
             }
           },
           {
@@ -4177,7 +4177,7 @@
             "songNo": "1464",
             "difficulty": "oni",
             "order": 3,
-            "hash": null,
+            "hash": "dc1b5721d8b3b1eb0c101f696168421d",
             "title": {
               "ja": ""
             }
@@ -4530,17 +4530,6 @@
               "ko": "The Dance of a Snow Crystal",
               "zh": "六华之舞"
             }
-          },
-          {
-            "difficulty": "oni",
-            "order": 3,
-            "hash": "dc1b5721d8b3b1eb0c101f696168421d",
-            "title": {
-              "en": "ZOMEKI THUNDER",
-              "ja": "ZOMEKI THUNDER",
-              "ko": "ZOMEKI THUNDER",
-              "zh": "ZOMEKI THUNDER"
-            }
           }
         ]
       },
@@ -4773,7 +4762,7 @@
             "index": 17,
             "hash": "7d2248d1565dc60a453193fd9d6f1b16",
             "title": {
-              "ja": "BATTLE NO.1【玄人】"
+              "ja": "BATTLE NO.1【普通】"
             }
           },
           {
@@ -4863,7 +4852,7 @@
             "difficulty": "ura",
             "order": 3,
             "index": 3,
-            "hash": "3b485f112293e1991e4433f20932feda",
+            "hash": "dd3e78398d24a3abb564e9bd7f08a6c1",
             "title": {
               "ja": "ゲゲゲの鬼太郎",
               "zh": "咯咯咯鬼太郎"

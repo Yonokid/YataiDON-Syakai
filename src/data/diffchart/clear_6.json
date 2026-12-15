@@ -433,7 +433,7 @@
             "songNo": "2",
             "difficulty": "oni",
             "order": 0,
-            "hash": null,
+            "hash": "6abde3c8e32311ded3869e80cecd2469",
             "title": {
               "ja": "天体観測"
             }
@@ -806,7 +806,7 @@
             "songNo": "1462",
             "difficulty": "oni",
             "order": 34,
-            "hash": null,
+            "hash": "3644b585946c6b1a37c642b4538d5815",
             "title": {
               "ja": ""
             }
@@ -856,25 +856,6 @@
               "en": "Ai♡Scream!",
               "ja": "愛♡スクリ～ム！",
               "zh": "爱♡SCREAM!"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 0,
-            "hash": "6abde3c8e32311ded3869e80cecd2469",
-            "title": {
-              "en": "Tentai Kansoku -Old Audio-",
-              "ja": "天体観測 -Old Audio-"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 34,
-            "hash": "3644b585946c6b1a37c642b4538d5815",
-            "title": {
-              "ja": "コドモオトナヒーロー (feat. 竹ぱら, しなこ, リアピ)",
-              "en": "Adults Hero With a Child's Heart (feat. Takepara, Shinako, Riapi)",
-              "ko": "Adults Hero With a Child's Heart (feat. Takepara, Shinako, Riapi)"
             }
           }
         ]

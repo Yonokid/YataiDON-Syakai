@@ -180,10 +180,7 @@
             "order": 14,
             "hash": "614a431b2a21c363177e80901f384025",
             "title": {
-              "en": "Donko no First Date",
-              "ja": "どん子のファーストデート",
-              "ko": "동코노 퍼스트 데이트",
-              "zh": "咚子的第一次约会"
+              "ja": "どん子のファーストデート【玄人 / 普通】"
             }
           },
           {
@@ -566,7 +563,7 @@
             "songNo": "664",
             "difficulty": "ura",
             "order": 13,
-            "hash": null,
+            "hash": "614a431b2a21c363177e80901f384025",
             "title": {
               "ja": "どん子のファーストデート【玄人 / 普通】"
             }
@@ -981,7 +978,7 @@
             "songNo": "1259",
             "difficulty": "oni",
             "order": 49,
-            "hash": null,
+            "hash": "19a97794e898594d1ba00d385e1a5a0b",
             "title": {
               "ja": "ファミレスウォーズ(にじさんじ)"
             }
@@ -1439,7 +1436,7 @@
             "songNo": "1266",
             "difficulty": "oni",
             "order": 34,
-            "hash": null,
+            "hash": "37d0f8bb0e154fccc4dc5a1632f0f87f",
             "title": {
               "ja": "ボクハシンセ(にじさんじ)"
             }
@@ -1572,7 +1569,7 @@
             "songNo": "1454",
             "difficulty": "oni",
             "order": 46,
-            "hash": null,
+            "hash": "b177c4bd3adee88e156655e16e7293d1",
             "title": {
               "ja": ""
             }
@@ -1605,7 +1602,7 @@
             "songNo": "1457",
             "difficulty": "oni",
             "order": 49,
-            "hash": null,
+            "hash": "d3e9c759ef3def24dd88b5881bfa1368",
             "title": {
               "ja": ""
             }
@@ -1922,26 +1919,6 @@
               "ja": "チルノのパーフェクトさんすう教室",
               "ko": "Chiruno노파페쿠토산수쿄시츠",
               "zh": "琪露诺的完美算术教室"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 46,
-            "hash": "b177c4bd3adee88e156655e16e7293d1",
-            "title": {
-              "ja": "スパートシンドローマー",
-              "en": "Spurt Syndromer",
-              "ko": "Spurt Syndromer"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 49,
-            "hash": "d3e9c759ef3def24dd88b5881bfa1368",
-            "title": {
-              "ja": "ツナガリズム",
-              "en": "Tsunaga-rhythm",
-              "ko": "Tsunaga-rhythm"
             }
           },
           {
@@ -2691,9 +2668,12 @@
             "songNo": "426",
             "difficulty": "oni",
             "order": 62,
-            "hash": null,
+            "hash": "47b8dd2ffe1350fe592fcab42de3973a",
             "title": {
-              "ja": "テイルズ オブ ジ アビス"
+              "en": "The arrow was shot",
+              "ja": "The arrow was shot",
+              "ko": "The arrow was shot",
+              "zh": "The arrow was shot"
             }
           },
           {
@@ -2862,17 +2842,6 @@
               "ja": "ココドコ？多分ドッカ島！",
               "ko": "KOKODOKO? 아마도 DOKKA섬!",
               "zh": "KOKODOKO? 或许是DOKKA岛呢!"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 62,
-            "hash": "47b8dd2ffe1350fe592fcab42de3973a",
-            "title": {
-              "en": "The arrow was shot",
-              "ja": "The arrow was shot",
-              "ko": "The arrow was shot",
-              "zh": "The arrow was shot"
             }
           }
         ]
@@ -3359,7 +3328,7 @@
             "songNo": "1433",
             "difficulty": "oni",
             "order": 42,
-            "hash": null,
+            "hash": "5ac57b4d7423f7fef116aec09617f9e3",
             "title": {
               "ja": ""
             }
@@ -3542,7 +3511,7 @@
             "songNo": "1439",
             "difficulty": "oni",
             "order": 58,
-            "hash": null,
+            "hash": "9b952a9fe920d88d7fabc58bcf2e2653",
             "title": {
               "ja": ""
             }
@@ -3587,7 +3556,7 @@
             "songNo": "1460",
             "difficulty": "oni",
             "order": 62,
-            "hash": null,
+            "hash": "ede8e4445683c122949e143d91da4b89",
             "title": {
               "ja": ""
             }
@@ -3739,34 +3708,6 @@
               "en": "Monitoring",
               "ja": "モニタリング",
               "ko": "Monitoring"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 42,
-            "hash": "5ac57b4d7423f7fef116aec09617f9e3",
-            "title": {
-              "ja": "Re:Play!!"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 58,
-            "hash": "9b952a9fe920d88d7fabc58bcf2e2653",
-            "title": {
-              "ja": "汚れなきクソ野郎ども",
-              "en": "Innocent bastards",
-              "ko": "순수한 쓰레기들"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 62,
-            "hash": "ede8e4445683c122949e143d91da4b89",
-            "title": {
-              "ja": "クスシキ",
-              "en": "KUSUSHIKI",
-              "ko": "KUSUSHIKI"
             }
           },
           {
@@ -3931,7 +3872,7 @@
             "songNo": "1428",
             "difficulty": "oni",
             "order": 12,
-            "hash": null,
+            "hash": "268100afa2c96afccebb3164feb1a752",
             "title": {
               "ja": ""
             }
@@ -4603,16 +4544,6 @@
               "ja": "マツケンサンバⅡ",
               "ko": "MATSUKEN SAMBAⅡ",
               "zh": "MATSUKEN SAMBA II"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 12,
-            "hash": "268100afa2c96afccebb3164feb1a752",
-            "title": {
-              "ja": "バグ",
-              "en": "bug",
-              "ko": "버그"
             }
           }
         ]

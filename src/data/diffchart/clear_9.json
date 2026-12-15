@@ -237,7 +237,7 @@
             "songNo": "1260",
             "difficulty": "oni",
             "order": 19,
-            "hash": null,
+            "hash": "ef91758c43b56e0863974151dad81f15",
             "title": {
               "ja": "CYBERgenicALICE(にじさんじ)"
             }
@@ -989,7 +989,7 @@
             "songNo": "1265",
             "difficulty": "ura",
             "order": 4,
-            "hash": null,
+            "hash": "d320ce2e5f626e121a7ee7ac90bb5323",
             "title": {
               "ja": "エンジェル ドリーム(にじさんじ)"
             }
@@ -1159,7 +1159,7 @@
             "songNo": "399",
             "difficulty": "oni",
             "order": 19,
-            "hash": null,
+            "hash": "d9ede14ec84685e830754ff6f41e9d6b",
             "title": {
               "ja": "ピコピコ ルイン"
             }
@@ -2245,7 +2245,7 @@
             "songNo": "1263",
             "difficulty": "oni",
             "order": 60,
-            "hash": null,
+            "hash": "37f5b5968353d1262ac57e4d0416a835",
             "title": {
               "ja": "いっそこのままで(にじさんじ)"
             }
@@ -2368,7 +2368,7 @@
             "songNo": "1264",
             "difficulty": "oni",
             "order": 5,
-            "hash": null,
+            "hash": "0d7f7018c4002b1cd47ba96fd88c4150",
             "title": {
               "ja": "ヘイラ(にじさんじ)"
             }
@@ -3325,7 +3325,7 @@
             "songNo": "1261",
             "difficulty": "oni",
             "order": 30,
-            "hash": null,
+            "hash": "6d00879d3a6e2789294f91f1afb5d4c1",
             "title": {
               "ja": "マリオネットピュア(にじさんじ)"
             }
@@ -3415,7 +3415,7 @@
             "songNo": "1465",
             "difficulty": "oni",
             "order": 38,
-            "hash": null,
+            "hash": "23b91b1eea0dbe2a4f5ed32ea859eb09",
             "title": {
               "ja": ""
             }
@@ -3436,7 +3436,7 @@
             "songNo": "1458",
             "difficulty": "oni",
             "order": 40,
-            "hash": null,
+            "hash": "eba6b733076c8f1fbaf490ce995026b1",
             "title": {
               "ja": ""
             }
@@ -3503,9 +3503,12 @@
             "songNo": "95",
             "difficulty": "oni",
             "order": 46,
-            "hash": null,
+            "hash": "edcddca76b3d627902cc77a9761e8803",
             "title": {
-              "ja": "白鳥の湖"
+              "en": "Swan Lake ～still a duckling～",
+              "ja": "白鳥の湖 ～still a duckling～",
+              "ko": "백조의 호수",
+              "zh": "天鹅湖"
             }
           },
           {
@@ -3679,38 +3682,6 @@
             "title": {
               "en": "Lassen Gorelai",
               "ja": "ラッスンゴレライ"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 38,
-            "hash": "23b91b1eea0dbe2a4f5ed32ea859eb09",
-            "title": {
-              "ja": "マルトーアンフェール",
-              "en": "Marteau en fer",
-              "ko": "Marteau en fer",
-              "zh": "鐵鎚"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 40,
-            "hash": "eba6b733076c8f1fbaf490ce995026b1",
-            "title": {
-              "ja": "闇の魂",
-              "en": "Spirit of Darkness",
-              "ko": "야미노 타마시이"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 46,
-            "hash": "edcddca76b3d627902cc77a9761e8803",
-            "title": {
-              "en": "Swan Lake ～still a duckling～",
-              "ja": "白鳥の湖 ～still a duckling～",
-              "ko": "백조의 호수",
-              "zh": "天鹅湖"
             }
           }
         ]

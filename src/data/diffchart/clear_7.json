@@ -166,7 +166,7 @@
             "songNo": "1258",
             "difficulty": "oni",
             "order": 13,
-            "hash": null,
+            "hash": "f2803e4429eea6b583aa4d13799c8dd9",
             "title": {
               "ja": "Fly away(にじさんじ)"
             }
@@ -481,7 +481,7 @@
             "songNo": "1262",
             "difficulty": "oni",
             "order": 25,
-            "hash": null,
+            "hash": "3f5a493766c9927f4a754431d66b8634",
             "title": {
               "ja": "Phoenix(にじさんじ)"
             }
@@ -763,7 +763,7 @@
             "songNo": "828",
             "difficulty": "oni",
             "order": 20,
-            "hash": "c19460ba4617f84d20e3ab837dc88498",
+            "hash": "e88f6a845bb82aece90fcab7445c4469",
             "title": {
               "en": "Roki",
               "ja": "ロキ",
@@ -1835,9 +1835,12 @@
             "songNo": "69",
             "difficulty": "oni",
             "order": 19,
-            "hash": null,
+            "hash": "d757e4753ba4a7bfc82e1d850f9269a8",
             "title": {
-              "ja": "ソウルキャリバーII"
+              "en": "Brave Sword, Braver Soul",
+              "ja": "Brave Sword, Braver Soul",
+              "ko": "Brave sword, Braver soul",
+              "zh": "Brave Sword, Braver Soul"
             }
           },
           {
@@ -2119,17 +2122,6 @@
               "en": "good night baby (feat. Moe Shop)",
               "ja": "good night baby (feat. Moe Shop)",
               "zh": "good night baby (feat. Moe Shop)"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 19,
-            "hash": "d757e4753ba4a7bfc82e1d850f9269a8",
-            "title": {
-              "en": "Brave Sword, Braver Soul",
-              "ja": "Brave Sword, Braver Soul",
-              "ko": "Brave sword, Braver soul",
-              "zh": "Brave Sword, Braver Soul"
             }
           }
         ]
