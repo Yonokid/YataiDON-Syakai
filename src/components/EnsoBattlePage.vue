@@ -10,6 +10,8 @@ interface EnsoBattle {
   moves: number
   move_cost: number | null
   stage: number
+  furthest: number
+  can_pick: boolean
   cleared: number
   orbs: number
   orb_cost: number | null
@@ -41,8 +43,18 @@ fetch(`${import.meta.env.NETWORK_URL}/enso_battle?access_code=${encodeURICompone
   .then((d: EnsoBattle) => (data.value = d))
   .catch(() => (failed.value = true))
 
+async function pickStage(e: Event) {
+  const select = e.target as HTMLSelectElement
+  const res = await fetch(
+    `${import.meta.env.NETWORK_URL}/enso_battle/web_stage?access_code=${encodeURIComponent(props.accessCode)}&stage=${select.value}`,
+    { method: 'POST' },
+  ).catch(() => null)
+  if (res?.ok) data.value = await res.json()
+  else select.value = String(data.value!.stage)
+}
+
 const beaten = (stage: number) => !!data.value && ((data.value.cleared >> stage) & 1) === 1
-const reached = (row: number, n: number) => !!data.value && data.value.stage >= row && data.value.bond >= ROWS.find((r) => r.stage === row)!.bonds[n]!
+const reached = (row: number, n: number) => !!data.value && data.value.furthest >= row && data.value.bond >= ROWS.find((r) => r.stage === row)!.bonds[n]!
 const lastNode = (row: number) => [4, 3, 2, 1, 0].find((n) => reached(row, n)) ?? -1
 const currentRow = computed(() => (data.value ? Math.min(9, data.value.stage - ((data.value.stage + 1) % 2)) : 0))
 const pct = (n: number, d: number) => Math.min(1, n / d)
@@ -62,7 +74,14 @@ const pct = (n: number, d: number) => Math.min(1, n / d)
           </div>
           <div>
             <dt class="muted text-sm">{{ $t('ensoBattle.stage') }}</dt>
-            <dd class="text-xl font-semibold tabular-nums">{{ data.stage === EX_STAGE ? 'EX' : data.stage }}</dd>
+            <dd v-if="data.can_pick">
+              <select class="max-w-full rounded border bg-white p-1 dark:bg-neutral-900" :value="data.stage" :aria-label="$t('ensoBattle.stage')" @change="pickStage">
+                <option v-for="n in data.furthest" :key="n" :value="n">
+                  {{ n === EX_STAGE ? 'EX' : n }} · {{ $t('ensoBattle.stages.' + n) }}
+                </option>
+              </select>
+            </dd>
+            <dd v-else class="text-xl font-semibold tabular-nums">{{ data.stage === EX_STAGE ? 'EX' : data.stage }}</dd>
           </div>
           <div>
             <dt class="muted text-sm">{{ $t('ensoBattle.bestPower') }}</dt>
@@ -99,7 +118,7 @@ const pct = (n: number, d: number) => Math.min(1, n / d)
           :key="row.stage"
           viewBox="0 0 1280 270"
           class="block w-full"
-          :class="{ locked: data.stage < row.stage }"
+          :class="{ locked: data.furthest < row.stage }"
           role="img"
           :aria-label="`${$t('ensoBattle.stage')} ${row.stage}: ${$t('ensoBattle.stages.' + row.stage)}`"
         >
@@ -132,7 +151,7 @@ const pct = (n: number, d: number) => Math.min(1, n / d)
             {{ reached(row.stage, n) ? ($te(`ensoBattle.nodes.${row.stage}_${n + 1}`) ? $t(`ensoBattle.nodes.${row.stage}_${n + 1}`) : `${row.stage}-${n + 1}`) : `Lv ${row.bonds[n]}` }}
           </text>
 
-          <g :opacity="beaten(row.stage + 1) ? 0.35 : data.stage > row.stage ? 1 : 0.6">
+          <g :opacity="beaten(row.stage + 1) ? 0.35 : data.furthest > row.stage ? 1 : 0.6">
             <image :href="`${ART}/route_seal.png`" :x="SEAL_X - 90" :y="133 - 85" width="180" height="170" />
           </g>
           <text :x="SEAL_X" y="242" class="label" font-size="18" text-anchor="middle">
@@ -141,7 +160,7 @@ const pct = (n: number, d: number) => Math.min(1, n / d)
           <text v-if="beaten(row.stage + 1)" :x="SEAL_X" y="140" class="label defeated" font-size="30" text-anchor="middle">
             {{ $t('ensoBattle.defeated') }}
           </text>
-          <g v-else-if="data.stage > row.stage">
+          <g v-else-if="data.furthest > row.stage">
             <rect :x="SEAL_X - 80" y="254" width="160" height="10" rx="5" fill="#000" opacity="0.6" />
             <rect
               :x="SEAL_X - 80"
@@ -184,16 +203,16 @@ const pct = (n: number, d: number) => Math.min(1, n / d)
           <text v-if="beaten(EX_STAGE)" x="640" y="148" class="label defeated" font-size="30" text-anchor="middle">
             {{ $t('ensoBattle.defeated') }}
           </text>
-          <text v-else-if="data.stage < EX_STAGE && beaten(10)" x="640" y="254" class="label" font-size="18" text-anchor="middle">
+          <text v-else-if="data.furthest < EX_STAGE && beaten(10)" x="640" y="254" class="label" font-size="18" text-anchor="middle">
             {{ $t('ensoBattle.orbsNeeded') }}
           </text>
-          <g v-else-if="data.stage === EX_STAGE">
+          <g v-else-if="data.furthest === EX_STAGE">
             <rect x="560" y="246" width="160" height="10" rx="5" fill="#000" opacity="0.6" />
             <rect x="560" y="246" :width="160 * pct(data.bosses[EX_STAGE]!.hp, data.bosses[EX_STAGE]!.max)" height="10" rx="5" fill="#ef4444">
               <title>{{ data.bosses[EX_STAGE]!.hp.toLocaleString() }} / {{ data.bosses[EX_STAGE]!.max.toLocaleString() }}</title>
             </rect>
-            <image :href="`${ART}/route_marker_final.png`" class="bob" x="760" y="60" />
           </g>
+          <image v-if="data.stage === EX_STAGE" :href="`${ART}/route_marker_final.png`" class="bob" x="760" y="60" />
         </svg>
       </section>
     </template>

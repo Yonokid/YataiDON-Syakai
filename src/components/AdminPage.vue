@@ -212,6 +212,7 @@ const LOG_ENDPOINTS: Record<string, string> = {
   'POST /ai_battle': 'AI battle played',
   'GET /enso_battle': 'Enso battle data',
   'POST /enso_battle': 'Enso battle played',
+  'POST /enso_battle/web_stage': 'Enso battle stage picked',
   'GET /admin/users': 'Admin: users',
   'POST /admin/update_user': 'Admin: user updated',
   'POST /admin/delete_user': 'Admin: user deleted',
