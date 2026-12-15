@@ -2,6 +2,7 @@
   "name": "10 level clear",
   "level": 10,
   "type": "clear",
+  "comment": "수정일: 2026.12.15 / 내용: 11~12월 신채보 업데이트 및 삭제곡 제거",
   "data": {
     "name": "10 level clear",
     "color": "#000000",
@@ -15,6 +16,7 @@
         "index": 0,
         "songs": [
           {
+            "songNo": "993",
             "difficulty": "ura",
             "order": 0,
             "index": 0,
@@ -26,6 +28,7 @@
             }
           },
           {
+            "songNo": "1227",
             "difficulty": "ura",
             "order": 1,
             "index": 1,
@@ -38,6 +41,7 @@
             }
           },
           {
+            "songNo": "1532",
             "difficulty": "ura",
             "order": 2,
             "hash": "8b5bf3c1a69592adb2f4e45e99b5ef75",
@@ -47,6 +51,7 @@
             }
           },
           {
+            "songNo": "765",
             "difficulty": "ura",
             "order": 3,
             "index": 2,
@@ -59,6 +64,7 @@
             }
           },
           {
+            "songNo": "1043",
             "difficulty": "ura",
             "order": 4,
             "index": 3,
@@ -71,6 +77,7 @@
             }
           },
           {
+            "songNo": "849",
             "difficulty": "oni",
             "order": 5,
             "index": 4,
@@ -81,6 +88,7 @@
             }
           },
           {
+            "songNo": "1350",
             "difficulty": "oni",
             "order": 6,
             "index": 5,
@@ -92,6 +100,7 @@
             }
           },
           {
+            "songNo": "765",
             "difficulty": "oni",
             "order": 7,
             "index": 6,
@@ -104,6 +113,7 @@
             }
           },
           {
+            "songNo": "336",
             "difficulty": "oni",
             "order": 8,
             "index": 7,
@@ -115,6 +125,7 @@
             }
           },
           {
+            "songNo": "954",
             "difficulty": "ura",
             "order": 9,
             "index": 8,
@@ -126,6 +137,7 @@
             }
           },
           {
+            "songNo": "1419",
             "difficulty": "ura",
             "order": 10,
             "index": 9,
@@ -137,6 +149,7 @@
             }
           },
           {
+            "songNo": "1048",
             "difficulty": "ura",
             "order": 11,
             "index": 10,
@@ -149,6 +162,7 @@
             }
           },
           {
+            "songNo": "1278",
             "difficulty": "oni",
             "order": 12,
             "index": 11,
@@ -161,6 +175,7 @@
             }
           },
           {
+            "songNo": "1129",
             "difficulty": "ura",
             "order": 13,
             "index": 12,
@@ -173,6 +188,7 @@
             }
           },
           {
+            "songNo": "463",
             "difficulty": "oni",
             "order": 14,
             "index": 13,
@@ -185,6 +201,7 @@
             }
           },
           {
+            "songNo": "960",
             "difficulty": "ura",
             "order": 15,
             "index": 14,
@@ -196,6 +213,7 @@
             }
           },
           {
+            "songNo": "1470",
             "difficulty": "oni",
             "order": 16,
             "hash": "863d84ec12bca036c0728ba31bcad80d",
@@ -214,6 +232,7 @@
         "index": 1,
         "songs": [
           {
+            "songNo": "1216",
             "difficulty": "ura",
             "order": 0,
             "index": 0,
@@ -225,6 +244,7 @@
             }
           },
           {
+            "songNo": "721",
             "difficulty": "ura",
             "order": 1,
             "index": 1,
@@ -237,6 +257,7 @@
             }
           },
           {
+            "songNo": "1369",
             "difficulty": "oni",
             "order": 2,
             "hash": "2602a530ed0c84c815790a00278934c7",
@@ -248,6 +269,7 @@
             }
           },
           {
+            "songNo": "1481",
             "difficulty": "oni",
             "order": 3,
             "hash": null,
@@ -257,6 +279,7 @@
             }
           },
           {
+            "songNo": "1072",
             "difficulty": "ura",
             "order": 4,
             "index": 2,
@@ -269,6 +292,7 @@
             }
           },
           {
+            "songNo": "834",
             "difficulty": "ura",
             "order": 5,
             "index": 3,
@@ -281,6 +305,7 @@
             }
           },
           {
+            "songNo": "1122",
             "difficulty": "ura",
             "order": 6,
             "index": 4,
@@ -293,6 +318,7 @@
             }
           },
           {
+            "songNo": "1032",
             "difficulty": "ura",
             "order": 7,
             "index": 5,
@@ -302,6 +328,7 @@
             }
           },
           {
+            "songNo": "1042",
             "difficulty": "ura",
             "order": 8,
             "index": 6,
@@ -314,6 +341,7 @@
             }
           },
           {
+            "songNo": "120",
             "difficulty": "oni",
             "order": 9,
             "index": 7,
@@ -326,6 +354,7 @@
             }
           },
           {
+            "songNo": "518",
             "difficulty": "oni",
             "order": 10,
             "index": 8,
@@ -338,6 +367,7 @@
             }
           },
           {
+            "songNo": "868",
             "difficulty": "ura",
             "order": 11,
             "index": 9,
@@ -350,6 +380,7 @@
             }
           },
           {
+            "songNo": "555",
             "difficulty": "oni",
             "order": 12,
             "index": 10,
@@ -361,6 +392,7 @@
             }
           },
           {
+            "songNo": "627",
             "difficulty": "oni",
             "order": 13,
             "index": 11,
@@ -373,6 +405,7 @@
             }
           },
           {
+            "songNo": "1319",
             "difficulty": "ura",
             "order": 14,
             "index": 12,
@@ -385,6 +418,7 @@
             }
           },
           {
+            "songNo": "503",
             "difficulty": "oni",
             "order": 15,
             "index": 13,
@@ -397,6 +431,7 @@
             }
           },
           {
+            "songNo": "393",
             "difficulty": "oni",
             "order": 16,
             "index": 14,
@@ -409,6 +444,7 @@
             }
           },
           {
+            "songNo": "1249",
             "difficulty": "ura",
             "order": 17,
             "index": 15,
@@ -421,6 +457,7 @@
             }
           },
           {
+            "songNo": "1172",
             "difficulty": "oni",
             "order": 18,
             "index": 17,
@@ -441,6 +478,7 @@
         "index": 2,
         "songs": [
           {
+            "songNo": "1040",
             "difficulty": "oni",
             "order": 0,
             "index": 0,
@@ -453,6 +491,7 @@
             }
           },
           {
+            "songNo": "1392",
             "difficulty": "ura",
             "order": 1,
             "hash": "1a3572c654015806cbda4cde4deeaca7",
@@ -463,6 +502,7 @@
             }
           },
           {
+            "songNo": "1215",
             "difficulty": "ura",
             "order": 2,
             "index": 1,
@@ -474,6 +514,7 @@
             }
           },
           {
+            "songNo": "1276",
             "difficulty": "ura",
             "order": 3,
             "index": 2,
@@ -486,6 +527,7 @@
             }
           },
           {
+            "songNo": "856",
             "difficulty": "ura",
             "order": 4,
             "index": 3,
@@ -497,6 +539,7 @@
             }
           },
           {
+            "songNo": "1196",
             "difficulty": "ura",
             "order": 5,
             "index": 4,
@@ -509,6 +552,7 @@
             }
           },
           {
+            "songNo": "1080",
             "difficulty": "ura",
             "order": 6,
             "index": 5,
@@ -521,6 +565,7 @@
             }
           },
           {
+            "songNo": "1052",
             "difficulty": "ura",
             "order": 7,
             "index": 6,
@@ -533,6 +578,7 @@
             }
           },
           {
+            "songNo": "1236",
             "difficulty": "oni",
             "order": 8,
             "index": 7,
@@ -545,6 +591,7 @@
             }
           },
           {
+            "songNo": "1120",
             "difficulty": "ura",
             "order": 9,
             "hash": "1c31db3aeffd78b2afba7129b653635a",
@@ -556,6 +603,7 @@
             }
           },
           {
+            "songNo": "1370",
             "difficulty": "ura",
             "order": 10,
             "index": 8,
@@ -567,6 +615,7 @@
             }
           },
           {
+            "songNo": "1523",
             "difficulty": "ura",
             "order": 11,
             "hash": "0d9e37cfbfeca7f1ba672d1bf987f579",
@@ -579,14 +628,16 @@
             }
           },
           {
+            "songNo": "1530",
             "difficulty": "ura",
             "order": 12,
-            "hash": null,
+            "hash": "2792edabcfe5f145bf8e47880e374544",
             "title": {
               "ja": "Nivalis*Anima"
             }
           },
           {
+            "songNo": "1406",
             "difficulty": "oni",
             "order": 13,
             "index": 9,
@@ -597,6 +648,7 @@
             }
           },
           {
+            "songNo": "858",
             "difficulty": "oni",
             "order": 14,
             "index": 10,
@@ -608,6 +660,7 @@
             }
           },
           {
+            "songNo": "1329",
             "difficulty": "ura",
             "order": 15,
             "index": 11,
@@ -619,6 +672,7 @@
             }
           },
           {
+            "songNo": "451",
             "difficulty": "ura",
             "order": 16,
             "index": 12,
@@ -630,6 +684,7 @@
             }
           },
           {
+            "songNo": "1310",
             "difficulty": "ura",
             "order": 17,
             "index": 13,
@@ -650,6 +705,7 @@
         "index": 3,
         "songs": [
           {
+            "songNo": "1317",
             "difficulty": "oni",
             "order": 0,
             "index": 0,
@@ -661,6 +717,7 @@
             }
           },
           {
+            "songNo": "1145",
             "difficulty": "ura",
             "order": 1,
             "index": 1,
@@ -670,6 +727,7 @@
             }
           },
           {
+            "songNo": "816",
             "difficulty": "ura",
             "order": 2,
             "index": 2,
@@ -682,6 +740,7 @@
             }
           },
           {
+            "songNo": "1411",
             "difficulty": "ura",
             "order": 3,
             "index": 3,
@@ -693,6 +752,7 @@
             }
           },
           {
+            "songNo": "1367",
             "difficulty": "oni",
             "order": 4,
             "index": 4,
@@ -705,6 +765,7 @@
             }
           },
           {
+            "songNo": "764",
             "difficulty": "oni",
             "order": 5,
             "index": 5,
@@ -716,6 +777,7 @@
             }
           },
           {
+            "songNo": "700",
             "difficulty": "ura",
             "order": 6,
             "index": 6,
@@ -727,6 +789,7 @@
             }
           },
           {
+            "songNo": "401",
             "difficulty": "oni",
             "order": 7,
             "index": 7,
@@ -739,6 +802,7 @@
             }
           },
           {
+            "songNo": "283",
             "difficulty": "ura",
             "order": 8,
             "index": 8,
@@ -751,6 +815,7 @@
             }
           },
           {
+            "songNo": "850",
             "difficulty": "oni",
             "order": 9,
             "index": 9,
@@ -763,6 +828,7 @@
             }
           },
           {
+            "songNo": "896",
             "difficulty": "oni",
             "order": 10,
             "index": 10,
@@ -775,6 +841,7 @@
             }
           },
           {
+            "songNo": "890",
             "difficulty": "oni",
             "order": 11,
             "index": 11,
@@ -787,6 +854,7 @@
             }
           },
           {
+            "songNo": "1099",
             "difficulty": "oni",
             "order": 12,
             "index": 12,
@@ -798,6 +866,7 @@
             }
           },
           {
+            "songNo": "990",
             "difficulty": "oni",
             "order": 13,
             "index": 13,
@@ -810,6 +879,7 @@
             }
           },
           {
+            "songNo": "748",
             "difficulty": "oni",
             "order": 14,
             "index": 14,
@@ -821,6 +891,7 @@
             }
           },
           {
+            "songNo": "758",
             "difficulty": "oni",
             "order": 15,
             "index": 15,
@@ -831,6 +902,7 @@
             }
           },
           {
+            "songNo": "958",
             "difficulty": "ura",
             "order": 16,
             "index": 16,
@@ -843,6 +915,7 @@
             }
           },
           {
+            "songNo": "1086",
             "difficulty": "oni",
             "order": 17,
             "index": 17,
@@ -854,6 +927,7 @@
             }
           },
           {
+            "songNo": "892",
             "difficulty": "oni",
             "order": 18,
             "index": 18,
@@ -865,6 +939,7 @@
             }
           },
           {
+            "songNo": "1465",
             "difficulty": "ura",
             "order": 19,
             "hash": "72167e13e44fd57ac6386e7168fc4438",
@@ -875,6 +950,7 @@
             }
           },
           {
+            "songNo": "702",
             "difficulty": "oni",
             "order": 20,
             "index": 19,
@@ -887,6 +963,7 @@
             }
           },
           {
+            "songNo": "866",
             "difficulty": "ura",
             "order": 21,
             "index": 20,
@@ -899,6 +976,7 @@
             }
           },
           {
+            "songNo": "716",
             "difficulty": "ura",
             "order": 22,
             "index": 21,
@@ -911,6 +989,7 @@
             }
           },
           {
+            "songNo": "243",
             "difficulty": "oni",
             "order": 23,
             "index": 22,
@@ -923,6 +1002,7 @@
             }
           },
           {
+            "songNo": "955",
             "difficulty": "oni",
             "order": 24,
             "index": 23,
@@ -935,8 +1015,19 @@
             }
           },
           {
-            "difficulty": "oni",
+            "songNo": "1539",
+            "difficulty": "ura",
             "order": 25,
+            "hash": "5f661722b1d44c5d61c9514f3471adbc",
+            "title": {
+              "en": "Don-doko Don-doko Don-doko Don-doko Don-tastic!!!",
+              "ja": "どんどこどんどこどんどこどんどこどんタスティック!!!"
+            }
+          },
+          {
+            "songNo": "820",
+            "difficulty": "oni",
+            "order": 26,
             "index": 24,
             "hash": "74544b584b7d7d8f3cf71f141d744f13",
             "title": {
@@ -947,8 +1038,9 @@
             }
           },
           {
+            "songNo": "1318",
             "difficulty": "ura",
-            "order": 26,
+            "order": 27,
             "index": 25,
             "hash": "805dd2d3c9893f849549be5f44d13622",
             "title": {
@@ -958,8 +1050,9 @@
             }
           },
           {
+            "songNo": "1522",
             "difficulty": "ura",
-            "order": 27,
+            "order": 28,
             "hash": "373c8e888109b3e310a6056fbfa8f516",
             "title": {
               "en": "HYPERNOVA",
@@ -970,8 +1063,9 @@
             }
           },
           {
+            "songNo": "1012",
             "difficulty": "ura",
-            "order": 28,
+            "order": 29,
             "index": 26,
             "hash": "71b6306501a4b3e33cdceaee730f37c0",
             "title": {
@@ -982,8 +1076,9 @@
             }
           },
           {
+            "songNo": "441",
             "difficulty": "oni",
-            "order": 29,
+            "order": 30,
             "index": 27,
             "hash": "81775ba11e094bb5452c9a884a0d65a9",
             "title": {
@@ -994,8 +1089,9 @@
             }
           },
           {
+            "songNo": "1391",
             "difficulty": "ura",
-            "order": 30,
+            "order": 31,
             "hash": "ce4ad23634b7050d4b20e3be3d3605fd",
             "title": {
               "en": "EXRiXiS",
@@ -1004,8 +1100,9 @@
             }
           },
           {
+            "songNo": "628",
             "difficulty": "oni",
-            "order": 31,
+            "order": 32,
             "index": 28,
             "hash": "1b667b5114f3d6f1990f3e21095d30e4",
             "title": {
@@ -1016,8 +1113,9 @@
             }
           },
           {
+            "songNo": "819",
             "difficulty": "ura",
-            "order": 32,
+            "order": 33,
             "index": 29,
             "hash": "aa353ec791884ba4f56c7e48a766ba0e",
             "title": {
@@ -1028,8 +1126,9 @@
             }
           },
           {
+            "songNo": "775",
             "difficulty": "ura",
-            "order": 33,
+            "order": 34,
             "index": 30,
             "hash": "5679fed90be94e36253cc3bb223ffee4",
             "title": {
@@ -1040,8 +1139,9 @@
             }
           },
           {
+            "songNo": "1308",
             "difficulty": "ura",
-            "order": 34,
+            "order": 35,
             "index": 31,
             "hash": "cbdf689ffa2c64ccc06939b52883ea44",
             "title": {
@@ -1051,8 +1151,9 @@
             }
           },
           {
+            "songNo": "1256",
             "difficulty": "ura",
-            "order": 35,
+            "order": 36,
             "index": 32,
             "hash": "b2c4b90ec62ae0c014fcc44d97dd2016",
             "title": {
@@ -1063,8 +1164,9 @@
             }
           },
           {
+            "songNo": "1531",
             "difficulty": "ura",
-            "order": 36,
+            "order": 37,
             "hash": "882a172707aca028f0c681e1766aa73b",
             "title": {
               "en": "Mayoizuki",
@@ -1072,8 +1174,9 @@
             }
           },
           {
+            "songNo": "593",
             "difficulty": "oni",
-            "order": 37,
+            "order": 38,
             "index": 33,
             "hash": "79ff1fc5da05bffb2b0c9f453ce4339a",
             "title": {
@@ -1084,8 +1187,9 @@
             }
           },
           {
+            "songNo": "33",
             "difficulty": "oni",
-            "order": 38,
+            "order": 39,
             "index": 34,
             "hash": "7abe9a594b73ae0f92255295ba1e6e66",
             "title": {
@@ -1096,8 +1200,9 @@
             }
           },
           {
+            "songNo": "845",
             "difficulty": "ura",
-            "order": 39,
+            "order": 40,
             "index": 35,
             "hash": "36f6c298392dba62addb1bb26739278b",
             "title": {
@@ -1116,6 +1221,7 @@
         "index": 4,
         "songs": [
           {
+            "songNo": "265",
             "difficulty": "oni",
             "order": 0,
             "index": 4,
@@ -1128,6 +1234,7 @@
             }
           },
           {
+            "songNo": "553",
             "difficulty": "ura",
             "order": 1,
             "index": 5,
@@ -1139,6 +1246,7 @@
             }
           },
           {
+            "songNo": "626",
             "difficulty": "ura",
             "order": 2,
             "index": 6,
@@ -1151,6 +1259,7 @@
             }
           },
           {
+            "songNo": "778",
             "difficulty": "oni",
             "order": 3,
             "index": 7,
@@ -1162,6 +1271,7 @@
             }
           },
           {
+            "songNo": "1532",
             "difficulty": "oni",
             "order": 4,
             "hash": "d8031424f42f3d2ba6ce45380ab74ada",
@@ -1171,6 +1281,7 @@
             }
           },
           {
+            "songNo": "777",
             "difficulty": "oni",
             "order": 5,
             "index": 8,
@@ -1183,6 +1294,7 @@
             }
           },
           {
+            "songNo": "1041",
             "difficulty": "oni",
             "order": 6,
             "index": 9,
@@ -1195,6 +1307,7 @@
             }
           },
           {
+            "songNo": "110",
             "difficulty": "oni",
             "order": 7,
             "index": 2,
@@ -1206,6 +1319,7 @@
             }
           },
           {
+            "songNo": "745",
             "difficulty": "oni",
             "order": 8,
             "index": 10,
@@ -1218,6 +1332,7 @@
             }
           },
           {
+            "songNo": "972",
             "difficulty": "ura",
             "order": 9,
             "index": 11,
@@ -1230,6 +1345,7 @@
             }
           },
           {
+            "songNo": "763",
             "difficulty": "oni",
             "order": 10,
             "index": 12,
@@ -1241,6 +1357,7 @@
             }
           },
           {
+            "songNo": "1255",
             "difficulty": "oni",
             "order": 11,
             "index": 13,
@@ -1253,6 +1370,7 @@
             }
           },
           {
+            "songNo": "1104",
             "difficulty": "oni",
             "order": 12,
             "index": 14,
@@ -1264,6 +1382,7 @@
             }
           },
           {
+            "songNo": "757",
             "difficulty": "oni",
             "order": 13,
             "index": 15,
@@ -1274,6 +1393,7 @@
             }
           },
           {
+            "songNo": "761",
             "difficulty": "oni",
             "order": 14,
             "index": 16,
@@ -1285,6 +1405,7 @@
             }
           },
           {
+            "songNo": "760",
             "difficulty": "oni",
             "order": 15,
             "index": 17,
@@ -1297,6 +1418,7 @@
             }
           },
           {
+            "songNo": "94",
             "difficulty": "oni",
             "order": 16,
             "index": 18,
@@ -1309,6 +1431,7 @@
             }
           },
           {
+            "songNo": "1108",
             "difficulty": "oni",
             "order": 17,
             "index": 19,
@@ -1321,6 +1444,7 @@
             }
           },
           {
+            "songNo": "186",
             "difficulty": "oni",
             "order": 18,
             "index": 0,
@@ -1332,6 +1456,7 @@
             }
           },
           {
+            "songNo": "881",
             "difficulty": "ura",
             "order": 19,
             "index": 20,
@@ -1343,6 +1468,7 @@
             }
           },
           {
+            "songNo": "826",
             "difficulty": "oni",
             "order": 20,
             "index": 21,
@@ -1354,6 +1480,7 @@
             }
           },
           {
+            "songNo": "959",
             "difficulty": "ura",
             "order": 21,
             "index": 22,
@@ -1366,6 +1493,7 @@
             }
           },
           {
+            "songNo": "15",
             "difficulty": "ura",
             "order": 22,
             "index": 23,
@@ -1378,6 +1506,7 @@
             }
           },
           {
+            "songNo": "851",
             "difficulty": "oni",
             "order": 23,
             "index": 24,
@@ -1390,6 +1519,7 @@
             }
           },
           {
+            "songNo": "1235",
             "difficulty": "ura",
             "order": 24,
             "index": 1,
@@ -1401,6 +1531,7 @@
             }
           },
           {
+            "songNo": "1085",
             "difficulty": "oni",
             "order": 25,
             "index": 25,
@@ -1413,6 +1544,7 @@
             }
           },
           {
+            "songNo": "1031",
             "difficulty": "ura",
             "order": 26,
             "index": 26,
@@ -1424,6 +1556,7 @@
             }
           },
           {
+            "songNo": "1524",
             "difficulty": "ura",
             "order": 27,
             "hash": "791c0321e4c6e190a995b06cd87b6b13",
@@ -1436,6 +1569,7 @@
             }
           },
           {
+            "songNo": "1081",
             "difficulty": "ura",
             "order": 28,
             "index": 27,
@@ -1448,6 +1582,7 @@
             }
           },
           {
+            "songNo": "961",
             "difficulty": "oni",
             "order": 29,
             "index": 28,
@@ -1459,6 +1594,7 @@
             }
           },
           {
+            "songNo": "999",
             "difficulty": "oni",
             "order": 30,
             "index": 29,
@@ -1470,6 +1606,7 @@
             }
           },
           {
+            "songNo": "1121",
             "difficulty": "ura",
             "order": 31,
             "index": 30,
@@ -1481,6 +1618,7 @@
             }
           },
           {
+            "songNo": "928",
             "difficulty": "oni",
             "order": 32,
             "index": 31,
@@ -1492,6 +1630,7 @@
             }
           },
           {
+            "songNo": "1498",
             "difficulty": "oni",
             "order": 33,
             "hash": "809df2f2e023e969251edb9d2b2eb23a",
@@ -1503,6 +1642,7 @@
             }
           },
           {
+            "songNo": "1434",
             "difficulty": "oni",
             "order": 34,
             "hash": "6c5bcf398df848ada9f01feef5f91759",
@@ -1513,6 +1653,7 @@
             }
           },
           {
+            "songNo": "309",
             "difficulty": "ura",
             "order": 35,
             "index": 32,
@@ -1525,6 +1666,7 @@
             }
           },
           {
+            "songNo": "402",
             "difficulty": "ura",
             "order": 36,
             "index": 33,
@@ -1536,6 +1678,7 @@
             }
           },
           {
+            "songNo": "960",
             "difficulty": "oni",
             "order": 37,
             "index": 34,
@@ -1547,6 +1690,7 @@
             }
           },
           {
+            "songNo": "365",
             "difficulty": "oni",
             "order": 38,
             "index": 35,
@@ -1559,6 +1703,7 @@
             }
           },
           {
+            "songNo": "1048",
             "difficulty": "oni",
             "order": 39,
             "index": 36,
@@ -1571,6 +1716,7 @@
             }
           },
           {
+            "songNo": "1227",
             "difficulty": "oni",
             "order": 40,
             "index": 37,
@@ -1583,6 +1729,7 @@
             }
           },
           {
+            "songNo": "1072",
             "difficulty": "oni",
             "order": 41,
             "index": 38,
@@ -1595,6 +1742,7 @@
             }
           },
           {
+            "songNo": "818",
             "difficulty": "oni",
             "order": 42,
             "index": 39,
@@ -1606,6 +1754,7 @@
             }
           },
           {
+            "songNo": "1405",
             "difficulty": "oni",
             "order": 43,
             "index": 40,
@@ -1617,6 +1766,7 @@
             }
           },
           {
+            "songNo": "1066",
             "difficulty": "oni",
             "order": 44,
             "index": 41,
@@ -1629,6 +1779,7 @@
             }
           },
           {
+            "songNo": "835",
             "difficulty": "oni",
             "order": 45,
             "index": 42,
@@ -1640,6 +1791,7 @@
             }
           },
           {
+            "songNo": "1216",
             "difficulty": "oni",
             "order": 46,
             "index": 43,
@@ -1651,6 +1803,7 @@
             }
           },
           {
+            "songNo": "685",
             "difficulty": "oni",
             "order": 47,
             "index": 44,
@@ -1663,6 +1816,7 @@
             }
           },
           {
+            "songNo": "1320",
             "difficulty": "ura",
             "order": 48,
             "index": 45,
@@ -1674,6 +1828,7 @@
             }
           },
           {
+            "songNo": "442",
             "difficulty": "oni",
             "order": 49,
             "index": 46,
@@ -1685,6 +1840,7 @@
             }
           },
           {
+            "songNo": "43",
             "difficulty": "ura",
             "order": 50,
             "hash": "30311a603b8e2595aaafd17cfb790f3c",
@@ -1696,6 +1852,7 @@
             }
           },
           {
+            "songNo": "775",
             "difficulty": "oni",
             "order": 51,
             "index": 3,
@@ -1708,6 +1865,7 @@
             }
           },
           {
+            "songNo": "814",
             "difficulty": "oni",
             "order": 52,
             "index": 47,
@@ -1720,6 +1878,7 @@
             }
           },
           {
+            "songNo": "1412",
             "difficulty": "ura",
             "order": 53,
             "index": 48,
@@ -1732,6 +1891,7 @@
             }
           },
           {
+            "songNo": "905",
             "difficulty": "oni",
             "order": 54,
             "index": 49,
@@ -1743,14 +1903,16 @@
             }
           },
           {
+            "songNo": "1530",
             "difficulty": "oni",
             "order": 55,
-            "hash": null,
+            "hash": "78885626bdf9ae6a81ebfc94a2a1ac44",
             "title": {
               "ja": "Nivalis*Anima"
             }
           },
           {
+            "songNo": "1229",
             "difficulty": "oni",
             "order": 56,
             "index": 50,
@@ -1762,6 +1924,7 @@
             }
           },
           {
+            "songNo": "495",
             "difficulty": "oni",
             "order": 57,
             "index": 51,
@@ -1774,6 +1937,7 @@
             }
           },
           {
+            "songNo": "218",
             "difficulty": "ura",
             "order": 58,
             "index": 52,
@@ -1785,6 +1949,7 @@
             }
           },
           {
+            "songNo": "756",
             "difficulty": "oni",
             "order": 59,
             "index": 53,
@@ -1795,6 +1960,7 @@
             }
           },
           {
+            "songNo": "1201",
             "difficulty": "ura",
             "order": 60,
             "index": 54,
@@ -1807,6 +1973,7 @@
             }
           },
           {
+            "songNo": "594",
             "difficulty": "oni",
             "order": 61,
             "index": 55,
@@ -1818,6 +1985,7 @@
             }
           },
           {
+            "songNo": "1338",
             "difficulty": "oni",
             "order": 62,
             "index": 56,
@@ -1830,6 +1998,7 @@
             }
           },
           {
+            "songNo": "1497",
             "difficulty": "oni",
             "order": 63,
             "hash": null,
@@ -1838,6 +2007,7 @@
             }
           },
           {
+            "songNo": "575",
             "difficulty": "oni",
             "order": 64,
             "index": 57,
@@ -1850,6 +2020,7 @@
             }
           },
           {
+            "songNo": "286",
             "difficulty": "oni",
             "order": 65,
             "index": 58,
@@ -1862,6 +2033,7 @@
             }
           },
           {
+            "songNo": "781",
             "difficulty": "oni",
             "order": 66,
             "index": 59,
@@ -1873,6 +2045,7 @@
             }
           },
           {
+            "songNo": "833",
             "difficulty": "oni",
             "order": 67,
             "index": 60,
@@ -1884,6 +2057,7 @@
             }
           },
           {
+            "songNo": "723",
             "difficulty": "oni",
             "order": 68,
             "index": 61,
@@ -1905,6 +2079,7 @@
         "index": 5,
         "songs": [
           {
+            "songNo": "697",
             "difficulty": "oni",
             "order": 0,
             "index": 0,
@@ -1915,6 +2090,7 @@
             }
           },
           {
+            "songNo": "698",
             "difficulty": "oni",
             "order": 1,
             "index": 1,
@@ -1925,6 +2101,7 @@
             }
           },
           {
+            "songNo": "971",
             "difficulty": "oni",
             "order": 2,
             "index": 2,
@@ -1937,6 +2114,7 @@
             }
           },
           {
+            "songNo": "264",
             "difficulty": "ura",
             "order": 3,
             "index": 3,
@@ -1949,8 +2127,21 @@
             }
           },
           {
+            "songNo": "1536",
             "difficulty": "oni",
             "order": 4,
+            "hash": "01a8c5095718a0b8a40dd2347ad02ca1",
+            "title": {
+              "en": "Miishi Kakure",
+              "ja": "御石かくれ",
+              "ko": "Miishi Kakure",
+              "zh": "Miishi Kakure"
+            }
+          },
+          {
+            "songNo": "699",
+            "difficulty": "oni",
+            "order": 5,
             "index": 4,
             "hash": "838011d2e1707c0410dccc48fdd43bd7",
             "title": {
@@ -1959,8 +2150,9 @@
             }
           },
           {
+            "songNo": "1042",
             "difficulty": "oni",
-            "order": 5,
+            "order": 6,
             "index": 5,
             "hash": "b9397aae95c4ca8feb20d704c2411c67",
             "title": {
@@ -1971,8 +2163,9 @@
             }
           },
           {
+            "songNo": "786",
             "difficulty": "oni",
-            "order": 6,
+            "order": 7,
             "index": 6,
             "hash": "c56d43e98992f3acd7737d08abe14fed",
             "title": {
@@ -1983,8 +2176,9 @@
             }
           },
           {
+            "songNo": "595",
             "difficulty": "oni",
-            "order": 7,
+            "order": 8,
             "index": 7,
             "hash": "e55b5072f54bd93cf4f310ecce90b439",
             "title": {
@@ -1995,8 +2189,9 @@
             }
           },
           {
+            "songNo": "1237",
             "difficulty": "ura",
-            "order": 8,
+            "order": 9,
             "index": 8,
             "hash": "15494b4f84aa535094dca6f7364707f2",
             "title": {
@@ -2006,8 +2201,9 @@
             }
           },
           {
+            "songNo": "73",
             "difficulty": "ura",
-            "order": 9,
+            "order": 10,
             "index": 9,
             "hash": "181fd98b4beabb1b7ed2307e3e67179f",
             "title": {
@@ -2017,8 +2213,9 @@
             }
           },
           {
+            "songNo": "859",
             "difficulty": "oni",
-            "order": 10,
+            "order": 11,
             "index": 10,
             "hash": "df1519c5885acc10e143ac8c6c304971",
             "title": {
@@ -2029,8 +2226,9 @@
             }
           },
           {
+            "songNo": "1309",
             "difficulty": "ura",
-            "order": 11,
+            "order": 12,
             "index": 11,
             "hash": "8c71dac13be7bbe4b691c147e42f1f32",
             "title": {
@@ -2041,8 +2239,9 @@
             }
           },
           {
+            "songNo": "1214",
             "difficulty": "ura",
-            "order": 12,
+            "order": 13,
             "index": 12,
             "hash": "adf6bc57611fe4b1ab5ef9bf13586c7d",
             "title": {
@@ -2053,8 +2252,9 @@
             }
           },
           {
+            "songNo": "737",
             "difficulty": "oni",
-            "order": 13,
+            "order": 14,
             "index": 13,
             "hash": "af36da004cf3132597be666c1202d1aa",
             "title": {
@@ -2065,8 +2265,9 @@
             }
           },
           {
+            "songNo": "1012",
             "difficulty": "oni",
-            "order": 14,
+            "order": 15,
             "index": 14,
             "hash": "699dbb45f67282f9643302d5a9b8005b",
             "title": {
@@ -2077,8 +2278,9 @@
             }
           },
           {
+            "songNo": "982",
             "difficulty": "oni",
-            "order": 15,
+            "order": 16,
             "index": 15,
             "hash": "6a034808e2f2cf9a9ef818746ac9728a",
             "title": {
@@ -2089,8 +2291,9 @@
             }
           },
           {
+            "songNo": "954",
             "difficulty": "oni",
-            "order": 16,
+            "order": 17,
             "index": 16,
             "hash": "ac7f39dead8d13c14717f16eef3dc2aa",
             "title": {
@@ -2100,8 +2303,9 @@
             }
           },
           {
+            "songNo": "843",
             "difficulty": "oni",
-            "order": 17,
+            "order": 18,
             "index": 17,
             "hash": "ca01b8646de2e4db71e4773d8661cf32",
             "title": {
@@ -2112,8 +2316,9 @@
             }
           },
           {
+            "songNo": "1413",
             "difficulty": "ura",
-            "order": 18,
+            "order": 19,
             "index": 18,
             "hash": "7e8cd9b1888368b503a2ce541e8ff1c7",
             "title": {
@@ -2124,8 +2329,9 @@
             }
           },
           {
+            "songNo": "1351",
             "difficulty": "oni",
-            "order": 19,
+            "order": 20,
             "index": 19,
             "hash": "0d837b0f4b7b3087bda41f96ee540eed",
             "title": {
@@ -2136,8 +2342,9 @@
             }
           },
           {
+            "songNo": "1507",
             "difficulty": "oni",
-            "order": 20,
+            "order": 21,
             "hash": "3a65b1594707ac38cc4ed709862359d5",
             "title": {
               "en": "I am not Alice.",
@@ -2145,8 +2352,9 @@
             }
           },
           {
+            "songNo": "164",
             "difficulty": "ura",
-            "order": 21,
+            "order": 22,
             "index": 20,
             "hash": "15f6fc61ccf6ee08b4005dba292aaf7f",
             "title": {
@@ -2156,8 +2364,9 @@
             }
           },
           {
+            "songNo": "1197",
             "difficulty": "ura",
-            "order": 22,
+            "order": 23,
             "index": 21,
             "hash": "666db5b65c716857cbadb73394a67ef8",
             "title": {
@@ -2167,8 +2376,9 @@
             }
           },
           {
+            "songNo": "360",
             "difficulty": "oni",
-            "order": 23,
+            "order": 24,
             "index": 22,
             "hash": "4bc9d54fdbb3a217b2629959caaf3fbe",
             "title": {
@@ -2178,8 +2388,9 @@
             }
           },
           {
+            "songNo": "735",
             "difficulty": "ura",
-            "order": 24,
+            "order": 25,
             "index": 23,
             "hash": "3803929b4c8cd74d078e6ceb44f1fafa",
             "title": {
@@ -2189,8 +2400,9 @@
             }
           },
           {
+            "songNo": "148",
             "difficulty": "oni",
-            "order": 25,
+            "order": 26,
             "index": 24,
             "hash": "7f9acaf00c10096bfde014446978188a",
             "title": {
@@ -2200,8 +2412,9 @@
             }
           },
           {
+            "songNo": "338",
             "difficulty": "oni",
-            "order": 26,
+            "order": 27,
             "index": 25,
             "hash": "8d55536a322c0713839399f16b988a0b",
             "title": {
@@ -2212,8 +2425,9 @@
             }
           },
           {
+            "songNo": "95",
             "difficulty": "ura",
-            "order": 27,
+            "order": 28,
             "index": 26,
             "hash": "d3bfbd807e834aa8daaa75078865d71d",
             "title": {
@@ -2224,8 +2438,9 @@
             }
           },
           {
+            "songNo": "952",
             "difficulty": "oni",
-            "order": 28,
+            "order": 29,
             "index": 27,
             "hash": "01ba049a829451916fb4095ee9709000",
             "title": {
@@ -2235,8 +2450,9 @@
             }
           },
           {
+            "songNo": "1043",
             "difficulty": "oni",
-            "order": 29,
+            "order": 30,
             "index": 28,
             "hash": "beb0c8c8332948e9dc52d6061bcdf11b",
             "title": {
@@ -2247,8 +2463,9 @@
             }
           },
           {
+            "songNo": "834",
             "difficulty": "oni",
-            "order": 30,
+            "order": 31,
             "index": 29,
             "hash": "58fc06ef4b3082f36b64fb0ca457e766",
             "title": {
@@ -2259,8 +2476,9 @@
             }
           },
           {
+            "songNo": "1071",
             "difficulty": "oni",
-            "order": 31,
+            "order": 32,
             "index": 30,
             "hash": "fc902fde3f8c57d86b6b0b7f1d0d62ec",
             "title": {
@@ -2271,8 +2489,9 @@
             }
           },
           {
+            "songNo": "868",
             "difficulty": "oni",
-            "order": 32,
+            "order": 33,
             "index": 31,
             "hash": "1ba4eec66a0a144893a94069d60b601a",
             "title": {
@@ -2283,8 +2502,9 @@
             }
           },
           {
+            "songNo": "992",
             "difficulty": "oni",
-            "order": 33,
+            "order": 34,
             "index": 32,
             "hash": "02835d584b821cf215ef83d87c79f9ed",
             "title": {
@@ -2294,8 +2514,9 @@
             }
           },
           {
+            "songNo": "179",
             "difficulty": "oni",
-            "order": 34,
+            "order": 35,
             "index": 33,
             "hash": "66e9129f21b54669ef6c25ffb5792a63",
             "title": {
@@ -2306,8 +2527,9 @@
             }
           },
           {
+            "songNo": "355",
             "difficulty": "oni",
-            "order": 35,
+            "order": 36,
             "index": 34,
             "hash": "ba53c3f7c3a3a133f0b2318a99deeaa2",
             "title": {
@@ -2318,8 +2540,9 @@
             }
           },
           {
+            "songNo": "1032",
             "difficulty": "ura",
-            "order": 36,
+            "order": 37,
             "index": 35,
             "hash": "38c0a352e5799688915e66f27314e578",
             "title": {
@@ -2327,8 +2550,9 @@
             }
           },
           {
+            "songNo": "1146",
             "difficulty": "ura",
-            "order": 37,
+            "order": 38,
             "index": 36,
             "hash": "bff6ebcc0a9e5ed0ad45759f646e9159",
             "title": {
@@ -2339,8 +2563,9 @@
             }
           },
           {
+            "songNo": "1264",
             "difficulty": "ura",
-            "order": 38,
+            "order": 39,
             "index": 37,
             "hash": "bff6ebcc0a9e5ed0ad45759f646e9159",
             "title": {
@@ -2351,8 +2576,9 @@
             }
           },
           {
+            "songNo": "1384",
             "difficulty": "oni",
-            "order": 39,
+            "order": 40,
             "hash": "e9e4b5da61745ac9833473fad965cfc9",
             "title": {
               "en": "YOU're your HERO",
@@ -2361,8 +2587,9 @@
             }
           },
           {
+            "songNo": "1276",
             "difficulty": "oni",
-            "order": 40,
+            "order": 41,
             "index": 38,
             "hash": "23a7e7a3d5d57eabaf83acb67726e3ca",
             "title": {
@@ -2373,8 +2600,9 @@
             }
           },
           {
+            "songNo": "856",
             "difficulty": "oni",
-            "order": 41,
+            "order": 42,
             "index": 39,
             "hash": "53144540af4d1b28ecc2fff116c47e79",
             "title": {
@@ -2384,8 +2612,9 @@
             }
           },
           {
+            "songNo": "721",
             "difficulty": "oni",
-            "order": 42,
+            "order": 43,
             "index": 40,
             "hash": "7753fcd8ac47a10752e88742a26db211",
             "title": {
@@ -2396,8 +2625,9 @@
             }
           },
           {
+            "songNo": "1411",
             "difficulty": "oni",
-            "order": 43,
+            "order": 44,
             "index": 41,
             "hash": "faaa21e810c45d5582150d3d1c0d777b",
             "title": {
@@ -2407,8 +2637,9 @@
             }
           },
           {
+            "songNo": "1364",
             "difficulty": "ura",
-            "order": 44,
+            "order": 45,
             "index": 42,
             "hash": "cc0c28fbc4242266ed34f3291fbee4de",
             "title": {
@@ -2419,8 +2650,9 @@
             }
           },
           {
+            "songNo": "1129",
             "difficulty": "oni",
-            "order": 45,
+            "order": 46,
             "index": 43,
             "hash": "cfe19253068a9439dfd18a98b22b2c31",
             "title": {
@@ -2431,8 +2663,9 @@
             }
           },
           {
+            "songNo": "1097",
             "difficulty": "ura",
-            "order": 46,
+            "order": 47,
             "index": 44,
             "hash": "55d7d0ab182f182b0ef3ac85ed7190b7",
             "title": {
@@ -2442,8 +2675,9 @@
             }
           },
           {
+            "songNo": "934",
             "difficulty": "oni",
-            "order": 47,
+            "order": 48,
             "index": 45,
             "hash": "fd68d74b4cbee519fa59371b39adaaef",
             "title": {
@@ -2453,8 +2687,9 @@
             }
           },
           {
+            "songNo": "181",
             "difficulty": "ura",
-            "order": 48,
+            "order": 49,
             "index": 46,
             "hash": "d33c52fba7a4e44a2e319bf65472f754",
             "title": {
@@ -2464,8 +2699,9 @@
             }
           },
           {
+            "songNo": "1522",
             "difficulty": "oni",
-            "order": 49,
+            "order": 50,
             "hash": "c8efdf700da3ed47b87d7cc0d19c3140",
             "title": {
               "en": "HYPERNOVA",
@@ -2476,8 +2712,9 @@
             }
           },
           {
+            "songNo": "519",
             "difficulty": "ura",
-            "order": 50,
+            "order": 51,
             "index": 47,
             "hash": "97da574d8b2ede3278eee4f34a83ed31",
             "title": {
@@ -2488,8 +2725,9 @@
             }
           },
           {
+            "songNo": "577",
             "difficulty": "oni",
-            "order": 51,
+            "order": 52,
             "index": 48,
             "hash": "7b6b2a6b9deb1754209ddaf74a57aa65",
             "title": {
@@ -2499,8 +2737,9 @@
             }
           },
           {
+            "songNo": "689",
             "difficulty": "ura",
-            "order": 52,
+            "order": 53,
             "index": 49,
             "hash": "71cdf8f935ada97175acd14ecb380583",
             "title": {
@@ -2511,8 +2750,9 @@
             }
           },
           {
+            "songNo": "1383",
             "difficulty": "oni",
-            "order": 53,
+            "order": 54,
             "index": 50,
             "hash": "2c7bd170f397de77a666d4dd13df2fe5",
             "title": {
@@ -2523,8 +2763,9 @@
             }
           },
           {
+            "songNo": "736",
             "difficulty": "ura",
-            "order": 54,
+            "order": 55,
             "index": 51,
             "hash": "140c2c7043d5a46a7cfa01757aba8463",
             "title": {
@@ -2534,8 +2775,9 @@
             }
           },
           {
+            "songNo": "1357",
             "difficulty": "ura",
-            "order": 55,
+            "order": 56,
             "index": 52,
             "hash": "48958cddf313a89ef611d28f21e738f9",
             "title": {
@@ -2545,8 +2787,9 @@
             }
           },
           {
+            "songNo": "520",
             "difficulty": "ura",
-            "order": 56,
+            "order": 57,
             "index": 53,
             "hash": "ca6da32f8ee8f663d07e09388b5c6d65",
             "title": {
@@ -2556,8 +2799,9 @@
             }
           },
           {
+            "songNo": "335",
             "difficulty": "oni",
-            "order": 57,
+            "order": 58,
             "index": 54,
             "hash": "df2dd06e14e72d7a696dd8d7104b8f4e",
             "title": {
@@ -2567,8 +2811,9 @@
             }
           },
           {
+            "songNo": "1220",
             "difficulty": "ura",
-            "order": 58,
+            "order": 59,
             "index": 55,
             "hash": "6209d47d664a9be64b57d8a758051119",
             "title": {
@@ -2578,8 +2823,9 @@
             }
           },
           {
+            "songNo": "202",
             "difficulty": "ura",
-            "order": 59,
+            "order": 60,
             "index": 56,
             "hash": "829a883a7f00292018eaee94af7e5a98",
             "title": {
@@ -2589,8 +2835,9 @@
             }
           },
           {
+            "songNo": "804",
             "difficulty": "ura",
-            "order": 60,
+            "order": 61,
             "index": 57,
             "hash": "a4251e2f415f4c6dcbd79987c674667d",
             "title": {
@@ -2599,8 +2846,9 @@
             }
           },
           {
+            "songNo": "1053",
             "difficulty": "ura",
-            "order": 61,
+            "order": 62,
             "index": 58,
             "hash": "87935c8129fa04a4a58375e99afd1d97",
             "title": {
@@ -2611,8 +2859,9 @@
             }
           },
           {
+            "songNo": "720",
             "difficulty": "oni",
-            "order": 62,
+            "order": 63,
             "index": 59,
             "hash": "d009318c143bfb7f159b90603fbae3bf",
             "title": {
@@ -2623,9 +2872,10 @@
             }
           },
           {
+            "songNo": "1523",
             "difficulty": "oni",
-            "order": 63,
-            "hash": null,
+            "order": 64,
+            "hash": "a0af4bd77f2a5966da6da2a1d6216ccd",
             "title": {
               "ja": "Vrykolakas"
             }
@@ -2640,6 +2890,7 @@
         "index": 6,
         "songs": [
           {
+            "songNo": "1171",
             "difficulty": "ura",
             "order": 0,
             "index": 0,
@@ -2652,6 +2903,7 @@
             }
           },
           {
+            "songNo": "1268",
             "difficulty": "ura",
             "order": 1,
             "index": 1,
@@ -2664,6 +2916,7 @@
             }
           },
           {
+            "songNo": "722",
             "difficulty": "oni",
             "order": 2,
             "index": 2,
@@ -2676,6 +2929,7 @@
             }
           },
           {
+            "songNo": "1502",
             "difficulty": "oni",
             "order": 3,
             "hash": "6910c2e04f8f57275b0608051cf37fc2",
@@ -2687,6 +2941,7 @@
             }
           },
           {
+            "songNo": "1068",
             "difficulty": "oni",
             "order": 4,
             "index": 3,
@@ -2698,6 +2953,7 @@
             }
           },
           {
+            "songNo": "121",
             "difficulty": "oni",
             "order": 5,
             "index": 4,
@@ -2709,6 +2965,7 @@
             }
           },
           {
+            "songNo": "1247",
             "difficulty": "oni",
             "order": 6,
             "index": 5,
@@ -2721,6 +2978,7 @@
             }
           },
           {
+            "songNo": "993",
             "difficulty": "oni",
             "order": 7,
             "index": 6,
@@ -2732,6 +2990,7 @@
             }
           },
           {
+            "songNo": "1039",
             "difficulty": "oni",
             "order": 8,
             "index": 7,
@@ -2744,6 +3003,7 @@
             }
           },
           {
+            "songNo": "630",
             "difficulty": "oni",
             "order": 9,
             "index": 8,
@@ -2756,6 +3016,7 @@
             }
           },
           {
+            "songNo": "266",
             "difficulty": "ura",
             "order": 10,
             "index": 9,
@@ -2768,6 +3029,7 @@
             }
           },
           {
+            "songNo": "570",
             "difficulty": "oni",
             "order": 11,
             "index": 10,
@@ -2780,6 +3042,7 @@
             }
           },
           {
+            "songNo": "1432",
             "difficulty": "oni",
             "order": 12,
             "hash": "c8f40c127cd756b18fa44a9b6726c388",
@@ -2790,6 +3053,7 @@
             }
           },
           {
+            "songNo": "860",
             "difficulty": "oni",
             "order": 13,
             "index": 11,
@@ -2801,6 +3065,7 @@
             }
           },
           {
+            "songNo": "762",
             "difficulty": "oni",
             "order": 14,
             "index": 12,
@@ -2812,6 +3077,7 @@
             }
           },
           {
+            "songNo": "700",
             "difficulty": "oni",
             "order": 15,
             "index": 13,
@@ -2823,6 +3089,7 @@
             }
           },
           {
+            "songNo": "784",
             "difficulty": "oni",
             "order": 16,
             "index": 14,
@@ -2835,6 +3102,7 @@
             }
           },
           {
+            "songNo": "477",
             "difficulty": "oni",
             "order": 17,
             "index": 15,
@@ -2847,6 +3115,7 @@
             }
           },
           {
+            "songNo": "171",
             "difficulty": "oni",
             "order": 18,
             "index": 16,
@@ -2859,6 +3128,7 @@
             }
           },
           {
+            "songNo": "1032",
             "difficulty": "ura",
             "order": 19,
             "index": 17,
@@ -2868,6 +3138,7 @@
             }
           },
           {
+            "songNo": "1035",
             "difficulty": "ura",
             "order": 20,
             "index": 18,
@@ -2880,6 +3151,7 @@
             }
           },
           {
+            "songNo": "80",
             "difficulty": "ura",
             "order": 21,
             "index": 19,
@@ -2892,6 +3164,7 @@
             }
           },
           {
+            "songNo": "154",
             "difficulty": "ura",
             "order": 22,
             "index": 20,
@@ -2903,6 +3176,7 @@
             }
           },
           {
+            "songNo": "493",
             "difficulty": "ura",
             "order": 23,
             "index": 21,
@@ -2914,6 +3188,7 @@
             }
           },
           {
+            "songNo": "681",
             "difficulty": "ura",
             "order": 24,
             "index": 22,
@@ -2925,6 +3200,7 @@
             }
           },
           {
+            "songNo": "1419",
             "difficulty": "oni",
             "order": 25,
             "hash": "82bad923cccbe168c14fe1641cc5ee89",
@@ -2935,6 +3211,7 @@
             }
           },
           {
+            "songNo": "983",
             "difficulty": "oni",
             "order": 26,
             "index": 23,
@@ -2946,6 +3223,7 @@
             }
           },
           {
+            "songNo": "1395",
             "difficulty": "oni",
             "order": 27,
             "index": 24,
@@ -2957,6 +3235,7 @@
             }
           },
           {
+            "songNo": "1356",
             "difficulty": "oni",
             "order": 28,
             "index": 25,
@@ -2968,6 +3247,7 @@
             }
           },
           {
+            "songNo": "388",
             "difficulty": "oni",
             "order": 29,
             "index": 26,
@@ -2980,6 +3260,7 @@
             }
           },
           {
+            "songNo": "677",
             "difficulty": "oni",
             "order": 30,
             "index": 27,
@@ -2992,6 +3273,7 @@
             }
           },
           {
+            "songNo": "1037",
             "difficulty": "oni",
             "order": 31,
             "index": 28,
@@ -3001,6 +3283,7 @@
             }
           },
           {
+            "songNo": "798",
             "difficulty": "oni",
             "order": 32,
             "index": 29,
@@ -3012,6 +3295,7 @@
             }
           },
           {
+            "songNo": "1050",
             "difficulty": "oni",
             "order": 33,
             "index": 30,
@@ -3023,6 +3307,7 @@
             }
           },
           {
+            "songNo": "1311",
             "difficulty": "ura",
             "order": 34,
             "index": 31,
@@ -3035,6 +3320,7 @@
             }
           },
           {
+            "songNo": "1452",
             "difficulty": "ura",
             "order": 35,
             "index": 32,
@@ -3046,6 +3332,7 @@
             }
           },
           {
+            "songNo": "867",
             "difficulty": "oni",
             "order": 36,
             "index": 33,
@@ -3058,6 +3345,7 @@
             }
           },
           {
+            "songNo": "1173",
             "difficulty": "oni",
             "order": 37,
             "index": 34,
@@ -3070,6 +3358,7 @@
             }
           },
           {
+            "songNo": "1027",
             "difficulty": "ura",
             "order": 38,
             "index": 35,
@@ -3082,6 +3371,7 @@
             }
           },
           {
+            "songNo": "136",
             "difficulty": "oni",
             "order": 39,
             "index": 36,
@@ -3093,6 +3383,7 @@
             }
           },
           {
+            "songNo": "940",
             "difficulty": "oni",
             "order": 40,
             "index": 37,
@@ -3104,6 +3395,7 @@
             }
           },
           {
+            "songNo": "906",
             "difficulty": "oni",
             "order": 41,
             "index": 38,
@@ -3116,6 +3408,7 @@
             }
           },
           {
+            "songNo": "1100",
             "difficulty": "ura",
             "order": 42,
             "index": 39,
@@ -3127,6 +3420,7 @@
             }
           },
           {
+            "songNo": "1049",
             "difficulty": "oni",
             "order": 43,
             "index": 40,
@@ -3139,6 +3433,7 @@
             }
           },
           {
+            "songNo": "1503",
             "difficulty": "oni",
             "order": 44,
             "hash": "5a14e6bdd388290369bd7375db328842",
@@ -3150,6 +3445,7 @@
             }
           },
           {
+            "songNo": "427",
             "difficulty": "oni",
             "order": 45,
             "index": 41,
@@ -3161,6 +3457,7 @@
             }
           },
           {
+            "songNo": "1499",
             "difficulty": "ura",
             "order": 46,
             "hash": "3a0394467e1d764ea5c98c27118cdb0c",
@@ -3172,6 +3469,7 @@
             }
           },
           {
+            "songNo": "537",
             "difficulty": "ura",
             "order": 47,
             "index": 42,
@@ -3184,6 +3482,7 @@
             }
           },
           {
+            "songNo": "538",
             "difficulty": "oni",
             "order": 48,
             "index": 43,
@@ -3196,6 +3495,7 @@
             }
           },
           {
+            "songNo": "803",
             "difficulty": "oni",
             "order": 49,
             "index": 44,
@@ -3207,6 +3507,7 @@
             }
           },
           {
+            "songNo": "450",
             "difficulty": "oni",
             "order": 50,
             "index": 45,
@@ -3219,6 +3520,7 @@
             }
           },
           {
+            "songNo": "1257",
             "difficulty": "oni",
             "order": 51,
             "index": 46,
@@ -3231,6 +3533,7 @@
             }
           },
           {
+            "songNo": "499",
             "difficulty": "oni",
             "order": 52,
             "index": 47,
@@ -3243,6 +3546,7 @@
             }
           },
           {
+            "songNo": "400",
             "difficulty": "ura",
             "order": 53,
             "index": 48,
@@ -3255,6 +3559,7 @@
             }
           },
           {
+            "songNo": "399",
             "difficulty": "ura",
             "order": 54,
             "index": 49,
@@ -3274,6 +3579,7 @@
         "index": 7,
         "songs": [
           {
+            "songNo": "1134",
             "difficulty": "oni",
             "order": 0,
             "index": 0,
@@ -3285,6 +3591,7 @@
             }
           },
           {
+            "songNo": "1394",
             "difficulty": "oni",
             "order": 1,
             "index": 1,
@@ -3296,6 +3603,7 @@
             }
           },
           {
+            "songNo": "1297",
             "difficulty": "oni",
             "order": 2,
             "index": 2,
@@ -3307,6 +3615,7 @@
             }
           },
           {
+            "songNo": "774",
             "difficulty": "oni",
             "order": 3,
             "index": 3,
@@ -3319,6 +3628,7 @@
             }
           },
           {
+            "songNo": "68",
             "difficulty": "oni",
             "order": 4,
             "index": 4,
@@ -3330,6 +3640,7 @@
             }
           },
           {
+            "songNo": "220",
             "difficulty": "oni",
             "order": 5,
             "index": 5,
@@ -3342,6 +3653,7 @@
             }
           },
           {
+            "songNo": "935",
             "difficulty": "oni",
             "order": 6,
             "index": 6,
@@ -3353,6 +3665,7 @@
             }
           },
           {
+            "songNo": "927",
             "difficulty": "oni",
             "order": 7,
             "index": 7,
@@ -3364,6 +3677,7 @@
             }
           },
           {
+            "songNo": "504",
             "difficulty": "ura",
             "order": 8,
             "index": 8,
@@ -3375,6 +3689,7 @@
             }
           },
           {
+            "songNo": "1324",
             "difficulty": "oni",
             "order": 9,
             "index": 9,
@@ -3387,6 +3702,7 @@
             }
           },
           {
+            "songNo": "1067",
             "difficulty": "oni",
             "order": 10,
             "index": 10,
@@ -3398,6 +3714,7 @@
             }
           },
           {
+            "songNo": "1121",
             "difficulty": "oni",
             "order": 11,
             "index": 11,
@@ -3409,6 +3726,7 @@
             }
           },
           {
+            "songNo": "920",
             "difficulty": "ura",
             "order": 12,
             "index": 12,
@@ -3421,6 +3739,7 @@
             }
           },
           {
+            "songNo": "571",
             "difficulty": "oni",
             "order": 13,
             "index": 13,
@@ -3433,6 +3752,7 @@
             }
           },
           {
+            "songNo": "673",
             "difficulty": "oni",
             "order": 14,
             "index": 14,
@@ -3444,6 +3764,7 @@
             }
           },
           {
+            "songNo": "759",
             "difficulty": "oni",
             "order": 15,
             "index": 15,
@@ -3455,6 +3776,7 @@
             }
           },
           {
+            "songNo": "977",
             "difficulty": "oni",
             "order": 16,
             "index": 16,
@@ -3466,6 +3788,7 @@
             }
           },
           {
+            "songNo": "815",
             "difficulty": "oni",
             "order": 17,
             "index": 17,
@@ -3477,6 +3800,7 @@
             }
           },
           {
+            "songNo": "128",
             "difficulty": "oni",
             "order": 18,
             "index": 18,
@@ -3488,6 +3812,7 @@
             }
           },
           {
+            "songNo": "574",
             "difficulty": "oni",
             "order": 19,
             "index": 19,
@@ -3499,6 +3824,7 @@
             }
           },
           {
+            "songNo": "1328",
             "difficulty": "oni",
             "order": 20,
             "index": 20,
@@ -3510,6 +3836,7 @@
             }
           },
           {
+            "songNo": "878",
             "difficulty": "oni",
             "order": 21,
             "index": 21,
@@ -3521,6 +3848,7 @@
             }
           },
           {
+            "songNo": "181",
             "difficulty": "oni",
             "order": 22,
             "index": 22,
@@ -3532,6 +3860,7 @@
             }
           },
           {
+            "songNo": "45",
             "difficulty": "ura",
             "order": 23,
             "index": 23,
@@ -3544,6 +3873,7 @@
             }
           },
           {
+            "songNo": "513",
             "difficulty": "oni",
             "order": 24,
             "index": 24,
@@ -3556,6 +3886,7 @@
             }
           },
           {
+            "songNo": "846",
             "difficulty": "oni",
             "order": 25,
             "index": 25,
@@ -3567,6 +3898,7 @@
             }
           },
           {
+            "songNo": "1106",
             "difficulty": "oni",
             "order": 26,
             "index": 26,
@@ -3578,6 +3910,7 @@
             }
           },
           {
+            "songNo": "943",
             "difficulty": "oni",
             "order": 27,
             "index": 27,
@@ -3590,6 +3923,7 @@
             }
           },
           {
+            "songNo": "1168",
             "difficulty": "ura",
             "order": 28,
             "index": 28,
@@ -3601,6 +3935,7 @@
             }
           },
           {
+            "songNo": "1379",
             "difficulty": "oni",
             "order": 29,
             "index": 29,
@@ -3612,6 +3947,7 @@
             }
           },
           {
+            "songNo": "1370",
             "difficulty": "oni",
             "order": 30,
             "index": 30,
@@ -3623,6 +3959,7 @@
             }
           },
           {
+            "songNo": "194",
             "difficulty": "oni",
             "order": 31,
             "index": 31,
@@ -3634,6 +3971,7 @@
             }
           },
           {
+            "songNo": "980",
             "difficulty": "oni",
             "order": 32,
             "index": 32,
@@ -3645,6 +3983,7 @@
             }
           },
           {
+            "songNo": "1308",
             "difficulty": "oni",
             "order": 33,
             "index": 33,
@@ -3656,6 +3995,7 @@
             }
           },
           {
+            "songNo": "1404",
             "difficulty": "oni",
             "order": 34,
             "index": 34,
@@ -3667,6 +4007,7 @@
             }
           },
           {
+            "songNo": "1185",
             "difficulty": "oni",
             "order": 35,
             "index": 35,
@@ -3679,6 +4020,7 @@
             }
           },
           {
+            "songNo": "1531",
             "difficulty": "oni",
             "order": 36,
             "hash": "d79cf3ec683441527a9f9dc4ae688d34",
@@ -3688,6 +4030,7 @@
             }
           },
           {
+            "songNo": "272",
             "difficulty": "ura",
             "order": 37,
             "index": 36,
@@ -3699,6 +4042,7 @@
             }
           },
           {
+            "songNo": "938",
             "difficulty": "ura",
             "order": 38,
             "index": 37,
@@ -3711,6 +4055,7 @@
             }
           },
           {
+            "songNo": "452",
             "difficulty": "oni",
             "order": 39,
             "index": 38,
@@ -3722,6 +4067,7 @@
             }
           },
           {
+            "songNo": "1393",
             "difficulty": "ura",
             "order": 40,
             "hash": "c5fd8d9b530edb406108f5beeb02f641",
@@ -3731,6 +4077,7 @@
             }
           },
           {
+            "songNo": "222",
             "difficulty": "ura",
             "order": 41,
             "index": 39,
@@ -3742,6 +4089,7 @@
             }
           },
           {
+            "songNo": "958",
             "difficulty": "oni",
             "order": 42,
             "index": 40,
@@ -3754,6 +4102,7 @@
             }
           },
           {
+            "songNo": "392",
             "difficulty": "oni",
             "order": 43,
             "index": 41,
@@ -3766,6 +4115,7 @@
             }
           },
           {
+            "songNo": "73",
             "difficulty": "oni",
             "order": 44,
             "index": 42,
@@ -3786,6 +4136,7 @@
         "index": 8,
         "songs": [
           {
+            "songNo": "1",
             "difficulty": "oni",
             "order": 0,
             "index": 0,
@@ -3798,6 +4149,7 @@
             }
           },
           {
+            "songNo": "1147",
             "difficulty": "oni",
             "order": 1,
             "index": 1,
@@ -3809,6 +4161,7 @@
             }
           },
           {
+            "songNo": "131",
             "difficulty": "oni",
             "order": 2,
             "index": 2,
@@ -3821,17 +4174,16 @@
             }
           },
           {
+            "songNo": "1464",
             "difficulty": "oni",
             "order": 3,
-            "hash": "dc1b5721d8b3b1eb0c101f696168421d",
+            "hash": null,
             "title": {
-              "en": "ZOMEKI THUNDER",
-              "ja": "ZOMEKI THUNDER",
-              "ko": "ZOMEKI THUNDER",
-              "zh": "ZOMEKI THUNDER"
+              "ja": ""
             }
           },
           {
+            "songNo": "425",
             "difficulty": "ura",
             "order": 4,
             "index": 3,
@@ -3844,6 +4196,7 @@
             }
           },
           {
+            "songNo": "1355",
             "difficulty": "oni",
             "order": 5,
             "index": 4,
@@ -3855,6 +4208,7 @@
             }
           },
           {
+            "songNo": "734",
             "difficulty": "oni",
             "order": 6,
             "index": 5,
@@ -3866,6 +4220,7 @@
             }
           },
           {
+            "songNo": "414",
             "difficulty": "ura",
             "order": 7,
             "index": 6,
@@ -3878,6 +4233,7 @@
             }
           },
           {
+            "songNo": "816",
             "difficulty": "oni",
             "order": 8,
             "index": 7,
@@ -3890,6 +4246,7 @@
             }
           },
           {
+            "songNo": "779",
             "difficulty": "oni",
             "order": 9,
             "index": 8,
@@ -3901,6 +4258,7 @@
             }
           },
           {
+            "songNo": "1033",
             "difficulty": "ura",
             "order": 10,
             "index": 9,
@@ -3912,6 +4270,7 @@
             }
           },
           {
+            "songNo": "1133",
             "difficulty": "ura",
             "order": 11,
             "index": 10,
@@ -3923,6 +4282,7 @@
             }
           },
           {
+            "songNo": "456",
             "difficulty": "oni",
             "order": 12,
             "index": 11,
@@ -3934,6 +4294,7 @@
             }
           },
           {
+            "songNo": "879",
             "difficulty": "oni",
             "order": 13,
             "index": 12,
@@ -3946,6 +4307,7 @@
             }
           },
           {
+            "songNo": "448",
             "difficulty": "ura",
             "order": 14,
             "index": 13,
@@ -3958,6 +4320,7 @@
             }
           },
           {
+            "songNo": "361",
             "difficulty": "ura",
             "order": 15,
             "index": 14,
@@ -3969,6 +4332,7 @@
             }
           },
           {
+            "songNo": "1371",
             "difficulty": "ura",
             "order": 16,
             "index": 15,
@@ -3981,6 +4345,7 @@
             }
           },
           {
+            "songNo": "714",
             "difficulty": "oni",
             "order": 17,
             "index": 16,
@@ -3992,6 +4357,7 @@
             }
           },
           {
+            "songNo": "156",
             "difficulty": "ura",
             "order": 18,
             "index": 17,
@@ -4003,6 +4369,7 @@
             }
           },
           {
+            "songNo": "730",
             "difficulty": "ura",
             "order": 19,
             "index": 18,
@@ -4014,6 +4381,7 @@
             }
           },
           {
+            "songNo": "1279",
             "difficulty": "oni",
             "order": 20,
             "index": 19,
@@ -4026,6 +4394,7 @@
             }
           },
           {
+            "songNo": "1380",
             "difficulty": "ura",
             "order": 21,
             "index": 20,
@@ -4037,6 +4406,7 @@
             }
           },
           {
+            "songNo": "60",
             "difficulty": "ura",
             "order": 22,
             "index": 21,
@@ -4049,6 +4419,7 @@
             }
           },
           {
+            "songNo": "719",
             "difficulty": "oni",
             "order": 23,
             "index": 22,
@@ -4061,6 +4432,7 @@
             }
           },
           {
+            "songNo": "724",
             "difficulty": "oni",
             "order": 24,
             "index": 23,
@@ -4073,6 +4445,7 @@
             }
           },
           {
+            "songNo": "118",
             "difficulty": "ura",
             "order": 25,
             "index": 24,
@@ -4084,6 +4457,7 @@
             }
           },
           {
+            "songNo": "686",
             "difficulty": "oni",
             "order": 26,
             "index": 25,
@@ -4095,6 +4469,7 @@
             }
           },
           {
+            "songNo": "775",
             "difficulty": "ura",
             "order": 27,
             "index": 26,
@@ -4107,6 +4482,7 @@
             }
           },
           {
+            "songNo": "775",
             "difficulty": "oni",
             "order": 28,
             "index": 27,
@@ -4119,6 +4495,7 @@
             }
           },
           {
+            "songNo": "1449",
             "difficulty": "oni",
             "order": 29,
             "hash": "8f4c95fb275302c0f122d670f07c73eb",
@@ -4129,6 +4506,7 @@
             }
           },
           {
+            "songNo": "1022",
             "difficulty": "ura",
             "order": 30,
             "index": 28,
@@ -4141,6 +4519,7 @@
             }
           },
           {
+            "songNo": "1154",
             "difficulty": "oni",
             "order": 31,
             "index": 29,
@@ -4150,6 +4529,17 @@
               "ja": "六華の舞",
               "ko": "The Dance of a Snow Crystal",
               "zh": "六华之舞"
+            }
+          },
+          {
+            "difficulty": "oni",
+            "order": 3,
+            "hash": "dc1b5721d8b3b1eb0c101f696168421d",
+            "title": {
+              "en": "ZOMEKI THUNDER",
+              "ja": "ZOMEKI THUNDER",
+              "ko": "ZOMEKI THUNDER",
+              "zh": "ZOMEKI THUNDER"
             }
           }
         ]
@@ -4162,6 +4552,7 @@
         "index": 9,
         "songs": [
           {
+            "songNo": "621",
             "difficulty": "oni",
             "order": 0,
             "index": 0,
@@ -4173,6 +4564,7 @@
             }
           },
           {
+            "songNo": "371",
             "difficulty": "oni",
             "order": 1,
             "index": 1,
@@ -4185,6 +4577,7 @@
             }
           },
           {
+            "songNo": "371",
             "difficulty": "ura",
             "order": 2,
             "index": 2,
@@ -4197,6 +4590,7 @@
             }
           },
           {
+            "songNo": "641",
             "difficulty": "oni",
             "order": 3,
             "index": 3,
@@ -4208,6 +4602,7 @@
             }
           },
           {
+            "songNo": "715",
             "difficulty": "oni",
             "order": 4,
             "index": 4,
@@ -4219,6 +4614,7 @@
             }
           },
           {
+            "songNo": "695",
             "difficulty": "oni",
             "order": 5,
             "index": 5,
@@ -4231,6 +4627,7 @@
             }
           },
           {
+            "songNo": "363",
             "difficulty": "oni",
             "order": 6,
             "index": 6,
@@ -4242,6 +4639,7 @@
             }
           },
           {
+            "songNo": "288",
             "difficulty": "oni",
             "order": 7,
             "index": 7,
@@ -4253,6 +4651,7 @@
             }
           },
           {
+            "songNo": "404",
             "difficulty": "oni",
             "order": 8,
             "index": 8,
@@ -4265,6 +4664,7 @@
             }
           },
           {
+            "songNo": "1158",
             "difficulty": "oni",
             "order": 9,
             "index": 9,
@@ -4277,6 +4677,7 @@
             }
           },
           {
+            "songNo": "421",
             "difficulty": "oni",
             "order": 10,
             "index": 10,
@@ -4289,6 +4690,7 @@
             }
           },
           {
+            "songNo": "1144",
             "difficulty": "ura",
             "order": 11,
             "index": 11,
@@ -4301,6 +4703,7 @@
             }
           },
           {
+            "songNo": "635",
             "difficulty": "oni",
             "order": 12,
             "index": 12,
@@ -4313,6 +4716,7 @@
             }
           },
           {
+            "songNo": "269",
             "difficulty": "oni",
             "order": 13,
             "index": 13,
@@ -4325,6 +4729,7 @@
             }
           },
           {
+            "songNo": "929",
             "difficulty": "oni",
             "order": 14,
             "index": 14,
@@ -4336,6 +4741,7 @@
             }
           },
           {
+            "songNo": "1020",
             "difficulty": "ura",
             "order": 15,
             "index": 15,
@@ -4348,6 +4754,7 @@
             }
           },
           {
+            "songNo": "1390",
             "difficulty": "ura",
             "order": 16,
             "index": 16,
@@ -4360,6 +4767,7 @@
             }
           },
           {
+            "songNo": "1037",
             "difficulty": "oni",
             "order": 17,
             "index": 17,
@@ -4369,6 +4777,7 @@
             }
           },
           {
+            "songNo": "1452",
             "difficulty": "oni",
             "order": 18,
             "index": 18,
@@ -4380,6 +4789,7 @@
             }
           },
           {
+            "songNo": "1357",
             "difficulty": "oni",
             "order": 19,
             "index": 19,
@@ -4391,6 +4801,7 @@
             }
           },
           {
+            "songNo": "1037",
             "difficulty": "oni",
             "order": 20,
             "index": 20,
@@ -4409,6 +4820,7 @@
         "index": 10,
         "songs": [
           {
+            "songNo": "869",
             "difficulty": "oni",
             "order": 0,
             "index": 0,
@@ -4421,6 +4833,7 @@
             }
           },
           {
+            "songNo": "84",
             "difficulty": "ura",
             "order": 1,
             "index": 1,
@@ -4433,6 +4846,7 @@
             }
           },
           {
+            "songNo": "811",
             "difficulty": "ura",
             "order": 2,
             "index": 2,
@@ -4445,6 +4859,7 @@
             }
           },
           {
+            "songNo": "831",
             "difficulty": "ura",
             "order": 3,
             "index": 3,
@@ -4455,6 +4870,7 @@
             }
           },
           {
+            "songNo": "1450",
             "difficulty": "ura",
             "order": 4,
             "index": 4,
@@ -4468,6 +4884,5 @@
         ]
       }
     ]
-  },
-  "comment": "수정일: 2026.10.18 / 내용: 9~10월 신채보 업데이트 및 삭제곡 제거"
+  }
 }

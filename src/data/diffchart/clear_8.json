@@ -2,6 +2,7 @@
   "name": "8 level clear",
   "level": 8,
   "type": "clear",
+  "comment": "수정일: 2026.12.15 / 내용: 11~12월 신채보 업데이트 및 삭제곡 제거",
   "data": {
     "name": "8 level clear",
     "color": "#000000",
@@ -14,6 +15,7 @@
         "backgroundColor": "#000000",
         "songs": [
           {
+            "songNo": "167",
             "difficulty": "oni",
             "order": 0,
             "hash": "198bda3a5bcc37607ee6dc46a3a7d3db",
@@ -24,6 +26,7 @@
             }
           },
           {
+            "songNo": "874",
             "difficulty": "oni",
             "order": 1,
             "hash": "bc7b5d595be25265f74c7961943fa7ec",
@@ -34,6 +37,7 @@
             }
           },
           {
+            "songNo": "259",
             "difficulty": "oni",
             "order": 2,
             "hash": "35819905a751a5e40525567b718076c2",
@@ -44,6 +48,7 @@
             }
           },
           {
+            "songNo": "1210",
             "difficulty": "ura",
             "order": 3,
             "hash": "8bf09601cec28e712ee76da537711cda",
@@ -56,6 +61,7 @@
             }
           },
           {
+            "songNo": "645",
             "difficulty": "oni",
             "order": 4,
             "hash": "06c48db0c0abe158082e78c475718523",
@@ -66,6 +72,7 @@
             }
           },
           {
+            "songNo": "546",
             "difficulty": "oni",
             "order": 5,
             "hash": "87889c5f5d4b4ec1b61c2f8afedb5d1c",
@@ -76,6 +83,7 @@
             }
           },
           {
+            "songNo": "440",
             "difficulty": "oni",
             "order": 6,
             "hash": "ac8da70b26d61d767a3567b68478468a",
@@ -87,6 +95,7 @@
             }
           },
           {
+            "songNo": "1094",
             "difficulty": "oni",
             "order": 7,
             "hash": "2bed9cc659aee09162658fb37f413482",
@@ -97,6 +106,7 @@
             }
           },
           {
+            "songNo": "56",
             "difficulty": "oni",
             "order": 8,
             "hash": "6a611ca495f4ff3ca026c03ed428e211",
@@ -107,6 +117,7 @@
             }
           },
           {
+            "songNo": "650",
             "difficulty": "oni",
             "order": 9,
             "hash": "f6751ac7feb2596df2f726a9aaebe235",
@@ -118,6 +129,7 @@
             }
           },
           {
+            "songNo": "520",
             "difficulty": "oni",
             "order": 10,
             "hash": "836f594dac57fb74bd943f22819b11a9",
@@ -128,6 +140,7 @@
             }
           },
           {
+            "songNo": "605",
             "difficulty": "oni",
             "order": 11,
             "hash": "84d9d849e3cc534235344883229e5cdf",
@@ -138,6 +151,7 @@
             }
           },
           {
+            "songNo": "309",
             "difficulty": "oni",
             "order": 12,
             "hash": "9343c92a3ad7c0adfced3383cd6746b9",
@@ -149,6 +163,7 @@
             }
           },
           {
+            "songNo": "65",
             "difficulty": "oni",
             "order": 13,
             "hash": "95103b42918c9b7a5a31673add92a339",
@@ -160,6 +175,7 @@
             }
           },
           {
+            "songNo": "664",
             "difficulty": "ura",
             "order": 14,
             "hash": "614a431b2a21c363177e80901f384025",
@@ -171,6 +187,7 @@
             }
           },
           {
+            "songNo": "261",
             "difficulty": "oni",
             "order": 15,
             "hash": "815f08c36d312b9faae2ec019bb1f18b",
@@ -181,6 +198,7 @@
             }
           },
           {
+            "songNo": "445",
             "difficulty": "oni",
             "order": 16,
             "hash": "b80d9ead64211a7f98e0fd5783d1ad23",
@@ -192,6 +210,7 @@
             }
           },
           {
+            "songNo": "155",
             "difficulty": "oni",
             "order": 17,
             "hash": "4aeb1b087ad14d552ae7163c156d9de6",
@@ -203,6 +222,7 @@
             }
           },
           {
+            "songNo": "1225",
             "difficulty": "ura",
             "order": 18,
             "hash": "de77c883deab98b527260a8da27c00f0",
@@ -214,6 +234,7 @@
             }
           },
           {
+            "songNo": "149",
             "difficulty": "ura",
             "order": 19,
             "hash": "9c4bc3cbc28e00de0688da5431e52531",
@@ -225,6 +246,7 @@
             }
           },
           {
+            "songNo": "32",
             "difficulty": "oni",
             "order": 20,
             "hash": "2fd5710a4306e9fa2947d3b9cd913f8e",
@@ -236,6 +258,7 @@
             }
           },
           {
+            "songNo": "215",
             "difficulty": "oni",
             "order": 21,
             "hash": "7a777f2299e8404295aa7dc45d90cfa6",
@@ -247,6 +270,7 @@
             }
           },
           {
+            "songNo": "1107",
             "difficulty": "oni",
             "order": 22,
             "hash": "7fcd886e160b973338f1c8a92741e8bd",
@@ -257,6 +281,7 @@
             }
           },
           {
+            "songNo": "1412",
             "difficulty": "oni",
             "order": 23,
             "hash": "f6bcda33ebc9ef060bc4d645c6eade8f",
@@ -268,6 +293,7 @@
             }
           },
           {
+            "songNo": "1184",
             "difficulty": "oni",
             "order": 24,
             "hash": "4b0fec1433ee24197b43a28803c76802",
@@ -279,6 +305,7 @@
             }
           },
           {
+            "songNo": "337",
             "difficulty": "oni",
             "order": 25,
             "hash": "a0c54d26a2b2aab196fde4fc6f4b5c94",
@@ -290,15 +317,17 @@
             }
           },
           {
+            "songNo": "1518",
             "difficulty": "ura",
             "order": 26,
-            "hash": null,
+            "hash": "2f70726cc9c4f106fdbd4c69c291a749",
             "title": {
               "ja": "ワールドイズマイン CPK! Remix (かぐや&月見ヤチヨ ver.)",
               "ko": "World Is Mine CPK! Remix (가구야&루나미 야치요 ver.)"
             }
           },
           {
+            "songNo": "536",
             "difficulty": "oni",
             "order": 27,
             "hash": "2e78eb23a6a04548d2a89074c3d60ff3",
@@ -310,6 +339,7 @@
             }
           },
           {
+            "songNo": "989",
             "difficulty": "oni",
             "order": 28,
             "hash": "78985375ab45e8dbd5cc16b623d96efe",
@@ -321,6 +351,7 @@
             }
           },
           {
+            "songNo": "53",
             "difficulty": "oni",
             "order": 29,
             "hash": "74436fa58e0329f409100ed14ecd8947",
@@ -332,6 +363,7 @@
             }
           },
           {
+            "songNo": "1441",
             "difficulty": "oni",
             "order": 30,
             "hash": "10cdc19228f6a9df532ad5ccd3fa54c5",
@@ -340,6 +372,7 @@
             }
           },
           {
+            "songNo": "995",
             "difficulty": "oni",
             "order": 31,
             "hash": "b1e30a856a5486758353f5c30ac1f661",
@@ -351,6 +384,7 @@
             }
           },
           {
+            "songNo": "991",
             "difficulty": "oni",
             "order": 32,
             "hash": "b03920406ffbf335fb00366f135b48bf",
@@ -362,6 +396,7 @@
             }
           },
           {
+            "songNo": "1436",
             "difficulty": "oni",
             "order": 33,
             "hash": "971b5bdae6ec4b153008e92c4aa8787d",
@@ -380,6 +415,7 @@
         "backgroundColor": "#000000",
         "songs": [
           {
+            "songNo": "1058",
             "difficulty": "oni",
             "order": 0,
             "hash": "46f45ce854e68b1686835a430eb9486e",
@@ -391,6 +427,7 @@
             }
           },
           {
+            "songNo": "1250",
             "difficulty": "oni",
             "order": 1,
             "hash": "dcac0165d4af921f2fb533a02737100f",
@@ -402,6 +439,7 @@
             }
           },
           {
+            "songNo": "1256",
             "difficulty": "oni",
             "order": 2,
             "hash": "4ac091a782a2dc073e1bd5e6dc0c6ef8",
@@ -413,6 +451,7 @@
             }
           },
           {
+            "songNo": "453",
             "difficulty": "oni",
             "order": 3,
             "hash": "c250765c60a1d2e4096a95bd478b215f",
@@ -424,6 +463,7 @@
             }
           },
           {
+            "songNo": "402",
             "difficulty": "oni",
             "order": 4,
             "hash": "6623c92908f8145fb21bdf394e6a32b1",
@@ -434,6 +474,7 @@
             }
           },
           {
+            "songNo": "591",
             "difficulty": "oni",
             "order": 5,
             "hash": "3d5865bdb988ebd2a57b2e1562386fa4",
@@ -445,6 +486,7 @@
             }
           },
           {
+            "songNo": "41",
             "difficulty": "oni",
             "order": 6,
             "hash": "38940db21cd1191251604a84de94e384",
@@ -455,6 +497,7 @@
             }
           },
           {
+            "songNo": "403",
             "difficulty": "ura",
             "order": 7,
             "hash": "5946be2f3818133a5873e56280001823",
@@ -466,6 +509,7 @@
             }
           },
           {
+            "songNo": "544",
             "difficulty": "oni",
             "order": 8,
             "hash": "295ad68ad68b13c11b00863dd91718e1",
@@ -475,6 +519,7 @@
             }
           },
           {
+            "songNo": "134",
             "difficulty": "oni",
             "order": 9,
             "hash": "394f47d741ddd98d2830281188d9f336",
@@ -485,14 +530,16 @@
             }
           },
           {
+            "songNo": "1529",
             "difficulty": "oni",
             "order": 10,
-            "hash": null,
+            "hash": "75beeb8ee40471c74049c967b4e1bbab",
             "title": {
               "ja": "じゃがりこ　りみっくす"
             }
           },
           {
+            "songNo": "296",
             "difficulty": "oni",
             "order": 11,
             "hash": "0ab9589d5279cd4b2002bc1d5f58e67f",
@@ -504,6 +551,7 @@
             }
           },
           {
+            "songNo": "284",
             "difficulty": "ura",
             "order": 12,
             "hash": "65543ac48d75c9517aaa4628d639605f",
@@ -515,17 +563,16 @@
             }
           },
           {
+            "songNo": "664",
             "difficulty": "ura",
             "order": 13,
-            "hash": "614a431b2a21c363177e80901f384025",
+            "hash": null,
             "title": {
-              "en": "Donko no First Date",
-              "ja": "どん子のファーストデート",
-              "ko": "동코노 퍼스트 데이트",
-              "zh": "咚子的第一次约会"
+              "ja": "どん子のファーストデート【玄人 / 普通】"
             }
           },
           {
+            "songNo": "238",
             "difficulty": "oni",
             "order": 14,
             "hash": "37a4e90ced7523fa4482f0837ced8cc7",
@@ -537,6 +584,7 @@
             }
           },
           {
+            "songNo": "266",
             "difficulty": "oni",
             "order": 15,
             "hash": "e27d9ba691297d21b05df89eb5ffba32",
@@ -548,6 +596,7 @@
             }
           },
           {
+            "songNo": "173",
             "difficulty": "oni",
             "order": 16,
             "hash": "3b7d37f8fc52f41298be8ced7533eba9",
@@ -559,6 +608,7 @@
             }
           },
           {
+            "songNo": "1148",
             "difficulty": "ura",
             "order": 17,
             "hash": "f86f6dc6ab19d21b53d6fc9c3b89af51",
@@ -569,6 +619,7 @@
             }
           },
           {
+            "songNo": "65",
             "difficulty": "oni",
             "order": 18,
             "hash": "95103b42918c9b7a5a31673add92a339",
@@ -580,6 +631,7 @@
             }
           },
           {
+            "songNo": "447",
             "difficulty": "ura",
             "order": 19,
             "hash": "3eee585de9f789b8c767bc000a791a5f",
@@ -590,6 +642,7 @@
             }
           },
           {
+            "songNo": "956",
             "difficulty": "ura",
             "order": 20,
             "hash": "d0ba27a5e2a479809094409c8f9ca62c",
@@ -601,6 +654,7 @@
             }
           },
           {
+            "songNo": "428",
             "difficulty": "oni",
             "order": 21,
             "hash": "624cfcf2bef737903b850c2d69616e55",
@@ -612,6 +666,7 @@
             }
           },
           {
+            "songNo": "1174",
             "difficulty": "oni",
             "order": 22,
             "hash": "71c088da882e4e26a164ceae8abd1cb5",
@@ -623,6 +678,7 @@
             }
           },
           {
+            "songNo": "1248",
             "difficulty": "oni",
             "order": 23,
             "hash": "22266b04a2094169222e4988a7ac47ef",
@@ -634,6 +690,7 @@
             }
           },
           {
+            "songNo": "707",
             "difficulty": "oni",
             "order": 24,
             "hash": "3b3af1f498fbe0903b5623370faae952",
@@ -643,6 +700,7 @@
             }
           },
           {
+            "songNo": "525",
             "difficulty": "oni",
             "order": 25,
             "hash": "f2ce76f26a72b415b9cea714a607dd4e",
@@ -653,6 +711,7 @@
             }
           },
           {
+            "songNo": "793",
             "difficulty": "ura",
             "order": 26,
             "hash": "abb213f49191701331479271e1345e63",
@@ -664,6 +723,7 @@
             }
           },
           {
+            "songNo": "1180",
             "difficulty": "oni",
             "order": 27,
             "hash": "17a96bda158820a5a7874aee7de16172",
@@ -675,6 +735,7 @@
             }
           },
           {
+            "songNo": "783",
             "difficulty": "oni",
             "order": 28,
             "hash": "582ec7b9fe816d18cb7fbf38ac692b90",
@@ -684,6 +745,7 @@
             }
           },
           {
+            "songNo": "248",
             "difficulty": "oni",
             "order": 29,
             "hash": "8c937cb9655d5a016a51ce0807d90520",
@@ -695,6 +757,7 @@
             }
           },
           {
+            "songNo": "178",
             "difficulty": "oni",
             "order": 30,
             "hash": "20982d2663816c37d386311dc89bf1fa",
@@ -706,6 +769,7 @@
             }
           },
           {
+            "songNo": "422",
             "difficulty": "ura",
             "order": 31,
             "hash": "8e87b717a646db2ff29d998488adaa2c",
@@ -716,6 +780,7 @@
             }
           },
           {
+            "songNo": "424",
             "difficulty": "oni",
             "order": 32,
             "hash": "bbcd56ad6d78ccf56c9963d60763786b",
@@ -726,6 +791,7 @@
             }
           },
           {
+            "songNo": "585",
             "difficulty": "oni",
             "order": 33,
             "hash": "abe80c10c53e940350ee3f9b3387b276",
@@ -737,6 +803,7 @@
             }
           },
           {
+            "songNo": "276",
             "difficulty": "ura",
             "order": 34,
             "hash": "9d3d2c686acdabe24c6c566def1dbad6",
@@ -748,6 +815,7 @@
             }
           },
           {
+            "songNo": "610",
             "difficulty": "oni",
             "order": 35,
             "hash": "cee27967121d64839fc2bdfb252c5545",
@@ -758,6 +826,7 @@
             }
           },
           {
+            "songNo": "1310",
             "difficulty": "oni",
             "order": 36,
             "hash": "8e1e69310591e0656a2c147f8e7b7cbd",
@@ -768,6 +837,7 @@
             }
           },
           {
+            "songNo": "1303",
             "difficulty": "ura",
             "order": 37,
             "hash": "da9f2b4cba332f125a0391abde4e64f9",
@@ -779,6 +849,7 @@
             }
           },
           {
+            "songNo": "70",
             "difficulty": "oni",
             "order": 38,
             "hash": "d30e3f688aec9ac6203da5e9b5cd8850",
@@ -790,6 +861,7 @@
             }
           },
           {
+            "songNo": "548",
             "difficulty": "oni",
             "order": 39,
             "hash": "0f17a032b3b533f81671555c7284d159",
@@ -801,6 +873,7 @@
             }
           },
           {
+            "songNo": "297",
             "difficulty": "oni",
             "order": 40,
             "hash": "eaa59561d9110fc566a8b5ec476799f7",
@@ -811,6 +884,7 @@
             }
           },
           {
+            "songNo": "891",
             "difficulty": "oni",
             "order": 41,
             "hash": "da2fa7700722312fcc9d0f2b918c400e",
@@ -822,6 +896,7 @@
             }
           },
           {
+            "songNo": "688",
             "difficulty": "oni",
             "order": 42,
             "hash": "2ec543e1cb5abb685c41ceb43f95855b",
@@ -833,6 +908,7 @@
             }
           },
           {
+            "songNo": "551",
             "difficulty": "ura",
             "order": 43,
             "hash": "ed6f07c0039c9b8b8adf638a46a081b1",
@@ -844,6 +920,7 @@
             }
           },
           {
+            "songNo": "918",
             "difficulty": "oni",
             "order": 44,
             "hash": "031f98327b8bc418f906f20313e94917",
@@ -855,6 +932,7 @@
             }
           },
           {
+            "songNo": "735",
             "difficulty": "oni",
             "order": 45,
             "hash": "a27bd157afcd2fa8ceca2077dd95911c",
@@ -865,6 +943,7 @@
             }
           },
           {
+            "songNo": "979",
             "difficulty": "oni",
             "order": 46,
             "hash": "2a85fd091998a64f4cfed07b1781cba8",
@@ -876,6 +955,7 @@
             }
           },
           {
+            "songNo": "1492",
             "difficulty": "ura",
             "order": 47,
             "hash": "b6c3c673c154a647ecf4820f4b56171c",
@@ -886,6 +966,7 @@
             }
           },
           {
+            "songNo": "137",
             "difficulty": "oni",
             "order": 48,
             "hash": "19a97794e898594d1ba00d385e1a5a0b",
@@ -897,17 +978,16 @@
             }
           },
           {
+            "songNo": "1259",
             "difficulty": "oni",
             "order": 49,
-            "hash": "19a97794e898594d1ba00d385e1a5a0b",
+            "hash": null,
             "title": {
-              "en": "Famires Wars",
-              "ja": "ファミレスウォーズ",
-              "ko": "Families wars",
-              "zh": "FAMIRES WARS"
+              "ja": "ファミレスウォーズ(にじさんじ)"
             }
           },
           {
+            "songNo": "230",
             "difficulty": "oni",
             "order": 50,
             "hash": "afb4a4012876afadfdb90e566bc7b240",
@@ -918,6 +998,7 @@
             }
           },
           {
+            "songNo": "1315",
             "difficulty": "oni",
             "order": 51,
             "hash": "611c0d0c962a382e453778353a5a74e3",
@@ -928,6 +1009,7 @@
             }
           },
           {
+            "songNo": "1295",
             "difficulty": "ura",
             "order": 52,
             "hash": "50e2177e0715b5c5f613edfbb5deb589",
@@ -939,6 +1021,7 @@
             }
           },
           {
+            "songNo": "1371",
             "difficulty": "oni",
             "order": 53,
             "hash": "13dd0c45ff9ac30a73fa6c4277a9400b",
@@ -958,6 +1041,7 @@
         "backgroundColor": "#000000",
         "songs": [
           {
+            "songNo": "888",
             "difficulty": "oni",
             "order": 0,
             "hash": "c60bf4dd6a4138422b5daada80e141e4",
@@ -969,6 +1053,7 @@
             }
           },
           {
+            "songNo": "552",
             "difficulty": "oni",
             "order": 1,
             "hash": "631b54dde223d13be24f0d1726b8501c",
@@ -979,6 +1064,7 @@
             }
           },
           {
+            "songNo": "1160",
             "difficulty": "oni",
             "order": 2,
             "hash": "342dc3ee869dfd236d6b95e16cd0ba61",
@@ -990,6 +1076,7 @@
             }
           },
           {
+            "songNo": "306",
             "difficulty": "oni",
             "order": 3,
             "hash": "f8c6d8b4cb37aad86355943eaf68ccbe",
@@ -1001,6 +1088,7 @@
             }
           },
           {
+            "songNo": "1323",
             "difficulty": "oni",
             "order": 4,
             "hash": "b2d2871c698f053657364786e60a418f",
@@ -1012,6 +1100,7 @@
             }
           },
           {
+            "songNo": "978",
             "difficulty": "oni",
             "order": 5,
             "hash": "62d023bd936e54e81964b5012d8836f4",
@@ -1023,6 +1112,7 @@
             }
           },
           {
+            "songNo": "1171",
             "difficulty": "oni",
             "order": 6,
             "hash": "403b1ef9d0cec7b160fabb9a0807f5a0",
@@ -1034,15 +1124,17 @@
             }
           },
           {
+            "songNo": "1528",
             "difficulty": "oni",
             "order": 7,
-            "hash": null,
+            "hash": "5ac47548ec6bdd75d1e5ed84d79244e3",
             "title": {
               "ja": "湾岸ミッドナイト マキシマムチューン 6RR PLUS メドレー Vol.2",
               "ko": "WANGAN MIDNIGHT MAXIMUM TUNE 메들리 Vol.2"
             }
           },
           {
+            "songNo": "1392",
             "difficulty": "oni",
             "order": 8,
             "hash": "291a65c0923805b06e37c99379f6e73c",
@@ -1053,6 +1145,7 @@
             }
           },
           {
+            "songNo": "1268",
             "difficulty": "oni",
             "order": 9,
             "hash": "0b00e1df0526f608e041e1ba9901d496",
@@ -1064,6 +1157,7 @@
             }
           },
           {
+            "songNo": "112",
             "difficulty": "oni",
             "order": 10,
             "hash": "f37214053724b3314a90b824e084bbee",
@@ -1074,6 +1168,7 @@
             }
           },
           {
+            "songNo": "1226",
             "difficulty": "ura",
             "order": 11,
             "hash": "9c619027c578fcdbbf2b8bf22b993aa4",
@@ -1085,6 +1180,7 @@
             }
           },
           {
+            "songNo": "257",
             "difficulty": "oni",
             "order": 12,
             "hash": "4d544106a90c4a208d12a46f37ee7916",
@@ -1096,6 +1192,7 @@
             }
           },
           {
+            "songNo": "256",
             "difficulty": "ura",
             "order": 13,
             "hash": "25499773f8cbad1130cb29a2b1bfab94",
@@ -1107,6 +1204,7 @@
             }
           },
           {
+            "songNo": "1109",
             "difficulty": "oni",
             "order": 14,
             "hash": "1042732358eafb69bc0603225582dcd3",
@@ -1118,6 +1216,7 @@
             }
           },
           {
+            "songNo": "1533",
             "difficulty": "oni",
             "order": 15,
             "hash": "f1f7097465e9bab37404f734f549c36c",
@@ -1129,6 +1228,7 @@
             }
           },
           {
+            "songNo": "150",
             "difficulty": "oni",
             "order": 16,
             "hash": "23d35d4c5ad8c6bd6c8b8d31ac97051d",
@@ -1140,6 +1240,7 @@
             }
           },
           {
+            "songNo": "398",
             "difficulty": "oni",
             "order": 17,
             "hash": "c7b67d098d685e4816cef1f51d6d3cec",
@@ -1151,6 +1252,7 @@
             }
           },
           {
+            "songNo": "626",
             "difficulty": "oni",
             "order": 18,
             "hash": "24ed8fce00a3a2b6ca7ce223cee94a17",
@@ -1162,6 +1264,7 @@
             }
           },
           {
+            "songNo": "704",
             "difficulty": "oni",
             "order": 19,
             "hash": "959ccf1fd619da0da0f65525e0235536",
@@ -1172,6 +1275,7 @@
             }
           },
           {
+            "songNo": "1524",
             "difficulty": "oni",
             "order": 20,
             "hash": "17cd24974b3273b6299e3267119e77fc",
@@ -1184,6 +1288,7 @@
             }
           },
           {
+            "songNo": "917",
             "difficulty": "oni",
             "order": 21,
             "hash": "dcccdfa38a61f83fe6bab577ebba2d84",
@@ -1194,6 +1299,7 @@
             }
           },
           {
+            "songNo": "1456",
             "difficulty": "oni",
             "order": 22,
             "hash": "3f4522f045e85123a114458032fc814e",
@@ -1202,6 +1308,7 @@
             }
           },
           {
+            "songNo": "560",
             "difficulty": "oni",
             "order": 23,
             "hash": "407ca50036f66d0a15876cff27fa0a95",
@@ -1212,6 +1319,7 @@
             }
           },
           {
+            "songNo": "221",
             "difficulty": "oni",
             "order": 24,
             "hash": "520d2a7bc53f7eb9a963203cfab03af0",
@@ -1223,6 +1331,7 @@
             }
           },
           {
+            "songNo": "944",
             "difficulty": "oni",
             "order": 25,
             "hash": "e53545d82e402e77a569d3c2ba2474e2",
@@ -1234,6 +1343,7 @@
             }
           },
           {
+            "songNo": "316",
             "difficulty": "oni",
             "order": 26,
             "hash": "b33bf54e303db79e143859963bf2ad9a",
@@ -1245,6 +1355,7 @@
             }
           },
           {
+            "songNo": "86",
             "difficulty": "oni",
             "order": 27,
             "hash": "aeaa34ac90a029037414e3f3a909e845",
@@ -1256,6 +1367,7 @@
             }
           },
           {
+            "songNo": "416",
             "difficulty": "oni",
             "order": 28,
             "hash": "8df3d19a0c6d175bce2fad410918fbda",
@@ -1266,6 +1378,7 @@
             }
           },
           {
+            "songNo": "498",
             "difficulty": "oni",
             "order": 29,
             "hash": "746a8e55a7634d9ca6b67f0b8f460b13",
@@ -1276,6 +1389,7 @@
             }
           },
           {
+            "songNo": "1021",
             "difficulty": "oni",
             "order": 30,
             "hash": "85adf1699e7c22cecc2cd4cdebfdfea0",
@@ -1286,6 +1400,7 @@
             }
           },
           {
+            "songNo": "1095",
             "difficulty": "oni",
             "order": 31,
             "hash": "2d1504703cc5a8c812ffc93c428ac6c9",
@@ -1297,6 +1412,7 @@
             }
           },
           {
+            "songNo": "389",
             "difficulty": "oni",
             "order": 32,
             "hash": "308a9baf575ba26a3c123130c56d489a",
@@ -1308,6 +1424,7 @@
             }
           },
           {
+            "songNo": "191",
             "difficulty": "oni",
             "order": 33,
             "hash": "37d0f8bb0e154fccc4dc5a1632f0f87f",
@@ -1319,17 +1436,16 @@
             }
           },
           {
+            "songNo": "1266",
             "difficulty": "oni",
             "order": 34,
-            "hash": "37d0f8bb0e154fccc4dc5a1632f0f87f",
+            "hash": null,
             "title": {
-              "en": "Boku wa Synth",
-              "ja": "ボクハシンセ",
-              "ko": "보쿠와신세",
-              "zh": "我是合成器"
+              "ja": "ボクハシンセ(にじさんじ)"
             }
           },
           {
+            "songNo": "1272",
             "difficulty": "oni",
             "order": 35,
             "hash": "69dc765d73e6952d836fd499b36aa0bb",
@@ -1341,6 +1457,7 @@
             }
           },
           {
+            "songNo": "343",
             "difficulty": "oni",
             "order": 36,
             "hash": "5502640af881908b420e42721f376ab9",
@@ -1351,6 +1468,7 @@
             }
           },
           {
+            "songNo": "224",
             "difficulty": "oni",
             "order": 37,
             "hash": "a479882ff076e12d6a679ec4b83bce80",
@@ -1360,6 +1478,7 @@
             }
           },
           {
+            "songNo": "1463",
             "difficulty": "oni",
             "order": 38,
             "hash": "ff87faef86df9c59f70b11e74271a1f0",
@@ -1370,6 +1489,7 @@
             }
           },
           {
+            "songNo": "616",
             "difficulty": "oni",
             "order": 39,
             "hash": "655153aff4a84db78f2de3d437945dc5",
@@ -1381,6 +1501,7 @@
             }
           },
           {
+            "songNo": "64",
             "difficulty": "oni",
             "order": 40,
             "hash": "51389d8af83c97bcca29c40795366003",
@@ -1392,15 +1513,17 @@
             }
           },
           {
+            "songNo": "1521",
             "difficulty": "oni",
             "order": 41,
-            "hash": null,
+            "hash": "93e9fe38a36aaf3bfd609a07b2743c7b",
             "title": {
               "ja": "湾岸ミッドナイト マキシマムチューン 6RR PLUS メドレー Vol.1",
               "ko": "WANGAN MIDNIGHT MAXIMUN TUNE 메들리 Vol.1"
             }
           },
           {
+            "songNo": "988",
             "difficulty": "oni",
             "order": 42,
             "hash": "1dab0886d1058102845eacd61afa15d1",
@@ -1412,6 +1535,7 @@
             }
           },
           {
+            "songNo": "367",
             "difficulty": "oni",
             "order": 43,
             "hash": "237f5a950349bcee16e4c7fceca34f52",
@@ -1423,6 +1547,7 @@
             }
           },
           {
+            "songNo": "507",
             "difficulty": "oni",
             "order": 44,
             "hash": "12117be1b28b82b3e065b2c23843746d",
@@ -1433,6 +1558,7 @@
             }
           },
           {
+            "songNo": "908",
             "difficulty": "oni",
             "order": 45,
             "hash": "06be9cdcc70c00dfde1dc75fa26eff59",
@@ -1440,6 +1566,362 @@
               "en": "Retro Mania Rhapsody",
               "ja": "レトロマニア狂想曲",
               "zh": "レトロマニア狂想曲"
+            }
+          },
+          {
+            "songNo": "1454",
+            "difficulty": "oni",
+            "order": 46,
+            "hash": null,
+            "title": {
+              "ja": ""
+            }
+          },
+          {
+            "songNo": "1205",
+            "difficulty": "oni",
+            "order": 47,
+            "hash": "554d266efab759bbd20a41db05e7474e",
+            "title": {
+              "en": "GO ON YA WAY (feat. Chougakusei)",
+              "ja": "GO ON YA WAY(feat. 超学生)",
+              "ko": "GO ON YA WAY(feat. Chogakusei)",
+              "zh": "GO ON YA WAY(feat. 超学生)"
+            }
+          },
+          {
+            "songNo": "66",
+            "difficulty": "oni",
+            "order": 48,
+            "hash": "df0af004fa44e4cceb771c6dbff26071",
+            "title": {
+              "en": "Hyakka Ryouran",
+              "ja": "百花繚乱",
+              "ko": "햐악카료우란",
+              "zh": "百花缭乱"
+            }
+          },
+          {
+            "songNo": "1457",
+            "difficulty": "oni",
+            "order": 49,
+            "hash": null,
+            "title": {
+              "ja": ""
+            }
+          },
+          {
+            "songNo": "1360",
+            "difficulty": "oni",
+            "order": 50,
+            "hash": "84bde3bc6678e9250c033cd3a3e1d69c",
+            "title": {
+              "en": "Aipai Dance Hall",
+              "ja": "愛包ダンスホール",
+              "zh": "爱派Dancehall"
+            }
+          },
+          {
+            "songNo": "1139",
+            "difficulty": "oni",
+            "order": 51,
+            "hash": "7d84ad1c168a447b3c79ba66302252c7",
+            "title": {
+              "en": "Darling Dance",
+              "ja": "ダーリンダンス",
+              "ko": "DARLING DANCE",
+              "zh": "DARLING DANCE"
+            }
+          },
+          {
+            "songNo": "396",
+            "difficulty": "oni",
+            "order": 52,
+            "hash": "d155670cd9bbfb8c02117a0e79e8cf40",
+            "title": {
+              "en": "super star shooter",
+              "ja": "super star shooter",
+              "zh": "super star shooter"
+            }
+          },
+          {
+            "songNo": "423",
+            "difficulty": "oni",
+            "order": 53,
+            "hash": "85dad2e1edfb621de64979e7675553cc",
+            "title": {
+              "en": "Endless Seeker",
+              "ja": "Endless Seeker",
+              "zh": "Endless Seeker"
+            }
+          },
+          {
+            "songNo": "127",
+            "difficulty": "oni",
+            "order": 54,
+            "hash": "7dbc9080814becd1bf8497e27b287f28",
+            "title": {
+              "en": "The Tower of Druaga Medley",
+              "ja": "ドルアーガの塔メドレー",
+              "ko": "THE TOWER OF DRUAGA Medley",
+              "zh": "THE TOWER OF DRUAGA Medley"
+            }
+          },
+          {
+            "songNo": "310",
+            "difficulty": "oni",
+            "order": 55,
+            "hash": "a026fc5f07e4af15f4dedce40a4595c2",
+            "title": {
+              "en": "Noushou Sakuretsu Girl",
+              "ja": "脳漿炸裂ガール",
+              "ko": "노쇼사쿠레츠 걸",
+              "zh": "脑浆炸裂GIRL"
+            }
+          },
+          {
+            "songNo": "314",
+            "difficulty": "ura",
+            "order": 56,
+            "hash": "8b0cb4b33a8829a19720ce43db60a68e",
+            "title": {
+              "en": "Odoru Ponpokorin -New Audio/Chart-",
+              "ja": "おどるポンポコリン",
+              "ko": "춤추는 폼포코린",
+              "zh": "稍息立正站好"
+            }
+          },
+          {
+            "songNo": "1131",
+            "difficulty": "ura",
+            "order": 57,
+            "hash": "7b81cab814838907551a423c94aec489",
+            "title": {
+              "en": "Lovely-X -AC16 Chart-",
+              "ja": "ラブリーX",
+              "ko": "LOVELY X",
+              "zh": "LOVELY X"
+            }
+          },
+          {
+            "songNo": "173",
+            "difficulty": "oni",
+            "order": 58,
+            "hash": "3b7d37f8fc52f41298be8ced7533eba9",
+            "title": {
+              "en": "Ouka Ranman",
+              "ja": "桜花爛漫",
+              "ko": "오우카란만",
+              "zh": "樱花烂漫"
+            }
+          },
+          {
+            "songNo": "1505",
+            "difficulty": "oni",
+            "order": 59,
+            "hash": "92e3400dccc16f5a8ea6cc706174df1a",
+            "title": {
+              "en": "Esoragoto",
+              "ja": "絵空事"
+            }
+          },
+          {
+            "songNo": "64",
+            "difficulty": "oni",
+            "order": 60,
+            "hash": "51389d8af83c97bcca29c40795366003",
+            "title": {
+              "en": "Garyoutensei",
+              "ja": "画竜点睛",
+              "ko": "GARYOU TENSEI",
+              "zh": "画龙点睛"
+            }
+          },
+          {
+            "songNo": "1388",
+            "difficulty": "oni",
+            "order": 61,
+            "hash": "9fc4523ef164d32d349926e2ba18936c",
+            "title": {
+              "en": "Zattou, Bokura no Machi",
+              "ja": "雑踏、僕らの街",
+              "ko": "Wrong World",
+              "zh": "Wrong World"
+            }
+          },
+          {
+            "songNo": "374",
+            "difficulty": "oni",
+            "order": 62,
+            "hash": "837f1308e1a0ba794e08b8e9fb992770",
+            "title": {
+              "en": "Guren no Yumiya -Original Version-",
+              "ja": "紅蓮の弓矢 -Original Version-",
+              "zh_tw": "紅蓮の弓矢"
+            }
+          },
+          {
+            "songNo": "318",
+            "difficulty": "ura",
+            "order": 63,
+            "hash": "80609d19c7e9bb32e61bd6e3acbace6d",
+            "title": {
+              "ja": "虹色・夢色・太鼓色",
+              "en": "Nijiiro Yumeiro Taikoiro",
+              "ko": "니지이로·유메이로·타이코이로",
+              "zh": "虹色·梦色·太鼓色"
+            }
+          },
+          {
+            "songNo": "1493",
+            "difficulty": "oni",
+            "order": 64,
+            "hash": "973dbb6919ac339f573fc4aec300421f",
+            "title": {
+              "en": "Tamamono",
+              "ja": "賜物",
+              "zh_tw": "賜物"
+            }
+          },
+          {
+            "songNo": "124",
+            "difficulty": "oni",
+            "order": 65,
+            "hash": "645e3d8b664584733578b07367cc529b",
+            "title": {
+              "en": "Dream Tide -Yume no Chouryuu-",
+              "ja": "Dream Tide －夢の潮流－",
+              "zh": "Dream Tide"
+            }
+          },
+          {
+            "songNo": "394",
+            "difficulty": "oni",
+            "order": 66,
+            "hash": "a460b17562f51e8e0d6ef51f3d38f1ca",
+            "title": {
+              "en": "Uchuu SAMURAI",
+              "ja": "宇宙SAMURAI",
+              "ko": "우주SAMURAI",
+              "zh": "宇宙SAMURAI"
+            }
+          },
+          {
+            "songNo": "1035",
+            "difficulty": "oni",
+            "order": 67,
+            "hash": "10919894caa6ecd5ac1a28919f70fa5e",
+            "title": {
+              "en": "Matsuyoi Night Bug",
+              "ja": "マツヨイナイトバグ",
+              "ko": "MATSUYOI nightbug",
+              "zh": "マツヨイナイトバグ"
+            }
+          },
+          {
+            "songNo": "38",
+            "difficulty": "oni",
+            "order": 68,
+            "hash": "2ae6fadb5ca9ed7e3f060858be62bb7e",
+            "title": {
+              "en": "Kaze no Fantasy",
+              "ja": "風のファンタジー",
+              "ko": "KAZE NO FANTASY",
+              "zh": "KAZE NO FANTASY"
+            }
+          },
+          {
+            "songNo": "554",
+            "difficulty": "oni",
+            "order": 69,
+            "hash": "3907069a9915449f7c1af28c871fa3ce",
+            "title": {
+              "en": "Kurofune Raikou",
+              "ja": "黒船来航",
+              "ko": "KUROFUNE RAIKOU",
+              "zh": "黑船来航"
+            }
+          },
+          {
+            "songNo": "1004",
+            "difficulty": "oni",
+            "order": 70,
+            "hash": "15cd0b8451f42128ad38d0bc61164cbe",
+            "title": {
+              "en": "Kaikai Kitan",
+              "ja": "廻廻奇譚",
+              "ko": "KAIKAIKITAN",
+              "zh": "廻廻奇譚"
+            }
+          },
+          {
+            "songNo": "1298",
+            "difficulty": "oni",
+            "order": 71,
+            "hash": "77e536db051e21bf42b04f7a5871ddfd",
+            "title": {
+              "en": "miracle shooting star",
+              "ja": "miracle shooting star",
+              "zh": "miracle shooting star"
+            }
+          },
+          {
+            "songNo": "472",
+            "difficulty": "oni",
+            "order": 72,
+            "hash": "d1f9b47c22daf6643796fa50ed184699",
+            "title": {
+              "en": "BORDERLESS",
+              "ja": "BORDERLESS",
+              "zh": "BORDERLESS"
+            }
+          },
+          {
+            "songNo": "1191",
+            "difficulty": "oni",
+            "order": 73,
+            "hash": "c57176263b3cf5ddb66c87c969f84d50",
+            "title": {
+              "en": "Shukufuku",
+              "ja": "祝福",
+              "ko": "The Blessing",
+              "zh": "祝福"
+            }
+          },
+          {
+            "songNo": "65",
+            "difficulty": "oni",
+            "order": 74,
+            "hash": "95103b42918c9b7a5a31673add92a339",
+            "title": {
+              "en": "Gekkabijin",
+              "ja": "月下美人",
+              "ko": "GEKKA BIJIN",
+              "zh": "月下美人"
+            }
+          },
+          {
+            "songNo": "83",
+            "difficulty": "oni",
+            "order": 75,
+            "hash": "8d88f88be0a5313afee5232461962123",
+            "title": {
+              "en": "Surfside Satie",
+              "ja": "サーフサイド・サティ",
+              "ko": "서프사이드 시티",
+              "zh": "Surfside Satie"
+            }
+          },
+          {
+            "songNo": "414",
+            "difficulty": "oni",
+            "order": 76,
+            "hash": "7a0b30c0849a82b5ac95a34ec0785692",
+            "title": {
+              "en": "Cirno’s Perfect Math Class",
+              "ja": "チルノのパーフェクトさんすう教室",
+              "ko": "Chiruno노파페쿠토산수쿄시츠",
+              "zh": "琪露诺的完美算术教室"
             }
           },
           {
@@ -1454,28 +1936,6 @@
           },
           {
             "difficulty": "oni",
-            "order": 47,
-            "hash": "554d266efab759bbd20a41db05e7474e",
-            "title": {
-              "en": "GO ON YA WAY (feat. Chougakusei)",
-              "ja": "GO ON YA WAY(feat. 超学生)",
-              "ko": "GO ON YA WAY(feat. Chogakusei)",
-              "zh": "GO ON YA WAY(feat. 超学生)"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 48,
-            "hash": "df0af004fa44e4cceb771c6dbff26071",
-            "title": {
-              "en": "Hyakka Ryouran",
-              "ja": "百花繚乱",
-              "ko": "햐악카료우란",
-              "zh": "百花缭乱"
-            }
-          },
-          {
-            "difficulty": "oni",
             "order": 49,
             "hash": "d3e9c759ef3def24dd88b5881bfa1368",
             "title": {
@@ -1486,288 +1946,11 @@
           },
           {
             "difficulty": "oni",
-            "order": 50,
-            "hash": "84bde3bc6678e9250c033cd3a3e1d69c",
-            "title": {
-              "en": "Aipai Dance Hall",
-              "ja": "愛包ダンスホール",
-              "zh": "爱派Dancehall"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 51,
-            "hash": "7d84ad1c168a447b3c79ba66302252c7",
-            "title": {
-              "en": "Darling Dance",
-              "ja": "ダーリンダンス",
-              "ko": "DARLING DANCE",
-              "zh": "DARLING DANCE"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 52,
-            "hash": "d155670cd9bbfb8c02117a0e79e8cf40",
-            "title": {
-              "en": "super star shooter",
-              "ja": "super star shooter",
-              "zh": "super star shooter"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 53,
-            "hash": "85dad2e1edfb621de64979e7675553cc",
-            "title": {
-              "en": "Endless Seeker",
-              "ja": "Endless Seeker",
-              "zh": "Endless Seeker"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 54,
-            "hash": "7dbc9080814becd1bf8497e27b287f28",
-            "title": {
-              "en": "The Tower of Druaga Medley",
-              "ja": "ドルアーガの塔メドレー",
-              "ko": "THE TOWER OF DRUAGA Medley",
-              "zh": "THE TOWER OF DRUAGA Medley"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 55,
-            "hash": "a026fc5f07e4af15f4dedce40a4595c2",
-            "title": {
-              "en": "Noushou Sakuretsu Girl",
-              "ja": "脳漿炸裂ガール",
-              "ko": "노쇼사쿠레츠 걸",
-              "zh": "脑浆炸裂GIRL"
-            }
-          },
-          {
-            "difficulty": "ura",
-            "order": 56,
-            "hash": "8b0cb4b33a8829a19720ce43db60a68e",
-            "title": {
-              "en": "Odoru Ponpokorin -New Audio/Chart-",
-              "ja": "おどるポンポコリン",
-              "ko": "춤추는 폼포코린",
-              "zh": "稍息立正站好"
-            }
-          },
-          {
-            "difficulty": "ura",
-            "order": 57,
-            "hash": "7b81cab814838907551a423c94aec489",
-            "title": {
-              "en": "Lovely-X -AC16 Chart-",
-              "ja": "ラブリーX",
-              "ko": "LOVELY X",
-              "zh": "LOVELY X"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 58,
-            "hash": "3b7d37f8fc52f41298be8ced7533eba9",
-            "title": {
-              "en": "Ouka Ranman",
-              "ja": "桜花爛漫",
-              "ko": "오우카란만",
-              "zh": "樱花烂漫"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 59,
-            "hash": "92e3400dccc16f5a8ea6cc706174df1a",
-            "title": {
-              "en": "Esoragoto",
-              "ja": "絵空事"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 60,
-            "hash": "51389d8af83c97bcca29c40795366003",
-            "title": {
-              "en": "Garyoutensei",
-              "ja": "画竜点睛",
-              "ko": "GARYOU TENSEI",
-              "zh": "画龙点睛"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 61,
-            "hash": "9fc4523ef164d32d349926e2ba18936c",
-            "title": {
-              "en": "Zattou, Bokura no Machi",
-              "ja": "雑踏、僕らの街",
-              "ko": "Wrong World",
-              "zh": "Wrong World"
-            }
-          },
-          {
-            "difficulty": "oni",
             "order": 62,
             "hash": "cf3631ad92641e33ea756c8751f1d564",
             "title": {
               "en": "Guren no Yumiya -Cover Version-",
               "ja": "紅蓮の弓矢 -Cover Version-"
-            }
-          },
-          {
-            "difficulty": "ura",
-            "order": 63,
-            "hash": "80609d19c7e9bb32e61bd6e3acbace6d",
-            "title": {
-              "ja": "虹色・夢色・太鼓色",
-              "en": "Nijiiro Yumeiro Taikoiro",
-              "ko": "니지이로·유메이로·타이코이로",
-              "zh": "虹色·梦色·太鼓色"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 64,
-            "hash": "973dbb6919ac339f573fc4aec300421f",
-            "title": {
-              "en": "Tamamono",
-              "ja": "賜物",
-              "zh_tw": "賜物"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 65,
-            "hash": "645e3d8b664584733578b07367cc529b",
-            "title": {
-              "en": "Dream Tide -Yume no Chouryuu-",
-              "ja": "Dream Tide －夢の潮流－",
-              "zh": "Dream Tide"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 66,
-            "hash": "a460b17562f51e8e0d6ef51f3d38f1ca",
-            "title": {
-              "en": "Uchuu SAMURAI",
-              "ja": "宇宙SAMURAI",
-              "ko": "우주SAMURAI",
-              "zh": "宇宙SAMURAI"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 67,
-            "hash": "10919894caa6ecd5ac1a28919f70fa5e",
-            "title": {
-              "en": "Matsuyoi Night Bug",
-              "ja": "マツヨイナイトバグ",
-              "ko": "MATSUYOI nightbug",
-              "zh": "マツヨイナイトバグ"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 68,
-            "hash": "2ae6fadb5ca9ed7e3f060858be62bb7e",
-            "title": {
-              "en": "Kaze no Fantasy",
-              "ja": "風のファンタジー",
-              "ko": "KAZE NO FANTASY",
-              "zh": "KAZE NO FANTASY"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 69,
-            "hash": "3907069a9915449f7c1af28c871fa3ce",
-            "title": {
-              "en": "Kurofune Raikou",
-              "ja": "黒船来航",
-              "ko": "KUROFUNE RAIKOU",
-              "zh": "黑船来航"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 70,
-            "hash": "15cd0b8451f42128ad38d0bc61164cbe",
-            "title": {
-              "en": "Kaikai Kitan",
-              "ja": "廻廻奇譚",
-              "ko": "KAIKAIKITAN",
-              "zh": "廻廻奇譚"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 71,
-            "hash": "77e536db051e21bf42b04f7a5871ddfd",
-            "title": {
-              "en": "miracle shooting star",
-              "ja": "miracle shooting star",
-              "zh": "miracle shooting star"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 72,
-            "hash": "d1f9b47c22daf6643796fa50ed184699",
-            "title": {
-              "en": "BORDERLESS",
-              "ja": "BORDERLESS",
-              "zh": "BORDERLESS"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 73,
-            "hash": "c57176263b3cf5ddb66c87c969f84d50",
-            "title": {
-              "en": "Shukufuku",
-              "ja": "祝福",
-              "ko": "The Blessing",
-              "zh": "祝福"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 74,
-            "hash": "95103b42918c9b7a5a31673add92a339",
-            "title": {
-              "en": "Gekkabijin",
-              "ja": "月下美人",
-              "ko": "GEKKA BIJIN",
-              "zh": "月下美人"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 75,
-            "hash": "8d88f88be0a5313afee5232461962123",
-            "title": {
-              "en": "Surfside Satie",
-              "ja": "サーフサイド・サティ",
-              "ko": "서프사이드 시티",
-              "zh": "Surfside Satie"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 76,
-            "hash": "7a0b30c0849a82b5ac95a34ec0785692",
-            "title": {
-              "en": "Cirno’s Perfect Math Class",
-              "ja": "チルノのパーフェクトさんすう教室",
-              "ko": "Chiruno노파페쿠토산수쿄시츠",
-              "zh": "琪露诺的完美算术教室"
             }
           }
         ]
@@ -1779,6 +1962,7 @@
         "backgroundColor": "#000000",
         "songs": [
           {
+            "songNo": "163",
             "difficulty": "oni",
             "order": 0,
             "hash": "0c29cd624e1f1ce187fc4e128c11a455",
@@ -1789,6 +1973,7 @@
             }
           },
           {
+            "songNo": "808",
             "difficulty": "oni",
             "order": 1,
             "hash": "3d9132ee727637809bc2d7f003f42e34",
@@ -1799,6 +1984,7 @@
             }
           },
           {
+            "songNo": "285",
             "difficulty": "ura",
             "order": 2,
             "hash": "2dac284fc7c73560143689a70060c4cb",
@@ -1810,6 +1996,7 @@
             }
           },
           {
+            "songNo": "554",
             "difficulty": "oni",
             "order": 3,
             "hash": "3907069a9915449f7c1af28c871fa3ce",
@@ -1821,6 +2008,7 @@
             }
           },
           {
+            "songNo": "504",
             "difficulty": "oni",
             "order": 4,
             "hash": "7ab4c8b2fa82b9aaadfdd3753f520c8c",
@@ -1831,6 +2019,7 @@
             }
           },
           {
+            "songNo": "539",
             "difficulty": "oni",
             "order": 5,
             "hash": "f892c094046ec84747c741cca5c3e2f7",
@@ -1841,6 +2030,7 @@
             }
           },
           {
+            "songNo": "66",
             "difficulty": "oni",
             "order": 6,
             "hash": "df0af004fa44e4cceb771c6dbff26071",
@@ -1852,6 +2042,7 @@
             }
           },
           {
+            "songNo": "64",
             "difficulty": "oni",
             "order": 7,
             "hash": "51389d8af83c97bcca29c40795366003",
@@ -1863,6 +2054,7 @@
             }
           },
           {
+            "songNo": "559",
             "difficulty": "oni",
             "order": 8,
             "hash": "b5460223de3cfe5d6affcc5c65c5ba8e",
@@ -1874,6 +2066,7 @@
             }
           },
           {
+            "songNo": "347",
             "difficulty": "oni",
             "order": 9,
             "hash": "e71fcf932018a17963cb90dcde2ea372",
@@ -1885,6 +2078,7 @@
             }
           },
           {
+            "songNo": "875",
             "difficulty": "oni",
             "order": 10,
             "hash": "2cdee977c5f732c51d3cf55fe2ba0e1d",
@@ -1895,6 +2089,7 @@
             }
           },
           {
+            "songNo": "926",
             "difficulty": "ura",
             "order": 11,
             "hash": "6cf3fbd4d5d8b24e754da1963f03f8ec",
@@ -1906,6 +2101,7 @@
             }
           },
           {
+            "songNo": "1192",
             "difficulty": "oni",
             "order": 12,
             "hash": "6a7e1a3a2c6fc7a6b9013e2f25c613e9",
@@ -1917,6 +2113,7 @@
             }
           },
           {
+            "songNo": "1182",
             "difficulty": "oni",
             "order": 13,
             "hash": "3652e8e2411fafcdb0dc29d1a254e8bb",
@@ -1928,6 +2125,7 @@
             }
           },
           {
+            "songNo": "496",
             "difficulty": "oni",
             "order": 14,
             "hash": "83ae2880dbe1a5b062c6fc8565094ea9",
@@ -1939,6 +2137,7 @@
             }
           },
           {
+            "songNo": "47",
             "difficulty": "oni",
             "order": 15,
             "hash": "6dd2b90ecc79f08a0490d9946918cf1f",
@@ -1950,6 +2149,7 @@
             }
           },
           {
+            "songNo": "166",
             "difficulty": "oni",
             "order": 16,
             "hash": "7269879fa5213c7cf29d52b35ff8afc3",
@@ -1961,6 +2161,7 @@
             }
           },
           {
+            "songNo": "340",
             "difficulty": "oni",
             "order": 17,
             "hash": "4cf09634d7f9e643a48cdf0ba502294f",
@@ -1970,6 +2171,7 @@
             }
           },
           {
+            "songNo": "823",
             "difficulty": "oni",
             "order": 18,
             "hash": "084e26c9a0b4641dd849e31a7c67b02a",
@@ -1980,6 +2182,7 @@
             }
           },
           {
+            "songNo": "488",
             "difficulty": "oni",
             "order": 19,
             "hash": "4f7feda9338c1aaf5b0cff8deb03ff40",
@@ -1991,6 +2194,7 @@
             }
           },
           {
+            "songNo": "675",
             "difficulty": "oni",
             "order": 20,
             "hash": "c17857aadd599167e88a75635159c86d",
@@ -2001,6 +2205,7 @@
             }
           },
           {
+            "songNo": "433",
             "difficulty": "oni",
             "order": 21,
             "hash": "58910148c5b32b3216ca9b21df9a3da3",
@@ -2012,6 +2217,7 @@
             }
           },
           {
+            "songNo": "1265",
             "difficulty": "oni",
             "order": 22,
             "hash": "0990f0556d092d9c82ec3ccceb950c6d",
@@ -2023,17 +2229,19 @@
             }
           },
           {
+            "songNo": "153",
             "difficulty": "oni",
             "order": 23,
-            "hash": "58910148c5b32b3216ca9b21df9a3da3",
+            "hash": "0990f0556d092d9c82ec3ccceb950c6d",
             "title": {
-              "en": "Angel Dream -iDOLM@STER Version-",
+              "en": "Angel Dream",
               "ja": "エンジェル ドリーム",
-              "ko": "エンジェル ドリーム",
-              "zh": "エンジェル ドリーム"
+              "ko": "Angel Dream",
+              "zh": "Angel Dream"
             }
           },
           {
+            "songNo": "705",
             "difficulty": "oni",
             "order": 24,
             "hash": "7e184bc311af3651ccf09f94e4ad4fa9",
@@ -2045,6 +2253,7 @@
             }
           },
           {
+            "songNo": "247",
             "difficulty": "oni",
             "order": 25,
             "hash": "fca6d9b7e2367cc9a903573041ff43e1",
@@ -2055,6 +2264,7 @@
             }
           },
           {
+            "songNo": "90",
             "difficulty": "oni",
             "order": 26,
             "hash": "080af6a5a5b5f32c12fec51624eda5ce",
@@ -2066,6 +2276,7 @@
             }
           },
           {
+            "songNo": "753",
             "difficulty": "oni",
             "order": 27,
             "hash": "9e52caa15f93c88d23b22f26c4cae90a",
@@ -2077,6 +2288,7 @@
             }
           },
           {
+            "songNo": "540",
             "difficulty": "oni",
             "order": 28,
             "hash": "3b7fc5a4ac105b81bfcfd89b4ff4ede6",
@@ -2087,6 +2299,7 @@
             }
           },
           {
+            "songNo": "458",
             "difficulty": "oni",
             "order": 29,
             "hash": "1ea514f6c32bc773a44f983fee0af6a3",
@@ -2098,6 +2311,7 @@
             }
           },
           {
+            "songNo": "113",
             "difficulty": "oni",
             "order": 30,
             "hash": "236cf1fd43feaa62ace275929bad26d0",
@@ -2108,6 +2322,7 @@
             }
           },
           {
+            "songNo": "52",
             "difficulty": "oni",
             "order": 31,
             "hash": "ed84381d6b01a4b4d314fabd95349ce5",
@@ -2119,6 +2334,7 @@
             }
           },
           {
+            "songNo": "22",
             "difficulty": "oni",
             "order": 32,
             "hash": "81c011900733e968dee764dc41d1493d",
@@ -2130,6 +2346,7 @@
             }
           },
           {
+            "songNo": "1164",
             "difficulty": "oni",
             "order": 33,
             "hash": "3777f1518ec5aae10be8aa1470f7667b",
@@ -2141,6 +2358,7 @@
             }
           },
           {
+            "songNo": "317",
             "difficulty": "ura",
             "order": 34,
             "hash": "0444e7711b8bbb8ffa08eb06874cca15",
@@ -2151,6 +2369,7 @@
             }
           },
           {
+            "songNo": "279",
             "difficulty": "oni",
             "order": 35,
             "hash": "01c26400745d2346c7656a05f66711a8",
@@ -2162,6 +2381,7 @@
             }
           },
           {
+            "songNo": "9",
             "difficulty": "ura",
             "order": 36,
             "hash": "16316bb8e4c72a39c38f3f8ad54bb5ae",
@@ -2173,6 +2393,7 @@
             }
           },
           {
+            "songNo": "617",
             "difficulty": "oni",
             "order": 37,
             "hash": "98dd9ab5480123988a212405e98cacea",
@@ -2184,6 +2405,7 @@
             }
           },
           {
+            "songNo": "882",
             "difficulty": "ura",
             "order": 38,
             "hash": "b70e24d08249441ac2b4cb162f4aa112",
@@ -2195,6 +2417,7 @@
             }
           },
           {
+            "songNo": "1390",
             "difficulty": "oni",
             "order": 39,
             "hash": "7e0001bff8577210e9153d7d07217c8b",
@@ -2206,6 +2429,7 @@
             }
           },
           {
+            "songNo": "938",
             "difficulty": "oni",
             "order": 40,
             "hash": "8697e013b4c75162d7e42e675ebd5c1c",
@@ -2217,6 +2441,7 @@
             }
           },
           {
+            "songNo": "212",
             "difficulty": "oni",
             "order": 41,
             "hash": "708c3b8048d24ea982e563ac33ad8791",
@@ -2228,6 +2453,7 @@
             }
           },
           {
+            "songNo": "39",
             "difficulty": "oni",
             "order": 42,
             "hash": "860683518b9916212965108b3bdc7524",
@@ -2239,6 +2465,7 @@
             }
           },
           {
+            "songNo": "1140",
             "difficulty": "oni",
             "order": 43,
             "hash": "f948774acc59ae5a41e748661c49f491",
@@ -2250,6 +2477,7 @@
             }
           },
           {
+            "songNo": "87",
             "difficulty": "oni",
             "order": 44,
             "hash": "15baf823ca2e78a7cd8866f3dfd3f63c",
@@ -2261,6 +2489,7 @@
             }
           },
           {
+            "songNo": "998",
             "difficulty": "oni",
             "order": 45,
             "hash": "3c04fe2be1bf23b55c63d52a066ba2ff",
@@ -2271,6 +2500,7 @@
             }
           },
           {
+            "songNo": "587",
             "difficulty": "oni",
             "order": 46,
             "hash": "f6d2bb05e8a5392bed6d77e31224a520",
@@ -2281,6 +2511,7 @@
             }
           },
           {
+            "songNo": "302",
             "difficulty": "oni",
             "order": 47,
             "hash": "548a104005e8b81f839a3408445c22cd",
@@ -2291,6 +2522,7 @@
             }
           },
           {
+            "songNo": "1081",
             "difficulty": "oni",
             "order": 48,
             "hash": "2824a1553af1d0148103bc6a2f0eac65",
@@ -2302,6 +2534,7 @@
             }
           },
           {
+            "songNo": "1362",
             "difficulty": "oni",
             "order": 49,
             "hash": "1fad5e03a4a71576189efd7c51fa8b46",
@@ -2313,6 +2546,7 @@
             }
           },
           {
+            "songNo": "156",
             "difficulty": "oni",
             "order": 50,
             "hash": "430bb85d7ce7ef04422ccedfbff2b5db",
@@ -2323,6 +2557,7 @@
             }
           },
           {
+            "songNo": "1014",
             "difficulty": "oni",
             "order": 51,
             "hash": "e1c69b62627dd620ca3f19b41ed6023c",
@@ -2333,6 +2568,7 @@
             }
           },
           {
+            "songNo": "609",
             "difficulty": "oni",
             "order": 52,
             "hash": "61e3c8d4fc304162cd75b21ea3250b00",
@@ -2344,6 +2580,7 @@
             }
           },
           {
+            "songNo": "617",
             "difficulty": "oni",
             "order": 53,
             "hash": "98dd9ab5480123988a212405e98cacea",
@@ -2355,6 +2592,7 @@
             }
           },
           {
+            "songNo": "182",
             "difficulty": "oni",
             "order": 54,
             "hash": "c12bc22303f8982f0f188ea7ed97562b",
@@ -2366,6 +2604,7 @@
             }
           },
           {
+            "songNo": "135",
             "difficulty": "ura",
             "order": 55,
             "hash": "7b799af9599a91a753b281bd86f177c4",
@@ -2377,6 +2616,7 @@
             }
           },
           {
+            "songNo": "824",
             "difficulty": "ura",
             "order": 56,
             "hash": "3fda3057866077db52d9e3149eb53de4",
@@ -2388,6 +2628,7 @@
             }
           },
           {
+            "songNo": "298",
             "difficulty": "oni",
             "order": 57,
             "hash": "3f8e452126a74c053add8c439ce4251d",
@@ -2399,6 +2640,7 @@
             }
           },
           {
+            "songNo": "473",
             "difficulty": "oni",
             "order": 58,
             "hash": "dd396d0ba02836ef090489047f5031d1",
@@ -2410,6 +2652,7 @@
             }
           },
           {
+            "songNo": "15",
             "difficulty": "oni",
             "order": 59,
             "hash": "7534a80ded83e0c733a3c7d7c729d705",
@@ -2421,6 +2664,7 @@
             }
           },
           {
+            "songNo": "196",
             "difficulty": "oni",
             "order": 60,
             "hash": "a9c51735eaca49e11ad06b0b2e4c56af",
@@ -2432,6 +2676,7 @@
             }
           },
           {
+            "songNo": "1321",
             "difficulty": "oni",
             "order": 61,
             "hash": "a8efb9a74680bb33f2ad50a29b55182f",
@@ -2440,6 +2685,183 @@
               "ja": "響け！太鼓の達人",
               "ko": "히비케!태고의 달인",
               "zh": "响彻云霄！太鼓之达人"
+            }
+          },
+          {
+            "songNo": "426",
+            "difficulty": "oni",
+            "order": 62,
+            "hash": null,
+            "title": {
+              "ja": "テイルズ オブ ジ アビス"
+            }
+          },
+          {
+            "songNo": "357",
+            "difficulty": "oni",
+            "order": 63,
+            "hash": "7c9b494fc4929d2112b52fb2c9bc82e8",
+            "title": {
+              "en": "Ridge Racer",
+              "ja": "Ridge Racer",
+              "zh": "Ridge Racer"
+            }
+          },
+          {
+            "songNo": "625",
+            "difficulty": "oni",
+            "order": 64,
+            "hash": "14f5451d0cd2472caabd48ff06372a83",
+            "title": {
+              "en": "Lightning Dance",
+              "ja": "Lightning Dance",
+              "zh": "Lightning Dance"
+            }
+          },
+          {
+            "songNo": "1403",
+            "difficulty": "oni",
+            "order": 65,
+            "hash": "4506b87a5bc6e6b6e658033b0fddd344",
+            "title": {
+              "en": "UNBIAS",
+              "ja": "UNBIAS"
+            }
+          },
+          {
+            "songNo": "160",
+            "difficulty": "oni",
+            "order": 66,
+            "hash": "0c16daf4bcfaeb80d1a38d722360cc4c",
+            "title": {
+              "en": "No Way Back",
+              "ja": "No Way Back",
+              "zh": "No Way Back"
+            }
+          },
+          {
+            "songNo": "717",
+            "difficulty": "oni",
+            "order": 67,
+            "hash": "e07aa13030ae920a42dac6c331be014c",
+            "title": {
+              "en": "SAMURAI ROCKET",
+              "ja": "SAMURAI ROCKET"
+            }
+          },
+          {
+            "songNo": "1516",
+            "difficulty": "oni",
+            "order": 68,
+            "hash": "459715ddc7d130848210ae5fed88b6c7",
+            "title": {
+              "en": "Honmayade☆Nandeyanen☆Shirankedo",
+              "ja": "ほんまやで☆なんでやねん☆しらんけど"
+            }
+          },
+          {
+            "songNo": "1011",
+            "difficulty": "oni",
+            "order": 69,
+            "hash": "c54ec05835d84c5799a21644721b2371",
+            "title": {
+              "en": "Bokura no Mae ni Michi wa Aru",
+              "ja": "ボクらのまえに道はある",
+              "ko": "보쿠라노 마에니 미치와 아루",
+              "zh": "BOKURA NO MAE NI MICHI WA ARU"
+            }
+          },
+          {
+            "songNo": "1402",
+            "difficulty": "oni",
+            "order": 70,
+            "hash": "734245e8f31ad7be762f10c19a52be5d",
+            "title": {
+              "en": "Idol Warrior (feat. Hatsune Miku)",
+              "ja": "アイドル戦士(feat. 初音ミク)",
+              "zh": "Idol战士(feat. 初音未来)"
+            }
+          },
+          {
+            "songNo": "821",
+            "difficulty": "oni",
+            "order": 71,
+            "hash": "8e6a8f57de4466d4ad670bcffde22d30",
+            "title": {
+              "en": "Wa Arudo Herite Iji - Jo",
+              "ja": "和有るど経りて維持・序",
+              "ko": "와 아루도 헤리테 이지·죠",
+              "zh": "WA ARUDO HERITE IJI - JO"
+            }
+          },
+          {
+            "songNo": "321",
+            "difficulty": "oni",
+            "order": 72,
+            "hash": "1eb59cccc821ce4df3d74e9de49e78ea",
+            "title": {
+              "en": "Knuckle Heads ～Ouburoukou～",
+              "ja": "ナックルヘッズ 鷹舞狼吼",
+              "ko": "KNUCKLE HEADS",
+              "zh": "OUBU ROUKOU"
+            }
+          },
+          {
+            "songNo": "71",
+            "difficulty": "oni",
+            "order": 73,
+            "hash": "37afaa90632c3300de0f174a7e4a1d7e",
+            "title": {
+              "en": "Carnation",
+              "ja": "和蘭撫子",
+              "ko": "오란다 나데시코",
+              "zh": "和兰抚子"
+            }
+          },
+          {
+            "songNo": "403",
+            "difficulty": "oni",
+            "order": 74,
+            "hash": "bcb5897888ebd60881f8f630fec0fa8a",
+            "title": {
+              "en": "Rumble Ranbu",
+              "ja": "らんぶる乱舞",
+              "ko": "RUMBLE RANBU",
+              "zh": "RUMBLE乱舞"
+            }
+          },
+          {
+            "songNo": "1313",
+            "difficulty": "oni",
+            "order": 75,
+            "hash": "5a6a149fde6f960bbc54655b3df55aca",
+            "title": {
+              "en": "Bling-Bang-Bang-Born",
+              "ja": "Bling-Bang-Bang-Born",
+              "zh": "Bling-Bang-Bang-Born"
+            }
+          },
+          {
+            "songNo": "1312",
+            "difficulty": "ura",
+            "order": 76,
+            "hash": "1bc1589f9e442e49076c97340cc889fe",
+            "title": {
+              "en": "Tagatame",
+              "ja": "誰我為",
+              "zh": "tagatame"
+            }
+          },
+          {
+            "songNo": "1309",
+            "difficulty": "oni",
+            "order": 77,
+            "hash": "1e679a171f1e1704370d59ba6e7b9c76",
+            "title": {
+              "en": "Koko Doko? Tabun Dokka-tou!",
+              "ja": "ココドコ？多分ドッカ島！",
+              "ko": "KOKODOKO? 아마도 DOKKA섬!",
+              "zh": "KOKODOKO? 或许是DOKKA岛呢!"
             }
           },
           {
@@ -2452,159 +2874,6 @@
               "ko": "The arrow was shot",
               "zh": "The arrow was shot"
             }
-          },
-          {
-            "difficulty": "oni",
-            "order": 63,
-            "hash": "7c9b494fc4929d2112b52fb2c9bc82e8",
-            "title": {
-              "en": "Ridge Racer",
-              "ja": "Ridge Racer",
-              "zh": "Ridge Racer"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 64,
-            "hash": "14f5451d0cd2472caabd48ff06372a83",
-            "title": {
-              "en": "Lightning Dance",
-              "ja": "Lightning Dance",
-              "zh": "Lightning Dance"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 65,
-            "hash": "4506b87a5bc6e6b6e658033b0fddd344",
-            "title": {
-              "en": "UNBIAS",
-              "ja": "UNBIAS"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 66,
-            "hash": "0c16daf4bcfaeb80d1a38d722360cc4c",
-            "title": {
-              "en": "No Way Back",
-              "ja": "No Way Back",
-              "zh": "No Way Back"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 67,
-            "hash": "e07aa13030ae920a42dac6c331be014c",
-            "title": {
-              "en": "SAMURAI ROCKET",
-              "ja": "SAMURAI ROCKET"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 68,
-            "hash": "459715ddc7d130848210ae5fed88b6c7",
-            "title": {
-              "en": "Honmayade☆Nandeyanen☆Shirankedo",
-              "ja": "ほんまやで☆なんでやねん☆しらんけど"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 69,
-            "hash": "c54ec05835d84c5799a21644721b2371",
-            "title": {
-              "en": "Bokura no Mae ni Michi wa Aru",
-              "ja": "ボクらのまえに道はある",
-              "ko": "보쿠라노 마에니 미치와 아루",
-              "zh": "BOKURA NO MAE NI MICHI WA ARU"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 70,
-            "hash": "734245e8f31ad7be762f10c19a52be5d",
-            "title": {
-              "en": "Idol Warrior (feat. Hatsune Miku)",
-              "ja": "アイドル戦士(feat. 初音ミク)",
-              "zh": "Idol战士(feat. 初音未来)"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 71,
-            "hash": "8e6a8f57de4466d4ad670bcffde22d30",
-            "title": {
-              "en": "Wa Arudo Herite Iji - Jo",
-              "ja": "和有るど経りて維持・序",
-              "ko": "와 아루도 헤리테 이지·죠",
-              "zh": "WA ARUDO HERITE IJI - JO"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 72,
-            "hash": "1eb59cccc821ce4df3d74e9de49e78ea",
-            "title": {
-              "en": "Knuckle Heads ～Ouburoukou～",
-              "ja": "ナックルヘッズ 鷹舞狼吼",
-              "ko": "KNUCKLE HEADS",
-              "zh": "OUBU ROUKOU"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 73,
-            "hash": "37afaa90632c3300de0f174a7e4a1d7e",
-            "title": {
-              "en": "Carnation",
-              "ja": "和蘭撫子",
-              "ko": "오란다 나데시코",
-              "zh": "和兰抚子"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 74,
-            "hash": "bcb5897888ebd60881f8f630fec0fa8a",
-            "title": {
-              "en": "Rumble Ranbu",
-              "ja": "らんぶる乱舞",
-              "ko": "RUMBLE RANBU",
-              "zh": "RUMBLE乱舞"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 75,
-            "hash": "5a6a149fde6f960bbc54655b3df55aca",
-            "title": {
-              "en": "Bling-Bang-Bang-Born",
-              "ja": "Bling-Bang-Bang-Born",
-              "zh": "Bling-Bang-Bang-Born"
-            }
-          },
-          {
-            "difficulty": "ura",
-            "order": 76,
-            "hash": "1bc1589f9e442e49076c97340cc889fe",
-            "title": {
-              "en": "Tagatame",
-              "ja": "誰我為",
-              "zh": "tagatame"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 77,
-            "hash": "1e679a171f1e1704370d59ba6e7b9c76",
-            "title": {
-              "en": "Koko Doko? Tabun Dokka-tou!",
-              "ja": "ココドコ？多分ドッカ島！",
-              "ko": "KOKODOKO? 아마도 DOKKA섬!",
-              "zh": "KOKODOKO? 或许是DOKKA岛呢!"
-            }
           }
         ]
       },
@@ -2615,6 +2884,7 @@
         "backgroundColor": "#000000",
         "songs": [
           {
+            "songNo": "304",
             "difficulty": "oni",
             "order": 0,
             "hash": "88c1e05640ec0e6332fb8efd36c41146",
@@ -2625,6 +2895,7 @@
             }
           },
           {
+            "songNo": "624",
             "difficulty": "oni",
             "order": 1,
             "hash": "1f09b8fc9c777a72da5924bc34f1e433",
@@ -2635,6 +2906,7 @@
             }
           },
           {
+            "songNo": "1321",
             "difficulty": "oni",
             "order": 2,
             "hash": "a8efb9a74680bb33f2ad50a29b55182f",
@@ -2646,6 +2918,7 @@
             }
           },
           {
+            "songNo": "37",
             "difficulty": "oni",
             "order": 3,
             "hash": "df6dc68c518c341e67c21ed93f5811de",
@@ -2656,6 +2929,7 @@
             }
           },
           {
+            "songNo": "457",
             "difficulty": "oni",
             "order": 4,
             "hash": "c002a5dd22c186a9dd4d7f03e0146831",
@@ -2665,6 +2939,7 @@
             }
           },
           {
+            "songNo": "459",
             "difficulty": "oni",
             "order": 5,
             "hash": "94be30cf419b310df561367185a547ca",
@@ -2676,6 +2951,7 @@
             }
           },
           {
+            "songNo": "93",
             "difficulty": "oni",
             "order": 6,
             "hash": "da54175d2ac7fea8fc16eb4c0c58cb53",
@@ -2687,6 +2963,7 @@
             }
           },
           {
+            "songNo": "62",
             "difficulty": "oni",
             "order": 7,
             "hash": "ce4d0ef0ee3d96f6f5680eaa4c4e8b20",
@@ -2698,6 +2975,7 @@
             }
           },
           {
+            "songNo": "1499",
             "difficulty": "oni",
             "order": 8,
             "hash": "b263745987557ce511447dc7cc4ff8c5",
@@ -2709,6 +2987,7 @@
             }
           },
           {
+            "songNo": "1036",
             "difficulty": "oni",
             "order": 9,
             "hash": "586f4babef13d8922a6089ff72eb0440",
@@ -2720,6 +2999,7 @@
             }
           },
           {
+            "songNo": "1079",
             "difficulty": "oni",
             "order": 10,
             "hash": "e89cb67a01862a10ad630a2a1edc6c4c",
@@ -2731,6 +3011,7 @@
             }
           },
           {
+            "songNo": "362",
             "difficulty": "oni",
             "order": 11,
             "hash": "8d6f1fe5269987a68ac7f9730761788c",
@@ -2741,6 +3022,7 @@
             }
           },
           {
+            "songNo": "506",
             "difficulty": "oni",
             "order": 12,
             "hash": "d6d501622c88f9b33c273187c75c07c1",
@@ -2751,6 +3033,7 @@
             }
           },
           {
+            "songNo": "1426",
             "difficulty": "oni",
             "order": 13,
             "hash": "af6e832d1373a4a0083b569991be210e",
@@ -2761,6 +3044,7 @@
             }
           },
           {
+            "songNo": "350",
             "difficulty": "oni",
             "order": 14,
             "hash": "ba5093623e0e6784b057996e12c4f105",
@@ -2771,6 +3055,7 @@
             }
           },
           {
+            "songNo": "1377",
             "difficulty": "oni",
             "order": 15,
             "hash": "22fcbab088575460a0b490ad24042465",
@@ -2781,6 +3066,7 @@
             }
           },
           {
+            "songNo": "219",
             "difficulty": "oni",
             "order": 16,
             "hash": "ad28d532f74dc14c85fd80cecb4e081a",
@@ -2792,6 +3078,7 @@
             }
           },
           {
+            "songNo": "100",
             "difficulty": "oni",
             "order": 17,
             "hash": "cf3584afdbd4c962e77598bd061c7b0f",
@@ -2803,6 +3090,7 @@
             }
           },
           {
+            "songNo": "34",
             "difficulty": "oni",
             "order": 18,
             "hash": "5c8f7ffa03fecb285ad58446f8c1b3c7",
@@ -2813,6 +3101,7 @@
             }
           },
           {
+            "songNo": "237",
             "difficulty": "oni",
             "order": 19,
             "hash": "b7c2682dadbdcbcb1d8fa721f238432c",
@@ -2824,6 +3113,7 @@
             }
           },
           {
+            "songNo": "481",
             "difficulty": "oni",
             "order": 20,
             "hash": "26a71eb77b895ab57c643f08663bf04b",
@@ -2834,6 +3124,7 @@
             }
           },
           {
+            "songNo": "969",
             "difficulty": "oni",
             "order": 21,
             "hash": "2f7db109679bde6a5c72b9aeaec5fd69",
@@ -2845,6 +3136,7 @@
             }
           },
           {
+            "songNo": "1225",
             "difficulty": "oni",
             "order": 22,
             "hash": "d302cd3ac592c0c60c9892e4c1c32714",
@@ -2856,6 +3148,7 @@
             }
           },
           {
+            "songNo": "1214",
             "difficulty": "oni",
             "order": 23,
             "hash": "03b48fa2e75cd7b4a324c441f52379c1",
@@ -2867,6 +3160,7 @@
             }
           },
           {
+            "songNo": "48",
             "difficulty": "oni",
             "order": 24,
             "hash": "343a594a090a505e8bad65131dd25070",
@@ -2878,6 +3172,7 @@
             }
           },
           {
+            "songNo": "385",
             "difficulty": "oni",
             "order": 25,
             "hash": "09d88c1681642c93ac6b65d45ad86c6d",
@@ -2889,6 +3184,7 @@
             }
           },
           {
+            "songNo": "578",
             "difficulty": "oni",
             "order": 26,
             "hash": "1af88279e397945dbb9e959332a646a8",
@@ -2900,6 +3196,7 @@
             }
           },
           {
+            "songNo": "1451",
             "difficulty": "oni",
             "order": 27,
             "hash": "2732115fcad70430e3158f91b14e2baa",
@@ -2910,6 +3207,7 @@
             }
           },
           {
+            "songNo": "865",
             "difficulty": "oni",
             "order": 28,
             "hash": "e1e07e4a963e60c513f5286e71f6e85c",
@@ -2921,6 +3219,7 @@
             }
           },
           {
+            "songNo": "324",
             "difficulty": "oni",
             "order": 29,
             "hash": "42736e9f573dab542c1ac8e6b40a20fa",
@@ -2931,6 +3230,7 @@
             }
           },
           {
+            "songNo": "262",
             "difficulty": "oni",
             "order": 30,
             "hash": "45ef177503166955ebe04b0e1e4a9e00",
@@ -2940,6 +3240,7 @@
             }
           },
           {
+            "songNo": "63",
             "difficulty": "oni",
             "order": 31,
             "hash": "83dfa405d9541d75d4ddf59ed3fb6d10",
@@ -2951,6 +3252,7 @@
             }
           },
           {
+            "songNo": "482",
             "difficulty": "ura",
             "order": 32,
             "hash": "828cbc8dcf7d353d70e6600a31923072",
@@ -2961,6 +3263,7 @@
             }
           },
           {
+            "songNo": "213",
             "difficulty": "oni",
             "order": 34,
             "hash": "857dbea82b561cd2918a32145a69f463",
@@ -2972,6 +3275,7 @@
             }
           },
           {
+            "songNo": "484",
             "difficulty": "oni",
             "order": 35,
             "hash": "f33f302185b95930188c94b248393bed",
@@ -2983,6 +3287,7 @@
             }
           },
           {
+            "songNo": "1213",
             "difficulty": "oni",
             "order": 36,
             "hash": "b123b275307a26474b2405af0556f600",
@@ -2993,6 +3298,7 @@
             }
           },
           {
+            "songNo": "455",
             "difficulty": "oni",
             "order": 37,
             "hash": "dc1c8eca14f21fa68c1e2b6b17113a4e",
@@ -3004,6 +3310,7 @@
             }
           },
           {
+            "songNo": "1097",
             "difficulty": "oni",
             "order": 38,
             "hash": "8b2d59996057236722b0da3f39fae8d3",
@@ -3014,6 +3321,7 @@
             }
           },
           {
+            "songNo": "1422",
             "difficulty": "oni",
             "order": 39,
             "hash": "8467745468030b0505a4f6fa0f822b2a",
@@ -3025,6 +3333,7 @@
             }
           },
           {
+            "songNo": "1098",
             "difficulty": "oni",
             "order": 40,
             "hash": "1f642d777ed49d62b148c98090c88a42",
@@ -3036,6 +3345,7 @@
             }
           },
           {
+            "songNo": "478",
             "difficulty": "oni",
             "order": 41,
             "hash": "55e813b42120578cdfd7788857f72a04",
@@ -3046,14 +3356,16 @@
             }
           },
           {
+            "songNo": "1433",
             "difficulty": "oni",
             "order": 42,
-            "hash": "5ac57b4d7423f7fef116aec09617f9e3",
+            "hash": null,
             "title": {
-              "ja": "Re:Play!!"
+              "ja": ""
             }
           },
           {
+            "songNo": "711",
             "difficulty": "ura",
             "order": 43,
             "hash": "9c4822b6c1d756fde405b6218fd96f07",
@@ -3064,6 +3376,7 @@
             }
           },
           {
+            "songNo": "1006",
             "difficulty": "oni",
             "order": 44,
             "hash": "b8f79111a94a96cee9b4b51c8233ee1d",
@@ -3074,6 +3387,7 @@
             }
           },
           {
+            "songNo": "1217",
             "difficulty": "oni",
             "order": 45,
             "hash": "bf5de16939939ec0d98f5e550c4a77da",
@@ -3085,6 +3399,7 @@
             }
           },
           {
+            "songNo": "274",
             "difficulty": "ura",
             "order": 46,
             "hash": "3c79044c30e8faefa0f03e948f858c3e",
@@ -3096,6 +3411,7 @@
             }
           },
           {
+            "songNo": "366",
             "difficulty": "ura",
             "order": 47,
             "hash": "f877dbc3ea9e89e6cf68902003401e88",
@@ -3107,6 +3423,7 @@
             }
           },
           {
+            "songNo": "173",
             "difficulty": "oni",
             "order": 48,
             "hash": "3b7d37f8fc52f41298be8ced7533eba9",
@@ -3118,6 +3435,7 @@
             }
           },
           {
+            "songNo": "253",
             "difficulty": "oni",
             "order": 49,
             "hash": "c8ea9e8c3328698ba41acd8b70c26dec",
@@ -3127,6 +3445,7 @@
             }
           },
           {
+            "songNo": "40",
             "difficulty": "oni",
             "order": 50,
             "hash": "4b4db99768f2b53a8d87d1f853adb328",
@@ -3137,6 +3456,7 @@
             }
           },
           {
+            "songNo": "1030",
             "difficulty": "oni",
             "order": 51,
             "hash": "aa6aef80aa48e5583642b14cd7ba4987",
@@ -3148,6 +3468,7 @@
             }
           },
           {
+            "songNo": "66",
             "difficulty": "oni",
             "order": 52,
             "hash": "df0af004fa44e4cceb771c6dbff26071",
@@ -3159,6 +3480,7 @@
             }
           },
           {
+            "songNo": "920",
             "difficulty": "oni",
             "order": 53,
             "hash": "1032d5943fc32bf45dd805d095e06528",
@@ -3170,6 +3492,7 @@
             }
           },
           {
+            "songNo": "1306",
             "difficulty": "oni",
             "order": 54,
             "hash": "f3697c2a1d16d340c100d7e4a28a79fe",
@@ -3181,6 +3504,7 @@
             }
           },
           {
+            "songNo": "273",
             "difficulty": "ura",
             "order": 55,
             "hash": "4d128f6124c594cac0dfec96ff507b0c",
@@ -3192,6 +3516,7 @@
             }
           },
           {
+            "songNo": "754",
             "difficulty": "oni",
             "order": 56,
             "hash": "e18e33ec4a91003bb6a49d4a3a8b0be1",
@@ -3202,6 +3527,7 @@
             }
           },
           {
+            "songNo": "703",
             "difficulty": "oni",
             "order": 57,
             "hash": "86ff09c552bb0dbb01f18d05a183aa4b",
@@ -3210,6 +3536,217 @@
               "ja": "コナモノ☆",
               "ko": "코나모노☆",
               "zh": "小麦粉☆"
+            }
+          },
+          {
+            "songNo": "1439",
+            "difficulty": "oni",
+            "order": 58,
+            "hash": null,
+            "title": {
+              "ja": ""
+            }
+          },
+          {
+            "songNo": "554",
+            "difficulty": "oni",
+            "order": 59,
+            "hash": "3907069a9915449f7c1af28c871fa3ce",
+            "title": {
+              "en": "Kurofune Raikou",
+              "ja": "黒船来航",
+              "ko": "KUROFUNE RAIKOU",
+              "zh": "黑船来航"
+            }
+          },
+          {
+            "songNo": "880",
+            "difficulty": "oni",
+            "order": 60,
+            "hash": "b1ff00046ee8ceaf1e4aab45735b9d06",
+            "title": {
+              "en": "Hopes and Dreams",
+              "ja": "夢と希望",
+              "ko": "Hopes and Dreams",
+              "zh": "夢と希望"
+            }
+          },
+          {
+            "songNo": "1034",
+            "difficulty": "oni",
+            "order": 61,
+            "hash": "789536b34553e1a56d7db6be9b959061",
+            "title": {
+              "en": "Gensou ni Saita Hana",
+              "ja": "幻想に咲いた花",
+              "ko": "a flower blooming on phantasm",
+              "zh": "幻想に咲いた花"
+            }
+          },
+          {
+            "songNo": "1460",
+            "difficulty": "oni",
+            "order": 62,
+            "hash": null,
+            "title": {
+              "ja": ""
+            }
+          },
+          {
+            "songNo": "652",
+            "difficulty": "ura",
+            "order": 63,
+            "hash": "3d14ca35ffc6cf05f64c0d1e600be9b9",
+            "title": {
+              "en": "Shokou ～Dawn～",
+              "ja": "曙光",
+              "ko": "SHOKOU",
+              "zh": "曙光"
+            }
+          },
+          {
+            "songNo": "947",
+            "difficulty": "oni",
+            "order": 64,
+            "hash": "396c2284ec5bdf68836762e8c0a7d539",
+            "title": {
+              "en": "Dareka no Shinzou ni Nareta Nara",
+              "ja": "だれかの心臓になれたなら",
+              "zh": "I want to be your heart"
+            }
+          },
+          {
+            "songNo": "364",
+            "difficulty": "oni",
+            "order": 65,
+            "hash": "1c82d4bae1da5feb6b770b39cbea3e82",
+            "title": {
+              "en": "RAGE ℣ self",
+              "ja": "RAGE v.self",
+              "zh": "RAGE v.self"
+            }
+          },
+          {
+            "songNo": "1020",
+            "difficulty": "oni",
+            "order": 66,
+            "hash": "4c1f1380a76d08b8e657326713202955",
+            "title": {
+              "en": "RNG Cinderella",
+              "ja": "乱数調整のリバースシンデレラ",
+              "ko": "RNG Cinderella",
+              "zh": "乱数调整的反转灰姑娘"
+            }
+          },
+          {
+            "songNo": "541",
+            "difficulty": "oni",
+            "order": 67,
+            "hash": "81d6b8a7e181cedd9a19a41fbee16e30",
+            "title": {
+              "en": "Honnouji no Hen",
+              "ja": "本能寺の変",
+              "ko": "에그스프로죤"
+            }
+          },
+          {
+            "songNo": "1311",
+            "difficulty": "oni",
+            "order": 68,
+            "hash": "209948e9c24c13db2c352e33e517aa81",
+            "title": {
+              "en": "Amefuri no Rondo",
+              "ja": "あめふりのロンド",
+              "ko": "비의 윤무곡",
+              "zh": "雨中的回旋曲"
+            }
+          },
+          {
+            "songNo": "942",
+            "difficulty": "oni",
+            "order": 69,
+            "hash": "5d864790e7c43ef90371c43a2a4c2115",
+            "title": {
+              "en": "Genkai Creator Ouenka",
+              "ja": "限界クリエイター応援歌",
+              "ko": "한계 크리에이터 응원가",
+              "zh": "极限创作者加油歌"
+            }
+          },
+          {
+            "songNo": "344",
+            "difficulty": "oni",
+            "order": 70,
+            "hash": "26613aeb8c77b3f058e7a5b1e6caa3c1",
+            "title": {
+              "en": "RAINMAKER",
+              "ja": "RAINMAKER",
+              "zh": "RAINMAKER"
+            }
+          },
+          {
+            "songNo": "1018",
+            "difficulty": "oni",
+            "order": 71,
+            "hash": "e11d05f38d2d9c07e7172b6ccdb039d3",
+            "title": {
+              "en": "Venom (feat.flower)",
+              "ja": "ベノム（feat. flower）",
+              "ko": "Venom(feat.flower)",
+              "zh": "Venom (feat. flower)"
+            }
+          },
+          {
+            "songNo": "730",
+            "difficulty": "oni",
+            "order": 72,
+            "hash": "bcda1333bce97f626a05fc4d88d0188a",
+            "title": {
+              "en": "Hibana",
+              "ja": "ヒバナ",
+              "zh": "HIBANA"
+            }
+          },
+          {
+            "songNo": "623",
+            "difficulty": "oni",
+            "order": 73,
+            "hash": "71af3c96d308a556dd1d7768f19589d6",
+            "title": {
+              "en": "Battle -Denkousekka-",
+              "ja": "バトル‐電光石火‐",
+              "zh": "バトル－電光石火－"
+            }
+          },
+          {
+            "songNo": "1339",
+            "difficulty": "oni",
+            "order": 74,
+            "hash": "7762c0f68ce69e2b4d09cc331b46866f",
+            "title": {
+              "en": "Lilac",
+              "ja": "ライラック",
+              "ko": "Lilac",
+              "zh": "Lilac"
+            }
+          },
+          {
+            "songNo": "1435",
+            "difficulty": "oni",
+            "order": 77,
+            "hash": "8d7555fc0e08c34c5f7be9671f7b2997",
+            "title": {
+              "en": "Monitoring",
+              "ja": "モニタリング",
+              "ko": "Monitoring"
+            }
+          },
+          {
+            "difficulty": "oni",
+            "order": 42,
+            "hash": "5ac57b4d7423f7fef116aec09617f9e3",
+            "title": {
+              "ja": "Re:Play!!"
             }
           },
           {
@@ -3224,171 +3761,12 @@
           },
           {
             "difficulty": "oni",
-            "order": 59,
-            "hash": "3907069a9915449f7c1af28c871fa3ce",
-            "title": {
-              "en": "Kurofune Raikou",
-              "ja": "黒船来航",
-              "ko": "KUROFUNE RAIKOU",
-              "zh": "黑船来航"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 60,
-            "hash": "b1ff00046ee8ceaf1e4aab45735b9d06",
-            "title": {
-              "en": "Hopes and Dreams",
-              "ja": "夢と希望",
-              "ko": "Hopes and Dreams",
-              "zh": "夢と希望"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 61,
-            "hash": "789536b34553e1a56d7db6be9b959061",
-            "title": {
-              "en": "Gensou ni Saita Hana",
-              "ja": "幻想に咲いた花",
-              "ko": "a flower blooming on phantasm",
-              "zh": "幻想に咲いた花"
-            }
-          },
-          {
-            "difficulty": "oni",
             "order": 62,
             "hash": "ede8e4445683c122949e143d91da4b89",
             "title": {
               "ja": "クスシキ",
               "en": "KUSUSHIKI",
               "ko": "KUSUSHIKI"
-            }
-          },
-          {
-            "difficulty": "ura",
-            "order": 63,
-            "hash": "3d14ca35ffc6cf05f64c0d1e600be9b9",
-            "title": {
-              "en": "Shokou ～Dawn～",
-              "ja": "曙光",
-              "ko": "SHOKOU",
-              "zh": "曙光"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 64,
-            "hash": "396c2284ec5bdf68836762e8c0a7d539",
-            "title": {
-              "en": "Dareka no Shinzou ni Nareta Nara",
-              "ja": "だれかの心臓になれたなら",
-              "zh": "I want to be your heart"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 65,
-            "hash": "1c82d4bae1da5feb6b770b39cbea3e82",
-            "title": {
-              "en": "RAGE ℣ self",
-              "ja": "RAGE v.self",
-              "zh": "RAGE v.self"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 66,
-            "hash": "4c1f1380a76d08b8e657326713202955",
-            "title": {
-              "en": "RNG Cinderella",
-              "ja": "乱数調整のリバースシンデレラ",
-              "ko": "RNG Cinderella",
-              "zh": "乱数调整的反转灰姑娘"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 67,
-            "hash": "81d6b8a7e181cedd9a19a41fbee16e30",
-            "title": {
-              "en": "Honnouji no Hen",
-              "ja": "本能寺の変",
-              "ko": "에그스프로죤"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 68,
-            "hash": "209948e9c24c13db2c352e33e517aa81",
-            "title": {
-              "en": "Amefuri no Rondo",
-              "ja": "あめふりのロンド",
-              "ko": "비의 윤무곡",
-              "zh": "雨中的回旋曲"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 69,
-            "hash": "5d864790e7c43ef90371c43a2a4c2115",
-            "title": {
-              "en": "Genkai Creator Ouenka",
-              "ja": "限界クリエイター応援歌",
-              "ko": "한계 크리에이터 응원가",
-              "zh": "极限创作者加油歌"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 70,
-            "hash": "26613aeb8c77b3f058e7a5b1e6caa3c1",
-            "title": {
-              "en": "RAINMAKER",
-              "ja": "RAINMAKER",
-              "zh": "RAINMAKER"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 71,
-            "hash": "e11d05f38d2d9c07e7172b6ccdb039d3",
-            "title": {
-              "en": "Venom (feat.flower)",
-              "ja": "ベノム（feat. flower）",
-              "ko": "Venom(feat.flower)",
-              "zh": "Venom (feat. flower)"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 72,
-            "hash": "bcda1333bce97f626a05fc4d88d0188a",
-            "title": {
-              "en": "Hibana",
-              "ja": "ヒバナ",
-              "zh": "HIBANA"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 73,
-            "hash": "71af3c96d308a556dd1d7768f19589d6",
-            "title": {
-              "en": "Battle -Denkousekka-",
-              "ja": "バトル‐電光石火‐",
-              "zh": "バトル－電光石火－"
-            }
-          },
-          {
-            "difficulty": "oni",
-            "order": 74,
-            "hash": "7762c0f68ce69e2b4d09cc331b46866f",
-            "title": {
-              "en": "Lilac",
-              "ja": "ライラック",
-              "ko": "Lilac",
-              "zh": "Lilac"
             }
           },
           {
@@ -3411,16 +3789,6 @@
               "ko": "Cotton Candy E-I-E-I-O!",
               "zh": "Cotton Candy E-I-E-I-O-!"
             }
-          },
-          {
-            "difficulty": "oni",
-            "order": 77,
-            "hash": "8d7555fc0e08c34c5f7be9671f7b2997",
-            "title": {
-              "en": "Monitoring",
-              "ja": "モニタリング",
-              "ko": "Monitoring"
-            }
           }
         ]
       },
@@ -3431,6 +3799,7 @@
         "backgroundColor": "#000000",
         "songs": [
           {
+            "songNo": "133",
             "difficulty": "oni",
             "order": 0,
             "hash": "31f08ee7206bfa67e68cf666ef128ec8",
@@ -3442,6 +3811,7 @@
             }
           },
           {
+            "songNo": "497",
             "difficulty": "oni",
             "order": 1,
             "hash": "cc7604679f0459f2268dbe8c4a4d2895",
@@ -3453,6 +3823,7 @@
             }
           },
           {
+            "songNo": "1119",
             "difficulty": "oni",
             "order": 2,
             "hash": "0a58ed436324b91024b1b4391f714362",
@@ -3463,6 +3834,7 @@
             }
           },
           {
+            "songNo": "1386",
             "difficulty": "oni",
             "order": 3,
             "hash": "3725b1980befde70d894de65f7522570",
@@ -3473,6 +3845,7 @@
             }
           },
           {
+            "songNo": "565",
             "difficulty": "oni",
             "order": 4,
             "hash": "8f1cdf056530055c4b4161c52df72052",
@@ -3484,6 +3857,7 @@
             }
           },
           {
+            "songNo": "255",
             "difficulty": "oni",
             "order": 5,
             "hash": "a4a84881f691a50580b9764d0c3e4e9c",
@@ -3495,6 +3869,7 @@
             }
           },
           {
+            "songNo": "510",
             "difficulty": "oni",
             "order": 6,
             "hash": "b2bdcb70a35f5278ad45d1a07fcf6e13",
@@ -3506,6 +3881,7 @@
             }
           },
           {
+            "songNo": "413",
             "difficulty": "oni",
             "order": 7,
             "hash": "edd1be434f5e25257609eb826cc48f93",
@@ -3516,6 +3892,7 @@
             }
           },
           {
+            "songNo": "1062",
             "difficulty": "oni",
             "order": 8,
             "hash": "58d38c19abcb806283b1a03228048cc6",
@@ -3527,6 +3904,7 @@
             }
           },
           {
+            "songNo": "561",
             "difficulty": "oni",
             "order": 10,
             "hash": "25742e5981637349090c1807e0c6eaa5",
@@ -3538,6 +3916,7 @@
             }
           },
           {
+            "songNo": "474",
             "difficulty": "oni",
             "order": 11,
             "hash": "29700dd8309641117fdbeb8a3ff188ed",
@@ -3549,16 +3928,16 @@
             }
           },
           {
+            "songNo": "1428",
             "difficulty": "oni",
             "order": 12,
-            "hash": "268100afa2c96afccebb3164feb1a752",
+            "hash": null,
             "title": {
-              "ja": "バグ",
-              "en": "bug",
-              "ko": "버그"
+              "ja": ""
             }
           },
           {
+            "songNo": "308",
             "difficulty": "oni",
             "order": 13,
             "hash": "68722e7d884b0ea8a846cbd3502b2980",
@@ -3570,6 +3949,7 @@
             }
           },
           {
+            "songNo": "650",
             "difficulty": "oni",
             "order": 14,
             "hash": "f6751ac7feb2596df2f726a9aaebe235",
@@ -3581,6 +3961,7 @@
             }
           },
           {
+            "songNo": "277",
             "difficulty": "ura",
             "order": 16,
             "hash": "92625f865c13223bffa367bf0be03253",
@@ -3592,6 +3973,7 @@
             }
           },
           {
+            "songNo": "922",
             "difficulty": "oni",
             "order": 17,
             "hash": "1a5721df157509b70d42310ee243e2c8",
@@ -3602,6 +3984,7 @@
             }
           },
           {
+            "songNo": "1084",
             "difficulty": "ura",
             "order": 18,
             "hash": "f1cb47b598b51079108c90bff1081488",
@@ -3613,6 +3996,7 @@
             }
           },
           {
+            "songNo": "383",
             "difficulty": "oni",
             "order": 19,
             "hash": "94dc986780d0bb28bbf18d85b37bae93",
@@ -3623,6 +4007,7 @@
             }
           },
           {
+            "songNo": "1183",
             "difficulty": "oni",
             "order": 20,
             "hash": "c660a7c8d6370392ed8517e6616c5ebe",
@@ -3634,6 +4019,7 @@
             }
           },
           {
+            "songNo": "435",
             "difficulty": "oni",
             "order": 21,
             "hash": "a94d703b8d90cb34518a21cdd2212f68",
@@ -3644,6 +4030,7 @@
             }
           },
           {
+            "songNo": "1082",
             "difficulty": "oni",
             "order": 22,
             "hash": "52b921898e649aebbb9aa7ac70b3033f",
@@ -3655,6 +4042,7 @@
             }
           },
           {
+            "songNo": "92",
             "difficulty": "ura",
             "order": 23,
             "hash": "abe559deb7525d31a8e5f1c8699328e9",
@@ -3666,6 +4054,7 @@
             }
           },
           {
+            "songNo": "1277",
             "difficulty": "oni",
             "order": 24,
             "hash": "d29c0145d4c3756740bb08be0be02937",
@@ -3677,6 +4066,7 @@
             }
           },
           {
+            "songNo": "1393",
             "difficulty": "oni",
             "order": 25,
             "hash": "364e23f8f54c4e3fb8de9f517987fc69",
@@ -3686,6 +4076,7 @@
             }
           },
           {
+            "songNo": "106",
             "difficulty": "oni",
             "order": 26,
             "hash": "6334cd2de5005776adfe56c8245d7df3",
@@ -3696,6 +4087,7 @@
             }
           },
           {
+            "songNo": "949",
             "difficulty": "oni",
             "order": 27,
             "hash": "56c8319b3cf4ec094ecd72d0064bba1e",
@@ -3706,6 +4098,7 @@
             }
           },
           {
+            "songNo": "1096",
             "difficulty": "oni",
             "order": 28,
             "hash": "c440b6d3fc29f0de3f29012786fb791a",
@@ -3717,6 +4110,7 @@
             }
           },
           {
+            "songNo": "1133",
             "difficulty": "oni",
             "order": 29,
             "hash": "a7f96d4723d438982c2ea621fb7e8e9e",
@@ -3727,6 +4121,7 @@
             }
           },
           {
+            "songNo": "1019",
             "difficulty": "oni",
             "order": 30,
             "hash": "d2b824c8acdf8c41b3f161725d057ad2",
@@ -3737,6 +4132,7 @@
             }
           },
           {
+            "songNo": "1349",
             "difficulty": "oni",
             "order": 31,
             "hash": "b9337bc9d1900a9979f6821d62714141",
@@ -3748,6 +4144,7 @@
             }
           },
           {
+            "songNo": "291",
             "difficulty": "oni",
             "order": 32,
             "hash": "53afaea09890b48950db37cf505ba79b",
@@ -3758,6 +4155,7 @@
             }
           },
           {
+            "songNo": "855",
             "difficulty": "oni",
             "order": 33,
             "hash": "b90d6db199fc9937eae88653e1e53d25",
@@ -3769,6 +4167,7 @@
             }
           },
           {
+            "songNo": "184",
             "difficulty": "oni",
             "order": 34,
             "hash": "9a716b50089588e7d9021fc3d4f834c7",
@@ -3780,6 +4179,7 @@
             }
           },
           {
+            "songNo": "411",
             "difficulty": "oni",
             "order": 35,
             "hash": "ec082e62eaa6c12d36ef778fab6372de",
@@ -3791,6 +4191,7 @@
             }
           },
           {
+            "songNo": "1105",
             "difficulty": "oni",
             "order": 36,
             "hash": "bf1ac114b88fa78858bc4611392ad1f0",
@@ -3801,6 +4202,7 @@
             }
           },
           {
+            "songNo": "429",
             "difficulty": "oni",
             "order": 37,
             "hash": "e716b65fec0af4cf4c4fe151f09d3f6d",
@@ -3811,6 +4213,7 @@
             }
           },
           {
+            "songNo": "1196",
             "difficulty": "oni",
             "order": 38,
             "hash": "0c6171aaab188a6c9c9cf65d005c0e49",
@@ -3822,6 +4225,7 @@
             }
           },
           {
+            "songNo": "479",
             "difficulty": "oni",
             "order": 39,
             "hash": "8c42de816a2d98ef4056f152a94ae89c",
@@ -3832,6 +4236,7 @@
             }
           },
           {
+            "songNo": "1132",
             "difficulty": "oni",
             "order": 40,
             "hash": "472fc0cfa570e9e1de8de3a850d87ea6",
@@ -3843,6 +4248,7 @@
             }
           },
           {
+            "songNo": "1044",
             "difficulty": "oni",
             "order": 41,
             "hash": "7e8b98ee1ac262e93309a04c4c084def",
@@ -3854,6 +4260,7 @@
             }
           },
           {
+            "songNo": "1082",
             "difficulty": "ura",
             "order": 42,
             "hash": "cbc2b4e7bac4bd4ee31e2fb34e521f63",
@@ -3865,6 +4272,7 @@
             }
           },
           {
+            "songNo": "387",
             "difficulty": "oni",
             "order": 43,
             "hash": "2d320b300a47ad271392ec463caadecc",
@@ -3875,6 +4283,7 @@
             }
           },
           {
+            "songNo": "1190",
             "difficulty": "oni",
             "order": 44,
             "hash": "50522a9dd610573bbd15d46d49a3d9d3",
@@ -3886,6 +4295,7 @@
             }
           },
           {
+            "songNo": "804",
             "difficulty": "oni",
             "order": 45,
             "hash": "a7ed8066ccf2284f72574becfa724b54",
@@ -3895,6 +4305,7 @@
             }
           },
           {
+            "songNo": "1130",
             "difficulty": "oni",
             "order": 46,
             "hash": "08cd7edbcfec33367dbcf47394a95769",
@@ -3906,6 +4317,7 @@
             }
           },
           {
+            "songNo": "523",
             "difficulty": "oni",
             "order": 47,
             "hash": "eb5f8c8c46d1fa921789a786760b1ff4",
@@ -3916,6 +4328,7 @@
             }
           },
           {
+            "songNo": "1003",
             "difficulty": "oni",
             "order": 48,
             "hash": "202a4f2f27ea3e5daf64608d242bebf8",
@@ -3927,6 +4340,7 @@
             }
           },
           {
+            "songNo": "1511",
             "difficulty": "oni",
             "order": 49,
             "hash": "12e6369cc63792ef49967880f3868ec1",
@@ -3936,6 +4350,7 @@
             }
           },
           {
+            "songNo": "915",
             "difficulty": "oni",
             "order": 50,
             "hash": "2618bcedf6e2d1f73efb95701d2b6eee",
@@ -3947,6 +4362,7 @@
             }
           },
           {
+            "songNo": "1211",
             "difficulty": "oni",
             "order": 51,
             "hash": "1ff8c7a5f6cc5bb356307118a5ce2a3b",
@@ -3958,6 +4374,7 @@
             }
           },
           {
+            "songNo": "543",
             "difficulty": "oni",
             "order": 52,
             "hash": "f27b6d16e4684a4e689f20ffa0c72a4a",
@@ -3968,6 +4385,7 @@
             }
           },
           {
+            "songNo": "1002",
             "difficulty": "oni",
             "order": 53,
             "hash": "71b806271cfbad1a86a83e471b114b5a",
@@ -3979,6 +4397,7 @@
             }
           },
           {
+            "songNo": "294",
             "difficulty": "oni",
             "order": 54,
             "hash": "92e33e9aead255cbcde6ab4638c8aa57",
@@ -3989,6 +4408,7 @@
             }
           },
           {
+            "songNo": "842",
             "difficulty": "ura",
             "order": 55,
             "hash": "914c3c86b9303332a54ce5205ab77159",
@@ -4000,6 +4420,7 @@
             }
           },
           {
+            "songNo": "945",
             "difficulty": "oni",
             "order": 56,
             "hash": "07bc46f7fb980f2e803c0f75ba8fa2cb",
@@ -4010,6 +4431,7 @@
             }
           },
           {
+            "songNo": "275",
             "difficulty": "ura",
             "order": 57,
             "hash": "04b1e8fa0931e7e2e127ab5e7221f29a",
@@ -4021,6 +4443,7 @@
             }
           },
           {
+            "songNo": "1231",
             "difficulty": "oni",
             "order": 58,
             "hash": "d68618a9da266abfcd49bbde65d9ceca",
@@ -4031,6 +4454,7 @@
             }
           },
           {
+            "songNo": "470",
             "difficulty": "oni",
             "order": 59,
             "hash": "be2d0eac3614e4bbc33407ce03c6d64d",
@@ -4042,6 +4466,7 @@
             }
           },
           {
+            "songNo": "799",
             "difficulty": "oni",
             "order": 60,
             "hash": "69e84d27709104307e24b8efe29954b8",
@@ -4053,6 +4478,7 @@
             }
           },
           {
+            "songNo": "728",
             "difficulty": "oni",
             "order": 61,
             "hash": "8635dab0d144d5c96ac61ccb24f31b09",
@@ -4064,6 +4490,7 @@
             }
           },
           {
+            "songNo": "268",
             "difficulty": "oni",
             "order": 62,
             "hash": "ba1bb36880db5ddff38c847ffb8f264a",
@@ -4075,6 +4502,7 @@
             }
           },
           {
+            "songNo": "1241",
             "difficulty": "oni",
             "order": 63,
             "hash": "6fde3fe906729ab145c1ca70fa2e5893",
@@ -4086,6 +4514,7 @@
             }
           },
           {
+            "songNo": "420",
             "difficulty": "oni",
             "order": 64,
             "hash": "56a56fc3a23e8b7b030b0b23696b2428",
@@ -4097,6 +4526,7 @@
             }
           },
           {
+            "songNo": "950",
             "difficulty": "oni",
             "order": 65,
             "hash": "a382345515879ccde5bc4a42078c1cee",
@@ -4107,6 +4537,7 @@
             }
           },
           {
+            "songNo": "1341",
             "difficulty": "oni",
             "order": 66,
             "hash": "b252433bcf0499f43ac3e2fe3a8184f9",
@@ -4117,6 +4548,7 @@
             }
           },
           {
+            "songNo": "82",
             "difficulty": "oni",
             "order": 67,
             "hash": "9b6de49a49ef6e79a60262486560835f",
@@ -4128,6 +4560,7 @@
             }
           },
           {
+            "songNo": "1203",
             "difficulty": "oni",
             "order": 68,
             "hash": "71ca6a9a907be043d9ccb5e77ef61db2",
@@ -4139,6 +4572,7 @@
             }
           },
           {
+            "songNo": "256",
             "difficulty": "oni",
             "order": 69,
             "hash": "bb910d58c920dc738d2b37a5f563f282",
@@ -4150,6 +4584,7 @@
             }
           },
           {
+            "songNo": "339",
             "difficulty": "oni",
             "order": 70,
             "hash": "34519be57f2e10eb3d8004e44fa4a04b",
@@ -4159,6 +4594,7 @@
             }
           },
           {
+            "songNo": "1253",
             "difficulty": "oni",
             "order": 71,
             "hash": "78636590dfcf4ce4922b166d2d8da91a",
@@ -4167,6 +4603,16 @@
               "ja": "マツケンサンバⅡ",
               "ko": "MATSUKEN SAMBAⅡ",
               "zh": "MATSUKEN SAMBA II"
+            }
+          },
+          {
+            "difficulty": "oni",
+            "order": 12,
+            "hash": "268100afa2c96afccebb3164feb1a752",
+            "title": {
+              "ja": "バグ",
+              "en": "bug",
+              "ko": "버그"
             }
           }
         ]
@@ -4178,6 +4624,7 @@
         "backgroundColor": "#000000",
         "songs": [
           {
+            "songNo": "1179",
             "difficulty": "oni",
             "order": 0,
             "hash": "7c52a17886b3dd692b4fffb68a1d85ad",
@@ -4189,6 +4636,7 @@
             }
           },
           {
+            "songNo": "909",
             "difficulty": "oni",
             "order": 1,
             "hash": "bdc2122551dccfea899d110b098c1ea8",
@@ -4199,6 +4647,7 @@
             }
           },
           {
+            "songNo": "1267",
             "difficulty": "oni",
             "order": 2,
             "hash": "3b21ba35323cc284d909d1c1c3260aa6",
@@ -4210,6 +4659,7 @@
             }
           },
           {
+            "songNo": "478",
             "difficulty": "ura",
             "order": 3,
             "hash": "b4f5f15de584fa1357a85c6f91b60503",
@@ -4220,6 +4670,7 @@
             }
           },
           {
+            "songNo": "1056",
             "difficulty": "oni",
             "order": 4,
             "hash": "b7b5082906ecc4e19dd0f3a48100e4b9",
@@ -4231,6 +4682,7 @@
             }
           },
           {
+            "songNo": "650",
             "difficulty": "oni",
             "order": 5,
             "hash": "f6751ac7feb2596df2f726a9aaebe235",
@@ -4242,6 +4694,7 @@
             }
           },
           {
+            "songNo": "618",
             "difficulty": "oni",
             "order": 6,
             "hash": "788189a7e713e9ca99e4feac79d426bc",
@@ -4253,6 +4706,7 @@
             }
           },
           {
+            "songNo": "1202",
             "difficulty": "oni",
             "order": 7,
             "hash": "ba6a8153588bf66cae8a8959c38b3d36",
@@ -4263,6 +4717,7 @@
             }
           },
           {
+            "songNo": "607",
             "difficulty": "oni",
             "order": 8,
             "hash": "5d9730339e74443686c33968c87b8032",
@@ -4272,6 +4727,7 @@
             }
           },
           {
+            "songNo": "726",
             "difficulty": "oni",
             "order": 9,
             "hash": "67c742d8d9efe3708de677565b39441b",
@@ -4283,6 +4739,7 @@
             }
           },
           {
+            "songNo": "489",
             "difficulty": "oni",
             "order": 10,
             "hash": "1c48435bb8ba0c0e0ad742f03dafafbe",
@@ -4292,6 +4749,7 @@
             }
           },
           {
+            "songNo": "911",
             "difficulty": "oni",
             "order": 12,
             "hash": "251029f6d918f0cceee464e11d99a6b8",
@@ -4302,6 +4760,7 @@
             }
           },
           {
+            "songNo": "1157",
             "difficulty": "oni",
             "order": 13,
             "hash": "d7b12930536dca03a297fc8c87276e0b",
@@ -4313,6 +4772,7 @@
             }
           },
           {
+            "songNo": "617",
             "difficulty": "oni",
             "order": 14,
             "hash": "98dd9ab5480123988a212405e98cacea",
@@ -4324,6 +4784,7 @@
             }
           },
           {
+            "songNo": "801",
             "difficulty": "oni",
             "order": 15,
             "hash": "2b4ad8524a676723b95efb12e7bee66a",
@@ -4335,6 +4796,7 @@
             }
           },
           {
+            "songNo": "448",
             "difficulty": "oni",
             "order": 16,
             "hash": "cc67c55b60920dd0509113702e5ce749",
@@ -4346,6 +4808,7 @@
             }
           },
           {
+            "songNo": "556",
             "difficulty": "oni",
             "order": 17,
             "hash": "97f7e62f18565a43055cc9aee626c139",
@@ -4356,6 +4819,7 @@
             }
           },
           {
+            "songNo": "897",
             "difficulty": "oni",
             "order": 18,
             "hash": "14dc2b19941be50813a2c1716be1926a",
@@ -4366,6 +4830,7 @@
             }
           },
           {
+            "songNo": "530",
             "difficulty": "oni",
             "order": 19,
             "hash": "f037328d59a6cf0f9c8f430a65762a40",
@@ -4378,6 +4843,5 @@
         ]
       }
     ]
-  },
-  "comment": "수정일: 2026.10.18 / 내용: 9~10월 신채보 업데이트 및 삭제곡 제거"
+  }
 }
