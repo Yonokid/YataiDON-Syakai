@@ -307,7 +307,6 @@ export default {
   },
   diffChart: {
     jumpError: '无法发送歌曲至游戏。请再试一次。',
-    replayJumpError: '无法发送录播至游戏。请再试一次。',
     unknownSong: '(未知曲目)',
   },
   home: {

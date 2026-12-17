@@ -307,7 +307,6 @@ export default {
   },
   diffChart: {
     jumpError: '曲をゲームに送信できませんでした。もう一度お試しください。',
-    replayJumpError: 'リプレイをゲームに送信できませんでした。もう一度お試しください。',
     unknownSong: '（不明な曲）',
   },
   home: {

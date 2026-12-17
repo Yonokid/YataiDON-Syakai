@@ -307,7 +307,6 @@ export default {
   },
   diffChart: {
     jumpError: 'Could not send song to game. Please try again.',
-    replayJumpError: 'Could not send replay to game. Please try again.',
     unknownSong: '(unknown song)',
   },
   home: {
