@@ -199,6 +199,8 @@ const LOG_ENDPOINTS: Record<string, string> = {
   'POST /update_title': 'Title updated',
   'POST /update_chara_colors': 'Chara colors updated',
   'POST /update_costume': 'Costume updated',
+  'POST /save_outfit': 'Outfit saved',
+  'POST /apply_outfit': 'Outfit worn',
   'POST /update_force_unlock': 'Force unlock updated',
   'POST /update_puchichara': 'Puchichara updated',
   'POST /request_score_import': 'Score import requested',

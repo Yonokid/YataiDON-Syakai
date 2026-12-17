@@ -24,6 +24,16 @@ interface UnlockedTitle {
   nameplate_color?: NameplateColor
 }
 
+export interface Outfit {
+  slot: number
+  name: string
+  chara_head_index: number
+  chara_body_index: number
+  chara_cos_index: number
+  chara_is_costume: boolean
+  chara_paint: number | null
+}
+
 export interface UserData {
   username: string
   title: string
@@ -48,6 +58,7 @@ export interface UserData {
   puchichara: number | null
   owned_puchichara: number[]
   chara_paint: number | null
+  outfits: Outfit[]
   don_points: number
   don_medals: number
   play_time_seconds: number

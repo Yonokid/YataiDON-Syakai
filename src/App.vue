@@ -6,7 +6,7 @@ import { useNavUnderline } from './composables/useNavUnderline'
 import { SONG_LANGUAGES, songLanguage } from './composables/useSongDisplay'
 import { accessCode, currentUser, login, logout } from './stores/auth'
 import type { NameplateColor } from './components/Nameplate.vue'
-import type { UserData } from './types'
+import type { Outfit, UserData } from './types'
 
 function handleLogout() {
   logout()
@@ -138,6 +138,7 @@ onBeforeUnmount(() => document.removeEventListener('click', closeExtras))
         "
         @puchi-updated="(v: number | null) => currentUser && (currentUser.puchichara = v)"
         @paint-updated="(v: number | null) => currentUser && (currentUser.chara_paint = v)"
+        @outfits-updated="(v: Outfit[]) => currentUser && (currentUser.outfits = v)"
         @force-unlock-updated="(u: UserData) => login(accessCode!, u)"
         @import-requested="() => currentUser && (currentUser.import_requested = true)"
       />

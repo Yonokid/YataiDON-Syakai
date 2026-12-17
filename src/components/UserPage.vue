@@ -4,7 +4,7 @@ import { computed, defineAsyncComponent, ref, watchEffect } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useRoute } from 'vue-router'
 
-import type { UserData } from '../types'
+import type { Outfit, UserData } from '../types'
 import { useSongDisplay } from '../composables/useSongDisplay'
 import { STORAGE_KEY } from '../stores/auth'
 import FriendsPanel from './FriendsPanel.vue'
@@ -50,6 +50,7 @@ const emit = defineEmits<{
   ]
   'puchi-updated': [puchichara: number | null]
   'paint-updated': [paint: number | null]
+  'outfits-updated': [outfits: Outfit[]]
   'import-requested': []
   'force-unlock-updated': [user: UserData]
 }>()
@@ -271,6 +272,50 @@ async function savePaint() {
   } finally {
     isSavingPaint.value = false
   }
+}
+
+const OUTFIT_SLOTS = [0, 1, 2]
+const outfitIn = (slot: number) => props.user.outfits.find((o) => o.slot === slot)
+const outfitNames = ref(OUTFIT_SLOTS.map((slot) => outfitIn(slot)?.name ?? ''))
+const isSavingOutfit = ref(false)
+const outfitError = ref('')
+
+async function postOutfit(path: string, fields: Record<string, string>) {
+  isSavingOutfit.value = true
+  outfitError.value = ''
+  try {
+    const response = await fetch(`${API_BASE_URL}/${path}?access_code=${encodeURIComponent(props.accessCode)}`, {
+      method: 'POST',
+      body: new URLSearchParams(fields),
+    })
+    if (!response.ok) throw new Error(`Unexpected status ${response.status}`)
+    return true
+  } catch {
+    outfitError.value = t('user.outfitError')
+    return false
+  } finally {
+    isSavingOutfit.value = false
+  }
+}
+
+async function saveOutfit(slot: number) {
+  const name = outfitNames.value[slot]!.trim()
+  if (!(await postOutfit('save_outfit', { slot: String(slot), name }))) return
+  const { chara_head_index, chara_body_index, chara_cos_index, chara_is_costume, chara_paint } = props.user
+  const saved = { slot, name, chara_head_index, chara_body_index, chara_cos_index, chara_is_costume, chara_paint }
+  emit('outfits-updated', [...props.user.outfits.filter((o) => o.slot !== slot), saved])
+}
+
+async function applyOutfit(outfit: Outfit) {
+  if (!(await postOutfit('apply_outfit', { slot: String(outfit.slot) }))) return
+  const { chara_head_index, chara_body_index, chara_cos_index, chara_is_costume, chara_paint } = outfit
+  headIndex.value = chara_head_index
+  bodyIndex.value = chara_body_index
+  cosIndex.value = chara_cos_index
+  isCostumeMode.value = chara_is_costume
+  paintIndex.value = chara_paint ?? 0
+  emit('costume-updated', { chara_head_index, chara_body_index, chara_cos_index, chara_is_costume })
+  emit('paint-updated', chara_paint)
 }
 
 const forceUnlock = ref(props.user.force_unlock)
@@ -1003,6 +1048,35 @@ fetch(`${API_BASE_URL}/songs`)
             </div>
             <button type="button" class="btn btn-primary self-start" :disabled="isSavingPaint" @click="savePaint">{{ $t('user.saveMakeup') }}</button>
             <p v-if="paintSaveError" class="error-text text-sm">{{ paintSaveError }}</p>
+          </div>
+
+          <div class="card flex w-full flex-col gap-2">
+            <span class="muted text-sm">{{ $t('user.outfits') }}</span>
+            <p class="muted text-xs">{{ $t('user.outfitsHint') }}</p>
+            <form v-for="slot in OUTFIT_SLOTS" :key="slot" class="flex flex-wrap items-center gap-2" @submit.prevent="saveOutfit(slot)">
+              <template v-for="o in [outfitIn(slot)]" :key="slot">
+                <img
+                  v-if="o"
+                  :src="o.chara_is_costume ? iconUrl('costume', o.chara_cos_index) : iconUrl('head', o.chara_head_index)"
+                  alt=""
+                  class="h-12 w-12"
+                />
+                <span v-else class="h-12 w-12" />
+                <input
+                  v-model="outfitNames[slot]"
+                  type="text"
+                  maxlength="20"
+                  class="field min-w-0 flex-1"
+                  :placeholder="$t('user.outfitName', { n: slot + 1 })"
+                  :aria-label="$t('user.outfitName', { n: slot + 1 })"
+                />
+                <button type="submit" class="btn" :disabled="isSavingOutfit || !outfitNames[slot]?.trim()">{{ $t('common.save') }}</button>
+                <button type="button" class="btn btn-primary" :disabled="isSavingOutfit || !o" @click="o && applyOutfit(o)">
+                  {{ $t('user.outfitWear') }}
+                </button>
+              </template>
+            </form>
+            <p v-if="outfitError" class="error-text text-sm">{{ outfitError }}</p>
           </div>
 
         </div>
