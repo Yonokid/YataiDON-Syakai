@@ -357,6 +357,11 @@ export default {
     userNotFound: '未找到用户',
   },
   scores: {
+    details: '详情',
+    playCount: '游玩次数',
+    measureAccuracy: '各小节准确率',
+    rivalScores: '劲敌分数',
+    noRivalScores: '此谱面暂无劲敌分数。',
     tabAll: '全分数',
     searchPlaceholder: '搜索曲目…',
     noResults: '未找到分数',

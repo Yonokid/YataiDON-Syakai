@@ -357,6 +357,11 @@ export default {
     userNotFound: 'ユーザーが見つかりません。',
   },
   scores: {
+    details: '詳細',
+    playCount: 'プレイ回数',
+    measureAccuracy: '小節ごとの精度',
+    rivalScores: 'ライバルのスコア',
+    noRivalScores: 'この譜面のライバルのスコアはありません。',
     tabAll: 'すべてのスコア',
     searchPlaceholder: '曲を検索…',
     noResults: '一致するスコアはありません。',

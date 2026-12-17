@@ -357,6 +357,11 @@ export default {
     userNotFound: 'User not found.',
   },
   scores: {
+    details: 'Details',
+    playCount: 'Play count',
+    measureAccuracy: 'Accuracy per measure',
+    rivalScores: "Rivals' scores",
+    noRivalScores: 'No rival scores on this chart.',
     tabAll: 'All scores',
     searchPlaceholder: 'Search songs…',
     noResults: 'No matching scores.',

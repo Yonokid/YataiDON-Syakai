@@ -357,6 +357,11 @@ export default {
     userNotFound: '未找到使用者',
   },
   scores: {
+    details: '詳情',
+    playCount: '遊玩次數',
+    measureAccuracy: '各小節準確率',
+    rivalScores: '勁敵分數',
+    noRivalScores: '此譜面暫無勁敵分數。',
     tabAll: '全分數',
     searchPlaceholder: '搜尋曲目…',
     noResults: '未找到分數',
