@@ -3,7 +3,9 @@ import { computed } from 'vue'
 
 import { useSongDisplay } from '../composables/useSongDisplay'
 import type { UserData } from '../types'
+import { useExpandableRow } from '../composables/useExpandableRow'
 import CrownIcon from './CrownIcon.vue'
+import ScoreDetail from './ScoreDetail.vue'
 import DifficultyBadge from './DifficultyBadge.vue'
 import RatingFormula from './RatingFormula.vue'
 
@@ -13,6 +15,7 @@ const BEST_N = 50
 
 const props = defineProps<{ scores: UserData['scores'] }>()
 const { songTitle, difficultyLabel } = useSongDisplay()
+const { openId, rowAttrs } = useExpandableRow()
 
 // Same set the leaderboard rating averages: Oni + Ura only, missing slots count as 0.
 const bestSongs = computed(() =>
@@ -43,7 +46,8 @@ const playerRating = computed(() => bestSongs.value.reduce((sum, s) => sum + s.r
           </tr>
         </thead>
         <tbody>
-          <tr v-for="(entry, index) in bestSongs" :key="`${entry.hash}-${entry.difficulty}`">
+          <template v-for="(entry, index) in bestSongs" :key="`${entry.hash}-${entry.difficulty}`">
+          <tr v-bind="rowAttrs(entry.score_id)">
             <td class="td-cell">{{ index + 1 }}</td>
             <td class="td-cell">
               <router-link :to="`/songs/${entry.hash}`" class="row-link">{{ songTitle(entry.title) }}</router-link>
@@ -54,6 +58,12 @@ const playerRating = computed(() => bestSongs.value.reduce((sum, s) => sum + s.r
             <td class="td-cell"><CrownIcon :crown="entry.crown" /></td>
             <td class="td-cell">{{ entry.rating.toFixed(2) }}</td>
           </tr>
+          <tr v-if="openId === entry.score_id">
+            <td class="td-cell whitespace-normal" colspan="7">
+              <ScoreDetail :score-id="entry.score_id" :hash="entry.hash" :has-replay="entry.has_replay" />
+            </td>
+          </tr>
+          </template>
         </tbody>
       </table>
     </div>

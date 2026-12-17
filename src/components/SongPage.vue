@@ -5,8 +5,10 @@ import { useRoute } from 'vue-router'
 
 import { songGroupKey, useSongDisplay } from '../composables/useSongDisplay'
 import { accessCode } from '../stores/auth'
+import { useExpandableRow } from '../composables/useExpandableRow'
 import ChartView from './ChartView.vue'
 import CrownIcon from './CrownIcon.vue'
+import ScoreDetail from './ScoreDetail.vue'
 import DifficultyBadge from './DifficultyBadge.vue'
 import PlaystyleIcon from './PlaystyleIcon.vue'
 import TabNav from './TabNav.vue'
@@ -42,6 +44,7 @@ const { t } = useI18n()
 
 const jumpingHash = ref<string | null>(null)
 const jumpError = ref('')
+const { openId, rowAttrs } = useExpandableRow()
 const chartScoreId = ref<number | null>(null)
 const tab = ref<'leaderboard' | 'chart'>('leaderboard')
 const tabs = computed(() => [
@@ -185,7 +188,8 @@ watch(
         </tr>
       </thead>
       <tbody>
-        <tr v-for="(entry, index) in entries" :key="entry.id">
+        <template v-for="(entry, index) in entries" :key="entry.id">
+        <tr v-bind="rowAttrs(entry.score_id)">
           <td class="td-cell">{{ index + 1 }}</td>
           <td class="td-cell">
             <span class="flex items-center gap-1.5">
@@ -217,6 +221,12 @@ watch(
             <button v-else type="button" class="btn" disabled>{{ $t('common.watchReplay') }}</button>
           </td>
         </tr>
+        <tr v-if="openId === entry.score_id">
+          <td class="td-cell whitespace-normal" colspan="6">
+            <ScoreDetail :score-id="entry.score_id" :hash="String(route.params.hash)" :has-replay="entry.has_replay" />
+          </td>
+        </tr>
+        </template>
       </tbody>
     </table>
     </div>

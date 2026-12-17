@@ -5,6 +5,7 @@ import { useI18n } from 'vue-i18n'
 import { useSongDisplay } from '../composables/useSongDisplay'
 import versionHashes from '../data/versions.json'
 import type { UserData } from '../types'
+import { useExpandableRow } from '../composables/useExpandableRow'
 import BestSongs from './BestSongs.vue'
 import TabNav from './TabNav.vue'
 import CrownIcon from './CrownIcon.vue'
@@ -49,14 +50,7 @@ const { songTitle, difficultyLabel } = useSongDisplay()
 const jumpingHash = ref<string | null>(null)
 const jumpError = ref('')
 const search = ref('')
-
-const openScoreId = ref<number | null>(null)
-
-// Links and buttons inside the row keep their own action.
-function toggleRow(event: Event, scoreId: number) {
-  if ((event.target as Element).closest('a, button')) return
-  openScoreId.value = openScoreId.value === scoreId ? null : scoreId
-}
+const { openId, rowAttrs } = useExpandableRow()
 
 const PAGE_SIZE = 10
 const page = ref(1)
@@ -306,14 +300,7 @@ const sections = computed(() => {
           </thead>
           <tbody>
             <template v-for="entry in pagedScores" :key="`${entry.hash}-${entry.difficulty}`">
-            <tr
-              class="cursor-pointer"
-              tabindex="0"
-              :aria-expanded="openScoreId === entry.score_id"
-              :title="$t('scores.details')"
-              @click="toggleRow($event, entry.score_id)"
-              @keydown.enter="toggleRow($event, entry.score_id)"
-            >
+            <tr v-bind="rowAttrs(entry.score_id)">
               <td class="td-cell">
                 <router-link :to="`/songs/${entry.hash}`" class="row-link">{{ songTitle(entry.title) }}</router-link>
               </td>
@@ -344,9 +331,9 @@ const sections = computed(() => {
                 <button v-else type="button" class="btn" disabled>{{ $t('common.watchReplay') }}</button>
               </td>
             </tr>
-            <tr v-if="openScoreId === entry.score_id">
+            <tr v-if="openId === entry.score_id">
               <td class="td-cell whitespace-normal" colspan="8">
-                <ScoreDetail :entry="entry" :access-code="accessCode" />
+                <ScoreDetail :score-id="entry.score_id" :hash="entry.hash" :has-replay="entry.has_replay" />
               </td>
             </tr>
             </template>

@@ -3,7 +3,9 @@ import { onMounted, ref } from 'vue'
 
 import { useSongDisplay } from '../composables/useSongDisplay'
 import type { Score, UserData } from '../types'
+import { useExpandableRow } from '../composables/useExpandableRow'
 import CrownIcon from './CrownIcon.vue'
+import ScoreDetail from './ScoreDetail.vue'
 import DifficultyBadge from './DifficultyBadge.vue'
 
 const API_BASE_URL = import.meta.env.NETWORK_URL
@@ -15,6 +17,7 @@ const onlineCount = ref<number | null>(null)
 const recentScores = ref<Score[]>([])
 const rank = ref<number | null>(null)
 const rating = ref<number | null>(null)
+const { openId, rowAttrs } = useExpandableRow()
 
 onMounted(async () => {
   const [onlineRes, recentRes, leaderboardRes] = await Promise.allSettled([
@@ -86,7 +89,8 @@ onMounted(async () => {
               </tr>
             </thead>
             <tbody>
-              <tr v-for="entry in recentScores" :key="`${entry.hash}-${entry.difficulty}`">
+              <template v-for="entry in recentScores" :key="entry.score_id">
+              <tr v-bind="rowAttrs(entry.score_id)">
                 <td class="td-cell max-w-56 truncate">
                   <router-link :to="`/songs/${entry.hash}`" class="row-link">{{ songTitle(entry.title) }}</router-link>
                 </td>
@@ -94,6 +98,12 @@ onMounted(async () => {
                 <td class="td-cell">{{ entry.score.toLocaleString() }}</td>
                 <td class="td-cell"><CrownIcon :crown="entry.crown" /></td>
               </tr>
+              <tr v-if="openId === entry.score_id">
+                <td class="td-cell whitespace-normal" colspan="4">
+                  <ScoreDetail :score-id="entry.score_id" :hash="entry.hash" :has-replay="entry.has_replay" />
+                </td>
+              </tr>
+              </template>
             </tbody>
           </table>
         </div>

@@ -6,10 +6,12 @@ import { useRoute } from 'vue-router'
 import { useSongDisplay } from '../composables/useSongDisplay'
 import { accessCode } from '../stores/auth'
 import type { UserData } from '../types'
+import { useExpandableRow } from '../composables/useExpandableRow'
 import BestSongs from './BestSongs.vue'
 import Nameplate, { type NameplateColor } from './Nameplate.vue'
 import TabNav from './TabNav.vue'
 import CrownIcon from './CrownIcon.vue'
+import ScoreDetail from './ScoreDetail.vue'
 import DifficultyBadge from './DifficultyBadge.vue'
 import Pager from './Pager.vue'
 import PlaystyleIcon from './PlaystyleIcon.vue'
@@ -63,6 +65,7 @@ const { songTitle, difficultyLabel } = useSongDisplay()
 
 const jumpingHash = ref<string | null>(null)
 const jumpError = ref('')
+const { openId, rowAttrs } = useExpandableRow()
 
 async function sendToGame(hash: string) {
   jumpingHash.value = hash
@@ -182,7 +185,8 @@ watch(() => route.params.id, (id) => load(id as string))
             </tr>
           </thead>
           <tbody>
-            <tr v-for="entry in recentScores.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE)" :key="`${entry.hash}-${entry.difficulty}`">
+            <template v-for="entry in recentScores.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE)" :key="`${entry.hash}-${entry.difficulty}`">
+            <tr v-bind="rowAttrs(entry.score_id)">
               <td class="td-cell">
                 <router-link :to="`/songs/${entry.hash}`" class="row-link">{{ songTitle(entry.title) }}</router-link>
               </td>
@@ -213,6 +217,12 @@ watch(() => route.params.id, (id) => load(id as string))
                 <button v-else type="button" class="btn" disabled>{{ $t('common.watchReplay') }}</button>
               </td>
             </tr>
+            <tr v-if="openId === entry.score_id">
+              <td class="td-cell whitespace-normal" colspan="8">
+                <ScoreDetail :score-id="entry.score_id" :hash="entry.hash" :has-replay="entry.has_replay" />
+              </td>
+            </tr>
+            </template>
           </tbody>
         </table>
       </div>

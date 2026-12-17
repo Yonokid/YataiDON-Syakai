@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue'
 
-import type { Score } from '../types'
+import { accessCode } from '../stores/auth'
 import CrownIcon from './CrownIcon.vue'
 
 const API_BASE_URL = import.meta.env.NETWORK_URL
@@ -10,7 +10,7 @@ const CREDIT = [1, 0.5, 0] // good, ok, bad
 const BAR = 8
 const HEIGHT = 60
 
-const props = defineProps<{ entry: Score; accessCode: string }>()
+const props = defineProps<{ scoreId: number; hash: string; hasReplay: boolean }>()
 
 interface Detail {
   play_count: number
@@ -22,24 +22,26 @@ const detail = ref<Detail | null>()
 const measures = ref<(number | null)[] | null>()
 
 async function getJson<T>(path: string): Promise<T> {
-  const response = await fetch(`${API_BASE_URL}${path}`, { headers: { 'X-Access-Code': props.accessCode } })
+  const response = await fetch(`${API_BASE_URL}${path}`, {
+    headers: accessCode.value ? { 'X-Access-Code': accessCode.value } : {},
+  })
   if (!response.ok) throw new Error(`Unexpected status ${response.status}`)
   return response.json()
 }
 
 onMounted(async () => {
-  const { hash, difficulty, score_id, has_replay } = props.entry
+  const { hash, scoreId, hasReplay } = props
   const query = `hash=${encodeURIComponent(hash)}`
-  getJson<Detail>(`/score_detail?${query}&difficulty=${difficulty}`).then(
+  getJson<Detail>(`/score_detail?score_id=${scoreId}`).then(
     (d) => (detail.value = d),
     () => (detail.value = null),
   )
-  if (!has_replay) return
+  if (!hasReplay) return
   try {
     const [{ bars }, { judgments }] = await Promise.all([
       getJson<{ bars: [beat: number, visible: number][] }>(`/chart?${query}`),
       getJson<{ judgments: [beat: number, judgment: number, offset: number | null][] }>(
-        `/score_judgments?score_id=${score_id}`,
+        `/score_judgments?score_id=${scoreId}`,
       ),
     ])
     const sums = bars.map(() => ({ credit: 0, notes: 0 }))
@@ -67,7 +69,7 @@ const width = computed(() => (measures.value?.length ?? 0) * BAR)
         <span class="muted">{{ $t('scores.playCount') }}</span>
         <span class="ml-2 font-bold tabular-nums">{{ detail.play_count }}</span>
       </p>
-      <div class="flex flex-col gap-1">
+      <div v-if="accessCode" class="flex flex-col gap-1">
         <h3 class="font-bold">{{ $t('scores.rivalScores') }}</h3>
         <p v-if="detail.rivals.length === 0" class="muted">{{ $t('scores.noRivalScores') }}</p>
         <p v-for="rival in detail.rivals" :key="rival.id" class="flex items-center gap-2 tabular-nums">
@@ -80,7 +82,7 @@ const width = computed(() => (measures.value?.length ?? 0) * BAR)
 
     <div class="flex flex-col gap-1">
       <h3 class="font-bold">{{ $t('scores.measureAccuracy') }}</h3>
-      <p v-if="!entry.has_replay" class="muted">{{ $t('chart.noReplay') }}</p>
+      <p v-if="!hasReplay" class="muted">{{ $t('chart.noReplay') }}</p>
       <p v-else-if="measures === undefined">{{ $t('common.loading') }}</p>
       <p v-else-if="measures === null" class="error-text">{{ $t('chart.judgmentsUnavailable') }}</p>
       <svg
