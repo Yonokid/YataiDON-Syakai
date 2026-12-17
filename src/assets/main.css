@@ -65,7 +65,7 @@ html {
   }
 
   .btn {
-    @apply cursor-pointer rounded-control border border-neutral-300 bg-white px-3 py-1.5 text-sm font-medium transition-[transform,background-color] duration-100 ease-out select-none hover:bg-neutral-100 active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-50 dark:border-neutral-700 dark:bg-neutral-800 dark:hover:bg-neutral-700;
+    @apply inline-block cursor-pointer rounded-control border border-neutral-300 bg-white px-3 py-1.5 text-sm font-medium transition-[transform,background-color] duration-100 ease-out select-none hover:bg-neutral-100 active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-50 dark:border-neutral-700 dark:bg-neutral-800 dark:hover:bg-neutral-700;
   }
 
   .btn-primary {
