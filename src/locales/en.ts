@@ -549,7 +549,7 @@ export default {
     saveMakeup: 'Save Makeup',
     makeupSaveError: 'Could not save makeup. Please try again.',
     outfits: 'Outfits',
-    outfitsHint: 'Save stores what you are wearing now (costume and makeup). Saved outfits also show up in the in-game costume menu.',
+    outfitsHint: 'Save stores what you are wearing now. You can also wear these presets ingame.',
     outfitName: 'Outfit {n}',
     outfitWear: 'Wear',
     outfitError: 'Could not update the outfit. Please try again.',
