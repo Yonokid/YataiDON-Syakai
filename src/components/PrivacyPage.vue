@@ -39,7 +39,7 @@ const UPDATED = '2026-11-28'
         Anyone: your player name, appearance, best scores and replays, unless you hide them. Online battle
         opponents see your name and appearance either way.
       </li>
-      <li>Hetzner, which hosts the server.</li>
+      <li>OVHcloud, which hosts the server in the United States.</li>
       <li>
         Discord (which may process data outside the EU): new player names and scores flagged for review are
         posted to our server; linked accounts get dan roles and can be queried with bot commands.
