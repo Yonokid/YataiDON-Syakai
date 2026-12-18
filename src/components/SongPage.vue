@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { computed, onMounted, ref, watch } from 'vue'
+import { computed, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useRoute } from 'vue-router'
 
-import { songGroupKey, useSongDisplay } from '../composables/useSongDisplay'
+import { useSongDisplay } from '../composables/useSongDisplay'
 import { accessCode } from '../stores/auth'
 import { useExpandableRow } from '../composables/useExpandableRow'
 import ChartView from './ChartView.vue'
@@ -13,12 +13,17 @@ import DifficultyBadge from './DifficultyBadge.vue'
 import PlaystyleIcon from './PlaystyleIcon.vue'
 import TabNav from './TabNav.vue'
 
+interface Variant {
+  hash: string
+  difficulty: number
+  level: number
+}
+
 interface Song {
   hash: string
   title: Record<string, string>
   subtitle: Record<string, string>
-  difficulty: number
-  level: number
+  variants: Variant[]
 }
 
 interface ScoreEntry {
@@ -74,20 +79,34 @@ async function sendToGame(hash: string) {
   }
 }
 
-const songs = ref<Song[]>([])
+const loadedSong = ref<Song | null>(null)
 const songsStatus = ref<'loading' | 'loaded' | 'error'>('loading')
 const entries = ref<ScoreEntry[]>([])
 const entriesStatus = ref<'loading' | 'loaded' | 'error'>('loading')
 const { songTitle, difficultyLabel } = useSongDisplay()
 
-const currentSong = computed(() => songs.value.find((s) => s.hash === route.params.hash))
-const variants = computed(() => {
-  if (!currentSong.value) return []
-  const key = songGroupKey(currentSong.value.title)
-  return songs.value
-    .filter((s) => songGroupKey(s.title) === key)
-    .sort((a, b) => a.difficulty - b.difficulty)
+const variants = computed(() => loadedSong.value?.variants ?? [])
+// The chart shown follows the route; an old hash that now resolves to another chart shows that one.
+const currentSong = computed(() => {
+  const song = loadedSong.value
+  if (!song) return null
+  const hash = song.variants.some((v) => v.hash === route.params.hash) ? (route.params.hash as string) : song.hash
+  return { ...song, hash }
 })
+
+async function loadSong(hash: string) {
+  songsStatus.value = 'loading'
+  try {
+    const response = await fetch(`${API_BASE_URL}/song?hash=${encodeURIComponent(hash)}`)
+    if (!response.ok) throw new Error(`Unexpected status ${response.status}`)
+    const data: { songs: Record<string, Song> } = await response.json()
+    if (hash !== route.params.hash) return
+    loadedSong.value = data.songs[hash] ?? null
+    songsStatus.value = 'loaded'
+  } catch {
+    songsStatus.value = 'error'
+  }
+}
 
 async function loadLeaderboard(hash: string) {
   entriesStatus.value = 'loading'
@@ -102,23 +121,15 @@ async function loadLeaderboard(hash: string) {
   }
 }
 
-onMounted(async () => {
-  try {
-    const response = await fetch(`${API_BASE_URL}/songs`)
-    if (!response.ok) throw new Error(`Unexpected status ${response.status}`)
-    const data: { songs: Song[] } = await response.json()
-    songs.value = data.songs
-    songsStatus.value = 'loaded'
-  } catch {
-    songsStatus.value = 'error'
-  }
-})
-
 watch(
   () => route.params.hash,
   (hash) => {
     chartScoreId.value = null
     loadLeaderboard(hash as string)
+    if (!loadedSong.value?.variants.some((v) => v.hash === hash)) {
+      loadedSong.value = null
+      loadSong(hash as string)
+    }
   },
   { immediate: true },
 )
