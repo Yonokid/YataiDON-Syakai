@@ -393,6 +393,7 @@ export default {
     title: '曲',
     searchPlaceholder: '曲を検索…',
     noSongsFound: '曲が見つかりません。',
+    showingFirst: '{total} 曲中、最初の {n} 曲を表示しています。検索で絞り込めます。',
     mostPlayed: '最もプレイされた曲',
     plays: '回プレイ',
   },

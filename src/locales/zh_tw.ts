@@ -393,6 +393,7 @@ export default {
     title: '曲目',
     searchPlaceholder: '搜尋曲目…',
     noSongsFound: '未找到歌曲',
+    showingFirst: '共 {total} 首歌曲，顯示前 {n} 首。可透過搜尋縮小範圍。',
     mostPlayed: '最高遊玩次數',
     plays: '回',
   },

@@ -393,6 +393,7 @@ export default {
     title: 'Songs',
     searchPlaceholder: 'Search songs…',
     noSongsFound: 'No songs found.',
+    showingFirst: 'Showing the first {n} of {total} songs. Search to narrow them down.',
     mostPlayed: 'Most Played Songs',
     plays: 'plays',
   },
