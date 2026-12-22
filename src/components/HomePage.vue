@@ -7,6 +7,7 @@ import { useExpandableRow } from '../composables/useExpandableRow'
 import CrownIcon from './CrownIcon.vue'
 import ScoreDetail from './ScoreDetail.vue'
 import DifficultyBadge from './DifficultyBadge.vue'
+import Announcements from './Announcements.vue'
 
 const API_BASE_URL = import.meta.env.NETWORK_URL
 
@@ -109,5 +110,7 @@ onMounted(async () => {
         </div>
       </div>
     </section>
+
+    <Announcements />
   </div>
 </template>

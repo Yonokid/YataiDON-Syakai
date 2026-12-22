@@ -5,6 +5,7 @@ import { useI18n } from 'vue-i18n'
 import { useSongDisplay } from '../composables/useSongDisplay'
 import TabNav from './TabNav.vue'
 import SegControl from './SegControl.vue'
+import AdminAnnouncements from './AdminAnnouncements.vue'
 import Pager from './Pager.vue'
 
 interface AdminUser {
@@ -163,7 +164,7 @@ const ensoBossHp = ref<Record<string, string>>({})
 const isSaving = ref(false)
 const saveError = ref('')
 
-type Tab = 'users' | 'review' | 'titles' | 'merge' | 'keys' | 'log' | 'online'
+type Tab = 'users' | 'review' | 'titles' | 'merge' | 'keys' | 'log' | 'online' | 'announcements'
 const activeTab = ref<Tab>('users')
 
 interface AdminLog {
@@ -688,6 +689,7 @@ const adminTabs = computed(() => [
   { value: 'keys' as const, label: t('admin.tabApiKeys') },
   { value: 'log' as const, label: t('admin.tabLog') },
   { value: 'online' as const, label: t('admin.tabOnline') },
+  { value: 'announcements' as const, label: t('admin.tabAnnouncements') },
 ])
 
 const onlineDays = ref('7')
@@ -1469,6 +1471,8 @@ function switchSuspiciousTab(tab: 'pending' | 'import_warning') {
           </form>
         </div>
       </template>
+
+      <AdminAnnouncements v-else-if="activeTab === 'announcements'" :admin-key="adminKey" />
 
       <template v-else-if="activeTab === 'online'">
         <SegControl
