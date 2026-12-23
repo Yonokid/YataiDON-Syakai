@@ -31,6 +31,7 @@ const extras = [
   ['/cosmetics', 'cosmetics'],
   ['/shop', 'shop'],
   ['/battle', 'battle'],
+  ['/discord', 'discord'],
 ] as const
 
 const extrasMenu = ref<HTMLDetailsElement | null>(null)
