@@ -1,28 +1,53 @@
 <script setup lang="ts">
-import { onMounted, ref, watch } from 'vue'
+import { computed, onMounted, ref, watch } from 'vue'
 
 import { useSongDisplay } from '../composables/useSongDisplay'
+import DifficultyBadge from './DifficultyBadge.vue'
 
 interface Song {
   hash: string
   title: Record<string, string>
 }
 
+interface FoundSong extends Song {
+  difficulty: number
+  level: number
+  tags?: string[]
+}
+
 const API_BASE_URL = import.meta.env.NETWORK_URL
 const RESULT_LIMIT = 50
 const SEARCH_DELAY_MS = 250
+const TAGS = [
+  'fast', 'slow', 'stamina', 'dense', 'rhythm', 'swing', 'patterns', 'even_streams', 'single_color', 'bursts',
+  'speed_changes', 'difficulty_spike', 'hard_ending', 'drumrolls', 'balloons',
+]
 
 interface MostPlayedSong extends Song {
   play_count: number
 }
 
-const songs = ref<Song[]>([])
+const songs = ref<FoundSong[]>([])
 const total = ref(0)
 const songsStatus = ref<'loading' | 'loaded' | 'error'>('loading')
 const mostPlayed = ref<MostPlayedSong[]>([])
 const mostPlayedStatus = ref<'loading' | 'loaded' | 'error'>('loading')
 const search = ref('')
-const { songTitle } = useSongDisplay()
+const difficulty = ref<number | null>(null)
+const level = ref<number | null>(null)
+const tags = ref<string[]>([])
+const filtered = computed(() => difficulty.value !== null || level.value !== null || tags.value.length > 0)
+const { songTitle, difficultyLabel } = useSongDisplay()
+
+function toggleTag(tag: string) {
+  tags.value = tags.value.includes(tag) ? tags.value.filter((other) => other !== tag) : [...tags.value, tag]
+}
+
+function clearFilters() {
+  difficulty.value = null
+  level.value = null
+  tags.value = []
+}
 
 let latestSearch = 0
 
@@ -30,9 +55,12 @@ async function loadSongs() {
   const id = ++latestSearch
   try {
     const query = new URLSearchParams({ q: search.value.trim(), limit: String(RESULT_LIMIT) })
+    if (difficulty.value !== null) query.set('difficulty', String(difficulty.value))
+    if (level.value !== null) query.set('level', String(level.value))
+    for (const tag of tags.value) query.append('tag', tag)
     const response = await fetch(`${API_BASE_URL}/song_search?${query}`)
     if (!response.ok) throw new Error(`Unexpected status ${response.status}`)
-    const data: { songs: Song[]; total: number } = await response.json()
+    const data: { songs: FoundSong[]; total: number } = await response.json()
     if (id !== latestSearch) return
     songs.value = data.songs
     total.value = data.total
@@ -47,6 +75,7 @@ watch(search, () => {
   clearTimeout(searchTimer)
   searchTimer = setTimeout(loadSongs, SEARCH_DELAY_MS)
 })
+watch([difficulty, level, tags], loadSongs)
 
 onMounted(async () => {
   void loadSongs()
@@ -84,6 +113,31 @@ onMounted(async () => {
 
     <div class="flex w-full flex-col gap-3">
       <input v-model="search" type="text" :placeholder="$t('songLeaderboard.searchPlaceholder')" class="field w-full" />
+      <div class="flex flex-wrap items-center gap-2">
+        <select v-model="difficulty" class="field" :aria-label="$t('common.difficulty')">
+          <option :value="null">{{ $t('songLeaderboard.anyDifficulty') }}</option>
+          <option v-for="d in 5" :key="d" :value="d - 1">{{ difficultyLabel(d - 1) }}</option>
+        </select>
+        <select v-model="level" class="field" :aria-label="$t('songLeaderboard.level')">
+          <option :value="null">{{ $t('songLeaderboard.anyLevel') }}</option>
+          <option v-for="n in 10" :key="n" :value="n">★{{ n }}</option>
+        </select>
+        <button v-if="filtered" type="button" class="btn" @click="clearFilters">{{ $t('songLeaderboard.clearFilters') }}</button>
+      </div>
+      <div class="flex flex-wrap gap-1" role="group" :aria-label="$t('songLeaderboard.practiceTags')">
+        <button
+          v-for="tag in TAGS"
+          :key="tag"
+          type="button"
+          class="btn text-xs"
+          :class="tags.includes(tag) && 'border-don text-don'"
+          :aria-pressed="tags.includes(tag)"
+          @click="toggleTag(tag)"
+        >
+          {{ $t(`chartInfo.tags.${tag}`) }}
+        </button>
+      </div>
+      <p v-if="tags.length" class="muted text-xs">{{ $t('songLeaderboard.tagsNote') }}</p>
       <p v-if="songsStatus === 'loading'">{{ $t('common.loading') }}</p>
       <p v-else-if="songsStatus === 'error'" class="error-text">{{ $t('common.serverError') }}</p>
       <p v-else-if="songs.length === 0" class="muted">{{ $t('songLeaderboard.noSongsFound') }}</p>
@@ -92,9 +146,12 @@ onMounted(async () => {
           <li v-for="song in songs" :key="song.hash">
             <router-link
               :to="`/songs/${song.hash}`"
-              class="block w-full rounded-control px-3 py-2 text-left transition-colors duration-100 hover:bg-neutral-100 dark:hover:bg-neutral-800"
+              class="flex w-full items-center gap-2 rounded-control px-3 py-2 text-left transition-colors duration-100 hover:bg-neutral-100 dark:hover:bg-neutral-800"
             >
-              {{ songTitle(song.title) }}
+              <span class="min-w-0 truncate">{{ songTitle(song.title) }}</span>
+              <span v-if="filtered" class="ml-auto inline-flex shrink-0 items-center gap-1.5 text-sm">
+                <DifficultyBadge :difficulty="song.difficulty" />★{{ song.level }}
+              </span>
             </router-link>
           </li>
         </ul>

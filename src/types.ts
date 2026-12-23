@@ -67,3 +67,13 @@ export interface UserData {
   recent: string[]
   scores: (Score & { rating: number; donder_power: number })[]
 }
+
+export interface ChartInfo {
+  bpm?: [min: number, max: number]
+  density?: number
+  drumroll?: number
+  max_score?: number
+  authors?: string[]
+  tags?: string[]
+  versions?: Partial<Record<'Arcade' | 'Console' | 'Mobile' | 'Other', string[]>>
+}

@@ -6,6 +6,8 @@ import { useRoute } from 'vue-router'
 import { useSongDisplay } from '../composables/useSongDisplay'
 import { accessCode } from '../stores/auth'
 import { useExpandableRow } from '../composables/useExpandableRow'
+import type { ChartInfo as Info } from '../types'
+import ChartInfo from './ChartInfo.vue'
 import ChartView from './ChartView.vue'
 import CrownIcon from './CrownIcon.vue'
 import ScoreDetail from './ScoreDetail.vue'
@@ -17,6 +19,7 @@ interface Variant {
   hash: string
   difficulty: number
   level: number
+  info?: Info | null
 }
 
 interface Song {
@@ -94,6 +97,8 @@ const currentSong = computed(() => {
   return { ...song, hash }
 })
 
+const currentInfo = computed(() => variants.value.find((v) => v.hash === currentSong.value?.hash)?.info)
+
 async function loadSong(hash: string) {
   songsStatus.value = 'loading'
   try {
@@ -158,6 +163,7 @@ watch(
           </button>
         </router-link>
       </div>
+      <ChartInfo v-if="currentInfo" :info="currentInfo" />
       <button
         type="button"
         class="btn btn-primary self-start"
