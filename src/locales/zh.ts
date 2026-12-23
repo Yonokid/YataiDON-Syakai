@@ -407,7 +407,6 @@ export default {
     drumrollValue: '{n}秒',
     maxScore: '最高分（不含连打）',
     author: '谱面作者',
-    source: '谱面数据：太鼓の達人 譜面とかWiki',
     versions: {
       Arcade: '街机版本',
       Console: '家用机版本',

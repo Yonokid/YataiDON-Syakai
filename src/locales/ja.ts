@@ -407,7 +407,6 @@ export default {
     drumrollValue: '{n}秒',
     maxScore: '天井スコア（連打なし）',
     author: '譜面作成者',
-    source: '譜面データ：太鼓の達人 譜面とかWiki',
     versions: {
       Arcade: 'アーケード版',
       Console: '家庭用',

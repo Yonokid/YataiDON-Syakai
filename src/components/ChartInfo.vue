@@ -17,7 +17,6 @@ const stats = computed(() => {
     { label: t('chartInfo.author'), value: authors?.join(', ') },
   ].filter((stat) => stat.value)
 })
-const fromWiki = computed(() => stats.value.length > 0 || !!props.info.tags?.length)
 </script>
 
 <template>
