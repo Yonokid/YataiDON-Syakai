@@ -78,7 +78,18 @@ export default {
       dan: '段位道场',
     },
   },
+  forgotCode: {
+    heading: '忘记个人代码 (Access Code)',
+    hint: '向管理员发送请求，管理员会通过Discord联系您。',
+    discordName: 'Discord用户名',
+    send: '发送请求',
+    sent: '请求已发送，管理员会通过Discord联系您。',
+    limited: '请求次数过多，请稍后再试。',
+    error: '无法发送请求，请稍后再试。',
+    back: '返回登录',
+  },
   accessCode: {
+    forgot: '忘记个人代码？',
     label: '个人代码 (Access Code)',
     rememberMe: '记住我',
     checking: '正在验证…',

@@ -171,6 +171,7 @@ watch(rememberMe, (remember) => {
         <input type="checkbox" v-model="rememberMe" />
         {{ $t('accessCode.rememberMe') }}
       </label>
+      <router-link to="/forgot" class="row-link text-center text-sm">{{ $t('accessCode.forgot') }}</router-link>
     </section>
 
     <section class="card flex flex-col gap-3">

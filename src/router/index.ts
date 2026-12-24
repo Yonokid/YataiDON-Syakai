@@ -4,6 +4,7 @@ import AccessCodeInput from '../components/AccessCodeInput.vue'
 import AdminPage from '../components/AdminPage.vue'
 import DiscordPage from '../components/DiscordPage.vue'
 import EnsoBattlePage from '../components/EnsoBattlePage.vue'
+import ForgotCodePage from '../components/ForgotCodePage.vue'
 import DanPage from '../components/DanPage.vue'
 import DiffChartPage from '../components/DiffChartPage.vue'
 import HomePage from '../components/HomePage.vue'
@@ -23,6 +24,7 @@ const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
     { path: '/login', name: 'login', component: AccessCodeInput },
+    { path: '/forgot', name: 'forgot', component: ForgotCodePage },
     { path: '/admin', name: 'admin', component: AdminPage },
     { path: '/privacy', name: 'privacy', component: PrivacyPage },
     { path: '/', name: 'home', component: HomePage },
@@ -46,7 +48,7 @@ router.beforeEach(async (to) => {
   if (!(currentUser.value && accessCode.value)) await restoreSession()
 
   const authenticated = !!(currentUser.value && accessCode.value)
-  if (!authenticated && to.name !== 'login' && to.name !== 'admin' && to.name !== 'privacy') {
+  if (!authenticated && to.name !== 'login' && to.name !== 'admin' && to.name !== 'privacy' && to.name !== 'forgot') {
     return { name: 'login', query: { redirect: to.fullPath } }
   }
   if (authenticated && to.name === 'login') return { name: 'home' }

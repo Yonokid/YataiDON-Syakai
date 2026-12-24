@@ -78,7 +78,18 @@ export default {
       dan: '段位道場',
     },
   },
+  forgotCode: {
+    heading: 'アクセスコードを忘れた場合',
+    hint: 'モデレーターに依頼を送ります。Discordで連絡します。',
+    discordName: 'Discordユーザー名',
+    send: '送信',
+    sent: '依頼を送信しました。モデレーターがDiscordで連絡します。',
+    limited: '送信回数が多すぎます。しばらくしてからお試しください。',
+    error: '送信できませんでした。しばらくしてからお試しください。',
+    back: 'ログインに戻る',
+  },
   accessCode: {
+    forgot: 'アクセスコードを忘れた場合',
     label: 'アクセスコード',
     rememberMe: 'ログイン状態を保持',
     checking: '確認中…',

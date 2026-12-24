@@ -42,7 +42,8 @@ const UPDATED = '2026-11-28'
       <li>OVHcloud, which hosts the server in the United States.</li>
       <li>
         Discord (which may process data outside the EU): new player names and scores flagged for review are
-        posted to our server; linked accounts get dan roles and can be queried with bot commands.
+        posted to our server; linked accounts get dan roles and can be queried with bot commands;
+        the "forgot access code" form posts the player name and Discord name you enter.
       </li>
     </ul>
     <p>Data is not sold or used for advertising. This site uses no tracking cookies or analytics.</p>

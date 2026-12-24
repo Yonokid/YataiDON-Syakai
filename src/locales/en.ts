@@ -78,7 +78,18 @@ export default {
       dan: 'Dan',
     },
   },
+  forgotCode: {
+    heading: 'Forgot access code',
+    hint: 'Send a request to the moderators. They will contact you on Discord.',
+    discordName: 'Discord username',
+    send: 'Send request',
+    sent: 'Request sent. A moderator will contact you on Discord.',
+    limited: 'Too many requests. Try again later.',
+    error: 'Could not send the request. Try again later.',
+    back: 'Back to log in',
+  },
   accessCode: {
+    forgot: 'Forgot your access code?',
     label: 'Access Code',
     rememberMe: 'Remember me',
     checking: 'Checking…',

@@ -78,7 +78,18 @@ export default {
       dan: '段位道場',
     },
   },
+  forgotCode: {
+    heading: '忘記個人程式碼 (Access Code)',
+    hint: '向管理員傳送請求，管理員會透過Discord聯絡您。',
+    discordName: 'Discord使用者名稱',
+    send: '傳送請求',
+    sent: '請求已傳送，管理員會透過Discord聯絡您。',
+    limited: '請求次數過多，請稍後再試。',
+    error: '無法傳送請求，請稍後再試。',
+    back: '返回登入',
+  },
   accessCode: {
+    forgot: '忘記個人程式碼？',
     label: '個人程式碼 (Access Code)',
     rememberMe: '記住我',
     checking: '正在驗證…',
