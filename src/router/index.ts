@@ -2,6 +2,7 @@ import { createRouter, createWebHistory } from 'vue-router'
 
 import AccessCodeInput from '../components/AccessCodeInput.vue'
 import AdminPage from '../components/AdminPage.vue'
+import CampaignPage from '../components/CampaignPage.vue'
 import DiscordPage from '../components/DiscordPage.vue'
 import EnsoBattlePage from '../components/EnsoBattlePage.vue'
 import ForgotCodePage from '../components/ForgotCodePage.vue'
@@ -40,6 +41,7 @@ const router = createRouter({
     { path: '/cosmetics', name: 'cosmetics', component: CosmeticsPage },
     { path: '/shop', name: 'shop', component: RewardShopPage },
     { path: '/battle', name: 'battle', component: EnsoBattlePage },
+    { path: '/campaign', name: 'campaign', component: CampaignPage },
     { path: '/discord', name: 'discord', component: DiscordPage },
   ],
 })

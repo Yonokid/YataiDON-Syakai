@@ -190,6 +190,7 @@ const LOG_ENDPOINTS: Record<string, string> = {
   'POST /kinotake': 'Kinotake play',
   'GET /rewards': 'Rewards',
   'GET /cosmetics': 'Cosmetics',
+  'GET /campaign': 'Campaign data',
   'POST /campaign_costume': 'Campaign costume',
   'POST /don_points': 'Don points',
   'POST /register_user': 'User registered',
@@ -574,6 +575,8 @@ interface ApiKey {
 const CAMPAIGNS = ['mac', 'v3c', 'korokoro', 'chao', 'mario', 'kinotake', 'touhou', 'imas15'] as const
 
 const apiKeys = ref<ApiKey[]>([])
+// on for every active key by date (CAMPAIGN_SCHEDULE in hiroba), so it can't be unticked
+const scheduledCampaign = ref<string | null>(null)
 const apiKeyLabel = ref('')
 const newApiKey = ref('')
 const apiKeyError = ref('')
@@ -583,7 +586,9 @@ async function fetchApiKeys() {
   try {
     const response = await fetch(`${API_BASE_URL}/admin/api_keys?admin_key=${encodeURIComponent(adminKey.value)}`)
     if (!response.ok) throw new Error(`Unexpected status ${response.status}`)
-    apiKeys.value = (await response.json()).keys
+    const data = await response.json()
+    apiKeys.value = data.keys
+    scheduledCampaign.value = data.scheduled
   } catch {
     apiKeyError.value = t('admin.apiKeyLoadError')
   }
@@ -1180,8 +1185,8 @@ function switchSuspiciousTab(tab: 'pending' | 'import_warning') {
                 <td v-for="campaign in CAMPAIGNS" :key="campaign" class="td-cell">
                   <input
                     type="checkbox"
-                    :checked="key.campaigns?.includes(campaign)"
-                    :disabled="!!key.revoked_at"
+                    :checked="key.campaigns?.includes(campaign) || (!key.revoked_at && campaign === scheduledCampaign)"
+                    :disabled="!!key.revoked_at || campaign === scheduledCampaign"
                     :aria-label="$t(`admin.campaign.${campaign}`)"
                     @change="setCampaign(key, campaign, ($event.target as HTMLInputElement).checked)"
                   />

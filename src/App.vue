@@ -31,6 +31,7 @@ const extras = [
   ['/cosmetics', 'cosmetics'],
   ['/shop', 'shop'],
   ['/battle', 'battle'],
+  ['/campaign', 'campaign'],
   ['/discord', 'discord'],
 ] as const
 
@@ -111,7 +112,7 @@ onBeforeUnmount(() => document.removeEventListener('click', closeExtras))
             ? { user: currentUser, accessCode }
             : route.name === 'charts'
               ? { scores: currentUser?.scores, accessCode }
-              : route.name === 'titles' || route.name === 'cosmetics' || route.name === 'shop' || route.name === 'battle'
+              : route.name === 'titles' || route.name === 'cosmetics' || route.name === 'shop' || route.name === 'battle' || route.name === 'campaign'
                 ? { accessCode }
                 : {}
         "
